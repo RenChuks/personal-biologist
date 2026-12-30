@@ -60,3 +60,6 @@ PB.feel=S=>{const b=PB.BIO[S.biome],aq=!!b.aquatic,t=b.temp+(+S.dt||0),g=+S.g,p=
  const st={M:"The sun is deep orange and looks large, because a cool star must be close to keep you warm. Leaves look almost black.",K:"The light is a permanent late afternoon.",F:"The sun is small and fierce. You would burn in minutes, and see your shadow edged in blue."}[S.star];if(st&&b.light>0)R.push(["Light",st]);
  return R};
 })();
+
+/* the nearest colour mammal pigments can make */
+PB.melanin=hex=>{const n=parseInt(hex.slice(1),16),r=(n>>16)/255,g=(n>>8&255)/255,b=(n&255)/255,mx=Math.max(r,g,b),mn=Math.min(r,g,b),l=(mx+mn)/2,d=mx-mn;let h=0,s=d?d/(1-Math.abs(2*l-1)):0;if(d)h=mx===r?((g-b)/d+6)%6:mx===g?(b-r)/d+2:(r-g)/d+4;h*=60;if(s<.13)return hex;if(h>=14&&h<=46)s=Math.min(s,.64);else if(h<14||h>325){h=16;s=Math.min(s,.52)}else if(h<=70){h=44;s=Math.min(s,.45)}else s=.12;const c=(1-Math.abs(2*l-1))*s,x=c*(1-Math.abs(h/60%2-1)),m=l-c/2,k=h/60|0,q=[[c,x,0],[x,c,0],[0,c,x],[0,x,c],[x,0,c],[c,0,x]][k%6];return"#"+q.map(v=>Math.round((v+m)*255).toString(16).padStart(2,"0")).join("")};

@@ -89,7 +89,7 @@ PB.deep=function(sp){const S=sp.S,c=sp.c,a=sp.a,f=sp.form,L=PB.LIN[S.anc]||PB.LI
   fireOK?"Baskets, gourds, hides and bark at first, then fired pottery (600 to 900 °C).":"Baskets, gourds, hides and bark.",
   fireOK&&!W?"Pottery needs fire.":"Without fire, containers must be grown, woven or found.");
  N("Cord and fabric",
-  S.anc==="spider"?"Silk, which for its weight is as strong as steel.":
+  S.anc==="spider"?"Silk, which for its weight is stronger than steel.":
   S.anc==="ant"?"Larval silk, as weaver ants use to sew leaves.":
   W?"Kelp fibres and 'sea silk' from mussel byssus threads, once woven into cloth in the ancient Mediterranean.":
   precise?"Plant fibres twisted into string, as humans did at least 50,000 years ago.":
@@ -102,7 +102,7 @@ PB.deep=function(sp){const S=sp.S,c=sp.c,a=sp.a,f=sp.form,L=PB.LIN[S.anc]||PB.LI
    fireOK?"Timber, mud brick (which needs no fire), stone, and later fired brick and lime mortar.":"Timber, mud brick and stone.",
    c.g>=1.6?`At ${c.g} g, tall buildings are costly: expect low, wide architecture.`:c.g<=.6?`At ${c.g} g, tall slender towers are easy.`:""].filter(Boolean).join(" "),"Materials and gravity decide its architecture.");
  N("Food production",
-  hive?"Fungus gardens, as leafcutter ants have kept for 50 million years.":
+  hive?"Fungus gardens, as leafcutter ants and their ancestors have kept for tens of millions of years.":
   W?"Fish ranching and kelp farming.":
   c.diet==="myrmecophage"?"Insect farming: tending termite and ant colonies.":
   Dg.tr==="carn"?"Herding its prey animals, as people herd reindeer.":

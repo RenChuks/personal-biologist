@@ -40,7 +40,7 @@ worlds:[
   real:"The cockeyed squid has one large eye for the dim water above and one small eye for the glow of animals below. Different jobs can pull two eyes apart.",guess:"That it could happen in a mammal. A flounder does it by rebuilding its skull while growing up."},
  {id:"tenders",n:"The Black Orchard",k:"what the ants became",S:{anc:"ant",time:24,social:"eusocial",diet:"herbivore",traits:["farming"],sh:{legs:1.3,head:1.3}},
   t:"The orchards on Ember run in straight lines for two hundred kilometres, and it took the survey a month to understand that nobody human had planted them. Ants had. They turn each leaf to the sun, a few degrees a week, for as long as the tree lives. A leaf that stops turning is a leaf whose colony has died, and from orbit you can watch one go out.",
-  real:"Ants have farmed fungus for more than fifty million years, and other ants plant and guard trees. Under a fixed sun, a leaf aimed well stays aimed.",guess:"Turning living leaves on purpose. Weaver ants already pull leaves into place in teams."}]},
+  real:"Ants have farmed fungus for tens of millions of years, and other ants plant and guard trees. Under a fixed sun, a leaf aimed well stays aimed.",guess:"Turning living leaves on purpose. Weaver ants already pull leaves into place in teams."}]},
 {id:"under",n:"Under",dial:"An ocean beneath twenty kilometres of ice",look:"There is no sky. Nobody here knows that.",
  t:"The ship melted its way in and let go. Below the ice lies a sea with no surface, warmed from beneath and black from end to end. Whatever lives there has never seen a star, and has no way to suspect one.",
  S:{biome:"subglacial",g:.8},sp:[

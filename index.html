@@ -7,6 +7,9 @@
 <meta name="description" content="A speculative evolution lab. Describe a creature, splice a real animal or bend a world, and see what biology allows, what it costs and where it breaks.">
 <meta property="og:title" content="The Personal Biologist"><meta property="og:type" content="website">
 <meta property="og:description" content="Create monstrous and beautiful creatures, grounded in real science.">
+<meta property="og:url" content="https://personal-biologist.pages.dev/"><meta property="og:site_name" content="The Personal Biologist">
+<link rel="canonical" href="https://personal-biologist.pages.dev/">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"The Personal Biologist","url":"https://personal-biologist.pages.dev/","description":"A free speculative evolution lab. Describe a creature, splice a real animal or bend a world, and see what biology allows, what it costs and where it breaks.","applicationCategory":"EducationalApplication","operatingSystem":"Any web browser","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <meta name="theme-color" content="#06110c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2l12 7v14l-12 7-12-7V9z' fill='%2306110c' stroke='%236ff0b0' stroke-width='2'/%3E%3Cpath d='M11 9c0 7 10 7 10 14M21 9c0 7-10 7-10 14M12.500 12h7M12.500 20h7' fill='none' stroke='%236ff0b0' stroke-width='2'/%3E%3C/svg%3E">
 <meta name="claude:search" content="The Personal Biologist: a speculative evolution lab for worldbuilders, teachers and tabletop games. Describe a creature or power and it finds real biological routes, costs and breaking points. Includes a creature lab with ten anatomy views and editing on the drawing, limits explorer, why-questions, hybrids, family trees, food webs, population genetics, a splicing chamber, myths, a codex, challenges and a concept sheet with image prompts.">
@@ -108,7 +111,7 @@ details.grp>summary .cnt{margin-left:10px;font:500 13px var(--mono);color:#04140
 .pins span{position:absolute;left:32px;top:3px;white-space:nowrap;font-size:13px;font-weight:600;line-height:24px;padding:0 8px;border-radius:7px;background:#04140cd9;color:var(--ink);opacity:0;transition:opacity .15s;pointer-events:none}
 .pins .lf span{left:auto;right:32px}.pins button:hover span,.pins button:focus-visible span,.pins button[aria-pressed=true] span{opacity:1}
 .pull .pins button:not([aria-pressed=true]){opacity:.25}
-.dl{border:1px solid var(--ln2);border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#06170fcc}.dl h4{margin:0 0 6px;font-size:16px}.dl .dv{margin:0 0 8px;font-size:15px}.dl ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 18px}.dl li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-top:1px solid var(--ln)}.dl li span{color:var(--dim)}.dl li b{font-weight:600;text-align:right}.dl li.bad b{color:#ff9a78}
+.chgs{border:1px solid var(--ln2);border-radius:12px;padding:12px 14px;margin:0 0 12px;background:#06170fcc}.chgs h4{margin:0 0 6px;font-size:16px}.chgs .dv{margin:0 0 8px;font-size:15px}.chgs ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:4px 18px}.chgs li{display:flex;justify-content:space-between;gap:10px;font-size:14px;padding:4px 0;border-top:1px solid var(--ln)}.chgs li span{color:var(--dim)}.chgs li b{font-weight:600;text-align:right}.chgs li.bad b{color:#ff9a78}
 #live.in [data-st=pins],#live.in [data-st=earth]{display:none}
 .pins .lead{position:absolute;inset:0;width:100%;height:100%}.pins .lead path{fill:none;stroke:#7dffd0;stroke-opacity:.42;stroke-width:1}
 .pins button[data-li]{left:0;top:0;width:auto;height:auto;min-height:26px;cursor:pointer;touch-action:manipulation}
@@ -223,7 +226,7 @@ td.n{color:var(--dim);font-size:14px}
 .players li{display:grid;grid-template-columns:minmax(0,1fr) 44px 48px 44px 44px;gap:4px;align-items:center;margin-bottom:6px}
 .players b{font:600 22px var(--hd);text-align:center;color:var(--mint)}
 .players .btn{padding:0}
-.bst{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:10px}
+.bst{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:14px}.cp{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}.cp .card p{margin:6px 0}.cpH{margin:16px 0 8px}.lp{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:10px}.lp[hidden]{display:none}.lpb{display:flex;align-items:center;gap:8px;flex:0 1 260px}.lpb select{min-width:0;flex:1}.lp p{flex-basis:100%;margin:0}
 .bst .card{padding:10px}
 footer{border-top:1px solid var(--ln);padding:22px 0 40px;color:var(--dim);font-size:14px}
 [hidden]{display:none!important}
@@ -255,7 +258,7 @@ footer{border-top:1px solid var(--ln);padding:22px 0 40px;color:var(--dim);font-
 .assumed{margin-top:8px;font-size:14px;color:#c8d8cf}.assumed b{color:#ffd27a;font-weight:600}
 
 nav{gap:2px}nav a{padding:0 12px}
-@media(max-width:860px){header{position:static}nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;gap:3px;padding-bottom:8px}nav a{justify-content:center;padding:0 2px;font-size:14px;background:var(--pn)}html{scroll-padding-top:12px}}
+@media(max-width:860px){header{position:static}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;gap:3px;padding-bottom:8px}nav a{justify-content:center;padding:0 2px;font-size:14px;background:var(--pn)}html{scroll-padding-top:12px}}
 .lab2{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"side stage" "side below";grid-template-rows:auto 1fr;gap:16px 18px;align-items:start;padding:16px 0 40px}
 .stage{grid-area:stage}.side{grid-area:side;position:sticky;top:80px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin}.below{grid-area:below}
 @media(max-width:980px){.lab2{grid-template-columns:minmax(0,1fr);grid-template-areas:"stage" "side" "below"}.side{position:static;max-height:none}}
@@ -365,7 +368,7 @@ nav{gap:2px}nav a{padding:0 12px}
 .warnline{border-left:3px solid var(--coral);background:#1e0f0a;padding:8px 12px;border-radius:0 8px 8px 0;margin:0 0 10px;font-size:15px}
 .scanhd{display:flex;justify-content:space-between;gap:8px;font:600 12.5px/1 var(--mono,ui-monospace,monospace);letter-spacing:.06em;text-transform:uppercase;color:var(--mint2);padding:9px 12px;border-bottom:1px solid var(--ln)}
 .scanbox{position:relative;background:radial-gradient(130% 100% at 50% 15%,#0c2318,#040f0a)}.scanbox:before,.scanbox:after{content:"";position:absolute;width:20px;height:20px;border:2px solid var(--mint);opacity:.75}.scanbox:before{left:10px;top:10px;border-right:0;border-bottom:0}.scanbox:after{right:10px;bottom:10px;border-left:0;border-top:0}
-.spl .dl ul{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}.spl .dl li{overflow:hidden}.spl .dl li b{white-space:nowrap}.spl .dl li span{min-width:0}
+.spl .chgs ul{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}.spl .chgs li{overflow:hidden}.spl .chgs li b{white-space:nowrap}.spl .chgs li span{min-width:0}
 @media(max-width:900px){.spl{grid-template-columns:1fr}.spl .ctrl{position:static;max-height:none}.spec{grid-template-columns:1fr}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
@@ -377,7 +380,7 @@ nav{gap:2px}nav a{padding:0 12px}
   <span><b id="brandName">The Personal Biologist</b><small id="brandSub">Speculative evolution laboratory</small></span>
  </a>
  <nav class="main" aria-label="Sections">
-  <a href="#start">Home</a><a href="#worlds">Worlds</a><a href="#lab">Lab</a><a href="#learn">Learn</a><a href="#play">Play</a>
+  <a href="#start">Home</a><a href="#worlds">Worlds</a><a href="#lab">Lab</a><a href="#saved">Saved</a><a href="#learn">Learn</a><a href="#play">Play</a>
  </nav>
 </div></header>
 
@@ -393,13 +396,21 @@ nav{gap:2px}nav a{padding:0 12px}
 
 <section data-v="worlds" hidden>
  <div id="v-saga"><h2 class="sgt">The Long Planting</h2><div id="sgIntro"></div><div id="sgTabs" class="scroll" role="tablist" aria-label="Worlds"></div><div id="sgOut"></div></div>
- <div class="panel more"><h2>More worlds to get lost in</h2><p class="muted">These belong to the people who made them. Nothing here is copied from them. Go and see what they imagined.</p>
+ <div class="panel more"><h2>Worlds made by other people</h2><p class="muted">The seven worlds above were invented for this site. These were not: they belong to the people who made them, and nothing here is copied from them. Go and see what they imagined.</p>
  <div class="tips"><div class="card"><h4><a href="https://sites.google.com/site/worldofserina/" target="_blank" rel="noopener">Serina</a></h4><p>A moon seeded with a handful of Earth animals, canaries among them, and left alone for hundreds of millions of years.</p></div>
  <div class="card"><h4><a href="https://sagan4.org/" target="_blank" rel="noopener">Sagan 4</a></h4><p>An alien world built since 2006 by more than 100 artists. Anyone can join and add a species.</p></div>
  <div class="card"><h4><a href="https://planetfuraha.blogspot.com/" target="_blank" rel="noopener">Furahan Biology and Allied Matters</a></h4><p>Gert van Dijk works out how alien animals would really walk, fly and see.</p></div>
  <div class="card"><h4><a href="https://en.wikipedia.org/wiki/After_Man" target="_blank" rel="noopener">After Man</a></h4><p>Dougal Dixon's 1981 book, set 50 million years after us. Much of this whole art form starts here.</p></div>
  <div class="card"><h4><a href="https://www.scientificamerican.com/blog/tetrapod-zoology/speculative-zoology-a-discussion/" target="_blank" rel="noopener">Speculative zoology, a discussion</a></h4><p>Palaeontologist Darren Naish on which invented animals hold up and which do not.</p></div>
  <div class="card"><h4><a href="https://concavenator.neocities.org/specbio" target="_blank" rel="noopener">The big list</a></h4><p>A reading list of speculative biology books, sites and projects.</p></div></div></div>
+</section>
+
+<section data-v="saved" hidden>
+ <div class="hero"><h2>Saved creatures</h2><p id="svN"></p></div>
+ <div class="row" id="svU" style="margin-bottom:14px" hidden></div>
+ <div class="bst" id="bestiary"></div>
+ <h3 style="margin-top:28px">Got a code from someone?</h3>
+ <div class="row"><input type="text" id="svIn" placeholder="Paste a creature code" aria-label="Creature code" style="flex:1 1 260px;max-width:460px"><button class="btn" id="svLoad">Open it</button></div>
 </section>
 
 <section data-v="learn" hidden>
@@ -409,6 +420,14 @@ nav{gap:2px}nav a{padding:0 12px}
  <li><a href="https://esapubs.org/archive/ecol/E090/184/metadata.htm" target="_blank" rel="noopener">PanTHERIA</a>: typical weights of most of the wild mammals.</li>
  <li><a href="https://paleobiodb.org/" target="_blank" rel="noopener">Paleobiology Database</a>: when extinct animals lived.</li>
  <li><a href="https://en.wikipedia.org/wiki/Intermembral_index" target="_blank" rel="noopener">Intermembral index</a>: arm length against leg length in apes, monkeys and people.</li>
+ <li><a href="https://today.duke.edu/2018/05/details-look-sharp-people-may-be-blurry-their-pets" target="_blank" rel="noopener">Caves, Brandley and Johnsen 2018</a>: how sharply about 600 species see. Used in "Its view".</li>
+ <li><a href="https://pubmed.ncbi.nlm.nih.gov/21212930/" target="_blank" rel="noopener">Hart and others 2011</a>: 17 kinds of shark, none with more than one kind of colour sensor.</li>
+ <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3630094" target="_blank" rel="noopener">Meredith and others 2013</a>: how whales lost their colour vision.</li>
+ <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7927609" target="_blank" rel="noopener">Spider leg study, 2021</a>: two joints in each spider leg have no straightening muscle.</li>
+ <li><a href="https://annualreviews.org/content/journals/10.1146/annurev-physiol-031620-094629" target="_blank" rel="noopener">Giraffe circulation review</a>: about 200 mmHg at the heart.</li>
+ <li><a href="https://www.miketaylor.org.uk/dino/hokkanen/Size-Hokkanen.html" target="_blank" rel="noopener">Hokkanen 1986</a>: how heavy a land animal's bones could let it get.</li>
+ <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4932926" target="_blank" rel="noopener">Olkowicz and others 2016</a>: how tightly bird brains pack their nerve cells.</li>
+ <li><a href="https://si.edu/es/newsdesk/releases/ant-agriculture-began-66-million-years-ago-aftermath-asteroid-doomed-dinosaurs" target="_blank" rel="noopener">Schultz and others 2024</a>: when ants began to farm.</li>
  <li><a href="https://www.phylopic.org/" target="_blank" rel="noopener">PhyloPic</a>: outlines used to check body shapes by eye. None are shown here.</li>
  <li><a href="https://teara.govt.nz/en/bats/page-2" target="_blank" rel="noopener">Te Ara</a>: how New Zealand's bats walk on folded wings.</li></ul>
  <p class="small muted">Body shapes, food needs, speeds and lifespans of invented animals are worked out from general rules. Treat them as good estimates, not measurements.</p></div>
@@ -423,6 +442,7 @@ nav{gap:2px}nav a{padding:0 12px}
     <button class="verd" id="sVerdB" title="See why"><span class="dots" id="sDots"></span><b id="sVerd"></b></button>
    </div>
    <div class="scan"><div id="scanner" hidden></div><div id="live"><div class="st-ui" id="stUi"><button data-st="walk" aria-pressed="false">Walk</button><button data-st="pins" aria-pressed="true">Points</button><button data-st="earth" aria-pressed="false">On Earth</button><button data-st="out" aria-label="Zoom out">−</button><button data-st="in" aria-label="Zoom in">+</button></div></div><div class="sweep" id="sweep"></div><div class="pv" id="pvTag" hidden></div></div>
+   <div class="lp" id="lp"><div class="seg in" id="lpT" role="group" aria-label="Time of day"><button data-tod="day">Day</button><button data-tod="dusk">Dusk</button><button data-tod="night">Night</button></div><label class="lpb"><span class="small muted">Place</span><select id="lpB" aria-label="Show it in another place"></select></label><button class="btn sm" id="lpA" hidden>Let it adapt here</button><p class="small muted" id="lpN" aria-live="polite" hidden></p></div>
    <div class="vw" id="views" role="group" aria-label="What to look at"></div>
    <div id="info" aria-live="polite"></div>
    <div class="under">
@@ -457,8 +477,6 @@ nav{gap:2px}nav a{padding:0 12px}
   <div class="below">
    <div class="tabs scroll" role="tablist" id="tabs"></div>
    <div class="dos" id="dossier" role="tabpanel"></div>
-   <h3 style="margin-top:10px">Saved creatures</h3><p class="small muted">Kept in this browser.</p>
-   <div class="bst" id="bestiary"></div>
   </div>
  </div>
 </section>
@@ -484,7 +502,7 @@ nav{gap:2px}nav a{padding:0 12px}
   <aside class="ctrl panel" aria-label="Chamber controls" id="splCtrl"></aside>
   <div id="splMain"></div>
  </div>
- <h3 style="margin-top:26px">Your specimens</h3><p class="small muted">Kept in this browser.</p><div class="bst" id="splShelf"></div>
+ <p class="small muted" style="margin-top:26px">Specimens you keep go to <a href="#saved">Saved</a>.</p>
 </section>
 
 <section data-v="library" hidden>
@@ -513,7 +531,9 @@ nav{gap:2px}nav a{padding:0 12px}
 </section>
 </main>
 <footer><div class="wrap">
- <p>Everything is computed on this page from built-in data: real scaling laws (Kleiber, Jerison, Damuth, Hirt and others), physiology and examples from living and fossil species, and rules about natural selection. The creatures are reasoned speculation, not predictions, and the numbers are estimates, usually good to within a factor of two. The drawings are diagrams.</p>
+ <p>Everything is computed on this page from built-in data: real scaling laws (Kleiber, Jerison, Damuth, Hirt and others), physiology and examples from living and fossil species, and rules about natural selection. The creatures are reasoned speculation, not predictions, and the numbers are estimates, usually good to within a factor of two. The drawings are simplified.</p>
+ <p>Also as plain pages: <a href="https://personal-biologist.pages.dev/read/">Everything</a> · <a href="https://personal-biologist.pages.dev/read/about/">How sure is this?</a> · <a href="https://personal-biologist.pages.dev/read/legends/">Legends</a> · <a href="https://personal-biologist.pages.dev/read/limits/">Limits</a> · <a href="https://personal-biologist.pages.dev/read/why/">Why animals look like that</a> · <a href="https://personal-biologist.pages.dev/read/questions/">Questions</a> · <a href="https://personal-biologist.pages.dev/read/animals/">Animals</a> · <a href="https://personal-biologist.pages.dev/read/gene-edits/">Gene edits</a> · <a href="https://personal-biologist.pages.dev/read/solutions/">How bodies cope</a> · <a href="https://personal-biologist.pages.dev/read/worlds/">Worlds</a></p>
+ <noscript><p>The lab needs JavaScript. The plain pages above work without it.</p></noscript>
 </div></footer>
 <script src="js/data-life.js"></script>
 <script src="js/data-text.js"></script>
@@ -537,6 +557,8 @@ nav{gap:2px}nav a{padding:0 12px}
 <script src="js/vague.js"></script>
 <script src="js/inside.js"></script>
 <script src="js/gl.js"></script>
+<script src="js/solutions.js"></script>
+<script src="js/pov.js"></script>
 <script src="js/stage.js"></script>
 <script src="js/lore2.js"></script>
 <script src="js/fieldnotes.js"></script>

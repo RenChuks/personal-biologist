@@ -1,0 +1,97 @@
+/* Writes the plain-text side of the site from the same data the lab uses, so the two can never disagree.
+   Run from the folder that holds index.html:  node tools/make-pages.js
+   Makes: read/ (web pages that need no JavaScript), robots.txt, sitemap.xml, llms.txt, llms-full.txt */
+const fs=require("fs"),path=require("path"),vm=require("vm");
+const SITE="https://personal-biologist.pages.dev/",NAME="The Personal Biologist",DAY=process.argv[2]||new Date().toISOString().slice(0,10);
+const files=[...fs.readFileSync("index.html","utf8").matchAll(/<script src="(js\/[^"]+)"/g)].map(m=>m[1]).filter(f=>!/\/(app|gl|stage|pov)\.js$/.test(f));
+const W={console,Math,JSON,Date,setTimeout,clearTimeout,performance:{now:()=>0}};W.window=W;W.self=W;W.localStorage={getItem:()=>null,setItem(){}};W.addEventListener=()=>{};W.document={createElement:()=>({getContext:()=>null,style:{}}),addEventListener(){},getElementById:()=>null,querySelector:()=>null};
+vm.createContext(W);for(const f of files)vm.runInContext(fs.readFileSync(f,"utf8"),W,{filename:f});const PB=W.PB;
+const E=s=>String(s==null?"":s).replace(/&(?!amp;|lt;|gt;|quot;)/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"),cap=s=>s?s[0].toUpperCase()+s.slice(1):"",slug=s=>String(s).toLowerCase().replace(/&/g,"and").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const P=[];/* every page: path, title, description, html, plain text */
+const H=(n,t)=>({h:n,t}),T=t=>({p:t}),L=a=>({l:a}),K=(t,u)=>({a:u,t}),TB=(h,r)=>({th:h,tr:r});
+const rel=p=>"../".repeat(p.split("/").filter(Boolean).length)||"./";
+const html=(b,p)=>b.map(x=>x.h?`<h${x.h}${x.h===2?` id="${slug(x.t)}"`:""}>${E(x.t)}</h${x.h}>`:x.l?`<ul>${x.l.map(q=>`<li>${typeof q==="string"?E(q):`<a href="${/^https?:/.test(q.a)?E(q.a):rel(p)+q.a}">${E(q.t)}</a>${q.d?": "+E(q.d):""}`}</li>`).join("")}</ul>`:x.th?`<div class="tw"><table><thead><tr>${x.th.map(q=>`<th scope="col">${E(q)}</th>`).join("")}</tr></thead><tbody>${x.tr.map(r=>`<tr>${r.map((q,i)=>i?`<td>${E(q)}</td>`:`<th scope="row">${E(q)}</th>`).join("")}</tr>`).join("")}</tbody></table></div>`:x.a?`<p><a class="go" href="${/^https?:/.test(x.a)?E(x.a):rel(p)+x.a}">${E(x.t)}</a></p>`:`<p>${E(x.p)}</p>`).join("\n");
+const text=b=>b.map(x=>x.h?"\n"+"#".repeat(x.h+1)+" "+x.t:x.l?x.l.map(q=>"- "+(typeof q==="string"?q:q.t+(q.d?": "+q.d:"")+(/^https?:/.test(q.a)?" "+q.a:""))).join("\n"):x.th?"| "+x.th.join(" | ")+" |\n|"+x.th.map(()=>"---").join("|")+"|\n"+x.tr.map(r=>"| "+r.join(" | ")+" |").join("\n"):x.a?"":x.p).filter(Boolean).join("\n");
+const add=(p,t,d,b,o)=>P.push(Object.assign({p,t,d,b},o));
+const short=(s,n=155)=>{s=String(s).replace(/\s+/g," ");if(s.length<=n)return s;return s.slice(0,n-1).replace(/\s+\S*$/,"")+"…"};
+
+/* about */
+add("read/about/","How it works and how sure it is","What The Personal Biologist measures, what it estimates, what it guesses, and where the numbers come from.",[
+ T("The Personal Biologist is a free speculative evolution lab. You describe a creature, start from a real animal or bend a world, and it works out what biology allows, what that costs and where it breaks. It runs in the browser from fixed rules and data. No AI writes the answers, there is no account and nothing you make is sent anywhere."),
+ H(2,"What is measured"),L(["Body weights, brain weights and resting energy use of real animals, where published measurements exist.","How bone, blood pressure, heat, breathing and speed change with body size, from published scaling rules.","Which animals have which abilities, and which crosses between species have been recorded."]),
+ H(2,"What is estimated"),L(["Food needs, top speeds and lifespans of invented animals. Expect them to be right to within about a factor of two.","Dates in deep time. They come from fossils and from DNA clocks, and the two often disagree by millions of years. Every date here is approximate.","Skin temperature, blood pressure limits and the body shapes in the drawings."]),
+ H(2,"What is a guess"),L(["Extra limbs. No backboned animal has ever grown a working third pair of limbs over generations, so anything with one is marked a long shot.","How invented animals behave. In the seven worlds, each guess is labelled as a guess."]),
+ H(2,"What it is not"),T("It is a tool for thinking, teaching and worldbuilding. It is not peer reviewed and it does not predict what will evolve. If you find a mistake, please report it on the project's public page."),K("Report a mistake or read the code","https://github.com/RenChuks/personal-biologist")]);
+
+/* legends */
+const legends=PB.MYTHS,ASK={dwarf:"Could fantasy dwarves exist?",sasquatch:"Could Sasquatch or Bigfoot exist?",bigfoot:"Could Sasquatch or Bigfoot exist?",thunderbird:"Could a thunderbird or a roc exist?",roc:"Could a thunderbird or a roc exist?",wildman:"Could a wild man of the woods exist?"};
+legends.forEach(m=>{const b=[T(m.leg),H(2,"The short answer"),T(m.verdict),H(2,"What stands in the way"),L(m.prob),H(2,"What nature has really done"),...m.real.flatMap(r=>[H(3,r[0]),T(r[1])]),H(2,"Ways it could work"),...m.routes.flatMap(r=>[H(3,r.t),T(r.d)])];if(m.src)b.push(H(2,"Checked against"),L(m.src.map(s=>({t:s[0],a:s[1]}))));b.push(K("Build it in the lab","#library/myths"));
+ add(`read/legends/${slug(m.id)}/`,(Object.keys(ASK).filter(k=>m.n.toLowerCase().replace(/ /g,"").includes(k)&&!/giant/i.test(m.n)).map(k=>ASK[k])[0]||`Could a ${m.n.toLowerCase().replace(/^(the|a|an) /,"")} exist?`)+" The real biology",short(m.verdict),b,{up:["read/legends/","Legends"],k:m.n,art:1})});
+legends.forEach((m,i)=>{const q=P[P.length-legends.length+i];if(/^Could a [aeiou]/.test(q.t)&&!/^Could a (uni|eu)/.test(q.t))q.t=q.t.replace("Could a ","Could an ")});
+add("read/legends/","Legends and monsters, checked against real biology",`${legends.length} creatures from myth and fiction: what stops them, what real animals come close and what could work.`,[T("For each one: the problems, the real animals that come closest, and the versions that could work."),{l:legends.map(m=>({t:m.n,a:`read/legends/${slug(m.id)}/`,d:m.verdict}))}]);
+
+/* limits */
+add("read/limits/","How big, fast and deep can life go?","Ten limits on living bodies: flying, standing, breathing, heat and more. Why each wall is there, what moves it and how sure the number is.",PB.LIMITS.flatMap(l=>[H(2,l.q),T(l.why),H(3,"What moves the limit"),L(l.move),H(3,"The rule used here"),T(cap(l.f)+"."),H(3,"How sure is it?"),T(l.sure)]).concat(K("Try the numbers yourself","#limits")));
+/* why */
+add("read/why/","Why are animals built the way they are?",`${PB.WHY.length} questions about real animals, with the answers: necks, stripes, giants, eyes and more.`,PB.WHY.flatMap(w=>[H(2,w.q),T(cap(w.o[w.a])+"."),...w.why.map(T),T("The bigger idea: "+w.big)]).concat(K("Play these as puzzles","#why")));
+/* questions */
+add("read/questions/","Evolution questions, answered",`${PB.QA.length} short answers about evolution, bodies and invented creatures.`,PB.QA.flatMap(q=>[H(2,q.q),...[].concat(q.a).map(T)]),{faq:PB.QA.map(q=>[q.q,[].concat(q.a).join(" ")])});
+/* laws */
+add("read/laws/","The rules of body size and life",`${PB.RULES.length} rules that connect size, strength, heat, food, speed and life, with who found them.`,PB.RULES.flatMap(r=>[H(2,r.n),r.f?T(r.f):null,T(r.d),r.src?T("Source: "+r.src):null].filter(Boolean)));
+/* traits */
+{const g={};for(const k in PB.TRAITS){const t=PB.TRAITS[k];(g[t.c]=g[t.c]||[]).push(t)}add("read/traits/","What bodies can do, how it evolves and what it costs",`${Object.keys(PB.TRAITS).length} abilities and body parts: why they evolve, how they form, who has them and the price.`,Object.entries(g).flatMap(([c,a])=>[H(2,c),...a.flatMap(t=>[H(3,t.n),T(t.why),T("How: "+t.how),T("Seen in: "+t.ex.join(", ")+"."),t.cost?T("The price: "+t.cost):null].filter(Boolean))]))}
+/* coping */
+{const N={};(PB.LIMITS||[]).forEach(l=>N[l.id]=l.n);const nm={support:"Holding up a huge weight",blood:"Getting blood to a high head",heat:"Losing heat",cold:"Keeping warm",breath:"Getting enough air",flight:"Staying in the air",food:"Finding enough food",brain:"Feeding a big brain",neck:"Carrying a long neck",hot:"Shedding heat",water:"Living with little water",herd:"Living in huge numbers",climb:"Climbing when heavy"};add("read/solutions/","How real animals get round their limits","Extra hearts, many stomachs, hollow bones and other ways real bodies cope with size, height, heat and hunger.",Object.entries(PB.WAYS).flatMap(([k,a])=>[H(2,nm[k]||cap(k)),...a.flatMap(w=>[H(3,w.t),T(w.how),T("Seen in: "+w.who+"."),T("The price: "+w.cost),T(PB.EVW[w.ev]+".")])]))}
+/* gene edits */
+add("read/gene-edits/","Gene edits scientists have really made",`${PB.MODS.length} real experiments that changed an animal's body, with a source for each.`,PB.MODS.flatMap(m=>[H(2,m.n),T(m.what),T("What was really done: "+m.real),m.warn?T("Keep in mind: "+m.warn):null,{l:[{t:m.who,a:m.url}]}].filter(Boolean)).concat(K("Open the Splicing chamber","#splice")));
+/* animals */
+const wt=k=>k>=1000?+(k/1000).toPrecision(3)+" t":k>=1?+k.toPrecision(3)+" kg":k>=.001?+(k*1000).toPrecision(3)+" g":+(k*1e6).toPrecision(2)+" mg";
+add("read/animals/","The 110 real animals in the lab","Typical adult weight, chromosome count and family group of the 110 real species the lab can start from.",[T("Weights are typical adult values; real animals vary a lot, and males and females can differ. The time beside each group is roughly when its living members last shared an ancestor."),TB(["Animal","Typical weight","Chromosomes","Group","Group is about this old"],PB.SPECIES.map(s=>{const q=s.p&&s.p[0]||["",""];return[cap(s.n),wt(s.kg),s.chr||"not listed",cap(q[0]),q[1]?q[1]+" million years":""]}))]);
+/* hybrids */
+{const nm=k=>{const s=PB.SPECIES.find(z=>z.k===k);return s?s.n:k};add("read/hybrids/","Which animals can have young together?",`${Object.keys(PB.KNOWNHY).length} crosses between species or breeds that have been recorded or tried, and what happened.`,Object.entries(PB.KNOWNHY).flatMap(([k,v])=>[H(2,k.split("|").map(nm).map(cap).join(" and ")),T(cap(v[0])+"."),T(v[1])]).concat(K("Try another pair in the lab","#splice")))}
+/* worlds */
+PB.SAGA.worlds.forEach(w=>add(`read/worlds/${slug(w.id)}/`,`${w.n}: ${w.dial}`,short(w.t),[T(w.dial+". "+w.look),T(w.t),...w.sp.flatMap(s=>[H(2,s.n),T(cap(s.k)+"."),T(s.t),T("What is real: "+s.real),T("What is a guess: "+s.guess)]),K("See them in 3D","#worlds")],{up:["read/worlds/","The Long Planting"],k:w.n,art:1}));
+add("read/worlds/",PB.SAGA.title+": seven worlds, one story",short(PB.SAGA.intro[1]),[...PB.SAGA.intro.map(T),{l:PB.SAGA.worlds.map(w=>({t:w.n,a:`read/worlds/${slug(w.id)}/`,d:w.dial}))},...PB.SAGA.end.map(T)]);
+
+const TOP=P.filter(p=>!p.up);
+add("read/","Everything in the lab, as plain pages","The whole library of The Personal Biologist as plain pages: legends, limits, animals, gene edits, worlds and the rules behind them.",[T("The lab itself is interactive. These pages hold the same facts and stories as plain text, for reading, searching and quoting."),{l:TOP.map(p=>({t:p.t,a:p.p,d:p.d}))},K("Open the lab","")]);
+
+const css=`:root{color-scheme:dark}*{box-sizing:border-box}body{margin:0;background:#06110c;color:#e2efe6;font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}main,header,footer{max-width:760px;margin:0 auto;padding:0 20px}header{padding-top:22px;font-size:15px}a{color:#6ff0b0}h1{font:600 clamp(28px,5vw,40px)/1.12 "Chakra Petch","IBM Plex Sans",system-ui,sans-serif;margin:26px 0 12px}h2{font:600 23px/1.2 "Chakra Petch","IBM Plex Sans",system-ui,sans-serif;margin:38px 0 8px}h3{font-size:18px;line-height:1.3;margin:22px 0 4px}p{margin:.4em 0 .8em}li{margin:.35em 0}.go{display:inline-block;margin:18px 0;padding:11px 18px;border-radius:10px;background:#6ff0b0;color:#06110c;font-weight:600;text-decoration:none}:focus-visible{outline:2px solid #6ff0b0;outline-offset:3px}.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid #1d3d2e;font-weight:400;vertical-align:top}thead th{color:#9dbbaa;font-weight:600}footer{color:#9dbbaa;font-size:15px;padding:40px 20px 60px}`;
+fs.rmSync("read",{recursive:true,force:true});
+for(const q of P){const url=SITE+q.p,r=rel(q.p),crumbs=[[NAME,SITE]];if(q.p!=="read/")crumbs.push(["Library",SITE+"read/"]);if(q.up)crumbs.push([q.up[1],SITE+q.up[0]]);crumbs.push([q.k||q.t,url]);
+ const ld=[{"@context":"https://schema.org","@type":q.art?"Article":"CollectionPage",[q.art?"headline":"name"]:q.t,description:q.d,url,inLanguage:"en",isAccessibleForFree:true,dateModified:DAY,isPartOf:{"@type":"WebSite",name:NAME,url:SITE}},{"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:crumbs.map((c,i)=>({"@type":"ListItem",position:i+1,name:c[0],item:c[1]}))}];if(q.faq)ld[0]={"@context":"https://schema.org","@type":"FAQPage",url,inLanguage:"en",mainEntity:q.faq.map(f=>({"@type":"Question",name:f[0],acceptedAnswer:{"@type":"Answer",text:f[1]}}))};
+ fs.mkdirSync(q.p,{recursive:true});fs.writeFileSync(q.p+"index.html",`<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${E(q.t)} | ${NAME}</title>
+<meta name="description" content="${E(q.d)}">
+<link rel="canonical" href="${url}">
+<meta property="og:title" content="${E(q.t)}"><meta property="og:description" content="${E(q.d)}"><meta property="og:type" content="${q.art?"article":"website"}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="${NAME}">
+<meta name="theme-color" content="#06110c">
+<style>${css}</style>
+<script type="application/ld+json">${JSON.stringify(ld).replace(/</g,"\\u003c")}</script>
+</head>
+<body>
+<header><a href="${r}">${NAME}</a>${q.p!=="read/"?` / <a href="${r}read/">Library</a>`:""}${q.up?` / <a href="${r}${q.up[0]}">${E(q.up[1])}</a>`:""}</header>
+<main>
+<h1>${E(q.t)}</h1>
+${html(q.b,q.p)}
+</main>
+<footer><p>Numbers and dates are approximate. <a href="${r}read/about/">How sure is this?</a></p></footer>
+</body>
+</html>
+`)}
+fs.writeFileSync("robots.txt",`# Everyone is welcome here, search engines and AI tools included.
+User-agent: *
+Allow: /
+
+Sitemap: ${SITE}sitemap.xml
+`);
+fs.writeFileSync("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["",...P.map(p=>p.p)].map(p=>`<url><loc>${SITE+p}</loc><lastmod>${DAY}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+const intro=`# ${NAME}\n\n> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 110 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.\n\nAnswers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.\n`;
+fs.writeFileSync("llms.txt",intro+`\n## Pages\n\n- [The lab](${SITE}): the interactive site; it needs JavaScript\n${TOP.map(p=>`- [${p.t}](${SITE+p.p}): ${p.d}`).join("\n")}\n\n## Legends\n\n${P.filter(p=>/^read\/legends\/./.test(p.p)).map(p=>`- [${p.k}](${SITE+p.p}): ${p.d}`).join("\n")}\n\n## Everything in one file\n\n- [Full text](${SITE}llms-full.txt)\n`);
+fs.writeFileSync("llms-full.txt",intro+P.filter(p=>p.p!=="read/"&&p.p!=="read/legends/").map(p=>`\n\n---\n\n## ${p.t}\n\nPage: ${SITE+p.p}\n\n${text(p.b)}`).join("")+"\n");
+const all=P.map(p=>p.t+p.d+html(p.b,p.p)).join(" "),bad=all.match(/.{30}(undefined|NaN|\[object|&lt;[a-z]).{30}/g);
+console.log(P.length,"pages;",fs.statSync("llms-full.txt").size,"bytes of text; suspicious:",bad?bad.slice(0,8):"none");

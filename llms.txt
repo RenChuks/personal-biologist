@@ -1,0 +1,66 @@
+# The Personal Biologist
+
+> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 110 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
+
+Answers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.
+
+## Pages
+
+- [The lab](https://personal-biologist.pages.dev/): the interactive site; it needs JavaScript
+- [How it works and how sure it is](https://personal-biologist.pages.dev/read/about/): What The Personal Biologist measures, what it estimates, what it guesses, and where the numbers come from.
+- [Legends and monsters, checked against real biology](https://personal-biologist.pages.dev/read/legends/): 38 creatures from myth and fiction: what stops them, what real animals come close and what could work.
+- [How big, fast and deep can life go?](https://personal-biologist.pages.dev/read/limits/): Ten limits on living bodies: flying, standing, breathing, heat and more. Why each wall is there, what moves it and how sure the number is.
+- [Why are animals built the way they are?](https://personal-biologist.pages.dev/read/why/): 23 questions about real animals, with the answers: necks, stripes, giants, eyes and more.
+- [Evolution questions, answered](https://personal-biologist.pages.dev/read/questions/): 54 short answers about evolution, bodies and invented creatures.
+- [The rules of body size and life](https://personal-biologist.pages.dev/read/laws/): 30 rules that connect size, strength, heat, food, speed and life, with who found them.
+- [What bodies can do, how it evolves and what it costs](https://personal-biologist.pages.dev/read/traits/): 179 abilities and body parts: why they evolve, how they form, who has them and the price.
+- [How real animals get round their limits](https://personal-biologist.pages.dev/read/solutions/): Extra hearts, many stomachs, hollow bones and other ways real bodies cope with size, height, heat and hunger.
+- [Gene edits scientists have really made](https://personal-biologist.pages.dev/read/gene-edits/): 14 real experiments that changed an animal's body, with a source for each.
+- [The 110 real animals in the lab](https://personal-biologist.pages.dev/read/animals/): Typical adult weight, chromosome count and family group of the 110 real species the lab can start from.
+- [Which animals can have young together?](https://personal-biologist.pages.dev/read/hybrids/): 55 crosses between species or breeds that have been recorded or tried, and what happened.
+- [The Long Planting: seven worlds, one story](https://personal-biologist.pages.dev/read/worlds/): It carried Earth in its holds: cats, crows, spiders, whales, and nine thousand sleeping people. The crew died in the second century of the voyage. The…
+
+## Legends
+
+- [Dragon](https://personal-biologist.pages.dev/read/legends/dragon/): A flying dragon is possible only as a wyvern with arm-wings, no heavier than about 250 kg on Earth, roughly a big tiger. True fire is not, but a scalding…
+- [Wyvern](https://personal-biologist.pages.dev/read/legends/wyvern/): Very plausible. Nature has built wyverns at least three times.
+- [Sea serpent](https://personal-biologist.pages.dev/read/legends/seaserpent/): Plausible: long-bodied giants have existed. Heat loss limits them to warm seas or to whales with blubber.
+- [Kraken](https://personal-biologist.pages.dev/read/legends/kraken/): Plausible at a few tonnes; ship-sinking size is not.
+- [Mermaid](https://personal-biologist.pages.dev/read/legends/mermaid/): Plausible as a seal-like human descendant with a horizontal fluke. Not plausible as the classic fish-tailed beauty.
+- [Vampire](https://personal-biologist.pages.dev/read/legends/vampire/): Small blood-drinkers are real and successful. A human-sized one is a long shot: blood is a poor, iron-loaded food for a big body.
+- [Werewolf](https://personal-biologist.pages.dev/read/legends/werewolf/): Changing shape in a night is impossible. A heavy, meat-eating human of the cold is not: Neanderthals came close. The thick fur is the lab's addition.
+- [Griffin](https://personal-biologist.pages.dev/read/legends/griffin/): As described, no. A terror bird is a real 'griffin' that once lived.
+- [Centaur](https://personal-biologist.pages.dev/read/legends/centaur/): Only from a six-limbed ancestor.
+- [Harpy](https://personal-biologist.pages.dev/read/legends/harpy/): A sapient bird is plausible; a winged human is not.
+- [Unicorn](https://personal-biologist.pages.dev/read/legends/unicorn/): Very plausible. It nearly existed.
+- [Basilisk](https://personal-biologist.pages.dev/read/legends/basilisk/): A deadly gaze is impossible, but a venom jet at the eyes is real.
+- [Gorgon](https://personal-biologist.pages.dev/read/legends/gorgon/): Living 'hair' is plausible as tentacles. Petrification is not.
+- [Hydra](https://personal-biologist.pages.dev/read/legends/hydra/): Many 'heads' make sense in a colony. Regrowing two for one, no.
+- [Troll](https://personal-biologist.pages.dev/read/legends/troll/): A giant, sun-shy ape is plausible. Turning to stone is not.
+- [Orc](https://personal-biologist.pages.dev/read/legends/orc/): Very plausible. Everything here is a dial humans could turn back.
+- [Goblin](https://personal-biologist.pages.dev/read/legends/goblin/): Very plausible. It has already happened.
+- [Elf](https://personal-biologist.pages.dev/read/legends/elf/): Plausible in a safe environment, but over hundreds of thousands of years.
+- [Dwarf (fantasy folk)](https://personal-biologist.pages.dev/read/legends/dwarf/): Very plausible.
+- [Giant](https://personal-biologist.pages.dev/read/legends/giant/): On Earth, a 3 m human would need thick, pillar-like legs. On a small world, real giants are plausible.
+- [Cyclops](https://personal-biologist.pages.dev/read/legends/cyclops/): Not as a giant, but the legend probably started with real dwarf elephants.
+- [Phoenix](https://personal-biologist.pages.dev/read/legends/phoenix/): Rebirth from ashes, no. A bird that spreads fire, yes: it exists.
+- [Fairy](https://personal-biologist.pages.dev/read/legends/fairy/): A tiny humanoid, no. A clever colony of tiny fliers, possibly.
+- [Owlbear](https://personal-biologist.pages.dev/read/legends/owlbear/): A hybrid, never. An owl-faced bear by convergence, plausible.
+- [Mimic](https://personal-biologist.pages.dev/read/legends/mimic/): Plausible, as long as it mimics something its prey trusts.
+- [Ooze](https://personal-biologist.pages.dev/read/legends/ooze/): Real oozes are slime moulds, and they are amazing, but they are not animals.
+- [Manticore](https://personal-biologist.pages.dev/read/legends/manticore/): A long shot, but venom has evolved in mammals more than once.
+- [Yeti](https://personal-biologist.pages.dev/read/legends/yeti/): Plausible biology, but the evidence says it doesn't exist.
+- [Wild man of the woods](https://personal-biologist.pages.dev/read/legends/wildman/): No hidden people, but a believable body. Great apes already do most of it.
+- [Sasquatch and Bigfoot](https://personal-biologist.pages.dev/read/legends/sasquatch/): The body is possible. The evidence that one is out there now is missing.
+- [Thunderbird and the roc](https://personal-biologist.pages.dev/read/legends/thunderbird/): On Earth, a bird that takes prey many times its own weight has already lived. One that flies away with an elephant can't.
+- [Chimera](https://personal-biologist.pages.dev/read/legends/chimera/): The monster is impossible, but the word is real. Try the chamber to see which crosses could work.
+- [Selkie](https://personal-biologist.pages.dev/read/legends/selkie/): Nobody steps out of a skin. A human line that slowly becomes more seal-like is possible, and the Bajau show how the first step looks.
+- [Wendigo](https://personal-biologist.pages.dev/read/legends/wendigo/): As an animal, a lean winter scavenger works well. The story itself is about people.
+- [Chupacabra](https://personal-biologist.pages.dev/read/legends/chupacabra/): Largely explained: a film monster, then sick coyotes.
+- [Zombie](https://personal-biologist.pages.dev/read/legends/zombie/): The dead can't walk. Parasites that change how a living animal behaves are real.
+- [Giant spider](https://personal-biologist.pages.dev/read/legends/giantspider/): A horse-sized land spider can't work on Earth. Arthropods as long as a person have lived, on land and in water.
+- [Minotaur](https://personal-biologist.pages.dev/read/legends/minotaur/): As a cross, impossible. As one animal that evolved all of it, possible given enough time.
+
+## Everything in one file
+
+- [Full text](https://personal-biologist.pages.dev/llms-full.txt)

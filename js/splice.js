@@ -72,7 +72,7 @@ giraffe|browser|savanna|tall 5
 pig|omnivore|forest|long 1.5|walker
 boar|omnivore|forest|long 1.4|walker
 afele|herbivore|savanna|tall 3.2
-asele|herbivore|forest|tall 2.7
+asele|herbivore|rainforest|tall 2.7
 mammoth|grazer|tundra|tall 3.2
 dolphin|piscivore|ocean|long 3
 orca|carnivore|ocean|long 7
@@ -137,8 +137,10 @@ ant|omnivore|forest|long .005`.split("\n").forEach(l=>{const[k,diet,biome,d,loco
 const BRN={human:[1310,61],chimp:[430,56.7],gorilla:[455,121],orangutan:[342,54.2],baboon:[175,16.1],macaque:[91,5.21],lion:[260,84],tiger:[270,195],leopard:[135,48],jaguar:[147,34.5],puma:[107,28.8],serval:[66.7,9.96],wildcat:[28.5,3.48],wolf:[119,22.7],dog:[87.6,23.7],coyote:[84.2,8.51],fox:[50.5,2.91],polar:[507,317],brownbear:[336,143],rabbit:[10.6,2.22],kangaroo:[64.6,44.8],pheasant:[3.29,.625],guineafowl:[4.2,1.62],peregrine:[6.41,.715],canary:[.848,.0171],alligator:[11.2,173],marineiguana:[1.44,4.19],giraffe:[680,965],orca:[5600,5630],dolphin:[1500,281]},
  BEQ={trex:.085,gelada:2.76,snowleopard:.975,cheetah:.975,lynx:.975,bobcat:.975,cat:.975,leopardcat:.975,jackal:1.26,pampasfox:1.26,blackbear:1.09,bison:.96,yak:.96,sheep:.96,goat:.96,cow:.96,reddeer:1.34,sika:1.34,hare:.57,rat:.76,mouse:.76,chicken:.3,turkey:.3,duck:.45,goose:.45,swan:.45,gyrfalcon:.8,eagle:.71,owl:1.04,goldfinch:.94,bluemacaw:1.23,scarletmacaw:1.23,crocodile:.034,siamcroc:.034,cornsnake:.048,kingsnake:.048,python:.05,cobra:.05,landiguana:.12,gecko:.13,greenturtle:.053,loggerhead:.053,frog:.087};
 PB.brainOf=(k,M)=>BRN[k]?{g:BRN[k][0]*Math.pow(M/BRN[k][1],k==="human"?.33:.5),n:"From brains weighed in this species."}:BEQ[k]?{g:.12*BEQ[k]*Math.pow(M*1000,2/3),n:k==="trex"?"Estimated from casts of the skull, where a crocodile's brain fills only part of the space. Experts still argue about this one.":"Typical of measured relatives."}:null;
+/* how far the place it really lives is from the average for that habitat, in °C (approximate) */
+const HOMEDT={crocodile:12,siamcroc:13,narwhal:-15,beluga:-12,bluewhale:-6,hammerhead:7,marineiguana:8,gelada:10,goat:8,peregrine:10,eagle:6,puma:8,chicken:14,macaque:12,axolotl:-4,salmon:-4,trout:-4,python:2,cornsnake:7,kingsnake:7};
 PB.stockS=k=>{const s=PB.stockOf(k);if(!s)return null;const a=PB.ANC[s.look.a],q=PB.REAL[k];
- return Object.assign(clone(PB.DEFAULT),{anc:s.look.a,size:String(s.kg),time:.01,biome:q.biome,diet:q.diet,loco:q.loco,plan:q.plan||"auto",mind:k==="human"||k==="neanderthal"?"sapient":PB.ANC[s.look.a].social==="group"&&/chimp|bonobo|gorilla|orangutan/.test(k)?"clever":"animal",nm:cap(s.n),sl:k,traits:[],block:[],press:[],sh:{}})};
+ return Object.assign(clone(PB.DEFAULT),{anc:s.look.a,size:String(s.kg),time:.01,biome:q.biome,diet:q.diet,loco:q.loco,plan:q.plan||"auto",mind:k==="human"||k==="neanderthal"?"sapient":PB.ANC[s.look.a].social==="group"&&/chimp|bonobo|gorilla|orangutan/.test(k)?"clever":"animal",nm:cap(s.n),sl:k,dt:HOMEDT[k]||0,traits:[],block:[],press:[],sh:{}})};
 const cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
 
 /* the species' own look, applied to the drawing (engine calls this) */
@@ -216,7 +218,7 @@ const MODS=PB.MODS=[
 PB.MODOF=Object.fromEntries(MODS.map(m=>[m.id,m]));
 
 /* ---------- parts you can add or take away ---------- */
-PB.PARTS=["limbF","limbH","limbN","arms","wings","tail","horns","claws","teeth","eyeN","eyes","ears","neck","head","bulk","size","legs","coat"];
+PB.DIALPARTS=["limbF","limbH","limbN","arms","wings","tail","horns","claws","teeth","eyeN","eyes","ears","neck","head","bulk","size","legs","coat"];
 
 /* ---------- build the specimen ---------- */
 PB.spliceS=X=>{const S=PB.stockS(X.k);if(!S)return null;

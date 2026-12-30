@@ -75,7 +75,7 @@ const VAGUE=PB.VAGUE=[
  V("\\b(smart|clever|genius|intelligent|sentient|sapient|wise|brainy|thinking)\\b","a mind: a big brain, a long childhood and something to teach",{S:{mind:"sapient"},traits:["bigbrain","longchild"]}),
  V("\\b(magic\\w*|supernatural|enchanted|mystical|spell)\\b","magic is not on the menu, so the lab looks for a real mechanism that does the same job",{}),
  V("\\b(fire[- ]?breath\\w*|breathes? fire|flame\\w*|fiery|pyro\\w*)\\b","the nearest real thing: a chemical spray, as the bombardier beetle fires at 100 °C",{traits:["bombardier"]}),
- V("\\b(electric\\w*|lightning|shock\\w*|taser)\\b","an electric organ, as in the electric eel at 600 volts",{traits:["electricorgan","electro"]}),
+ V("\\b(electric\\w*|lightning|shock\\w*|taser)\\b","an electric organ, as in the electric eel at up to 860 volts",{traits:["electricorgan","electro"]}),
  V("\\b(ice|icy|frost\\w*|freezing|cryo\\w*|snow\\w*)\\b","a body built for cold: antifreeze blood, thick coat, short limbs",{traits:["antifreeze","thickcoat","shortlimbs"],S:{biome:"ice"}}),
  V("\\b(psychic|telepath\\w*|mind reading|mind control)\\b","no animal reads minds. The nearest real senses are electric fields and ultrasound",{traits:["electro","echolocation"]}),
  V("\\b(shape ?shift\\w*|morph\\w*|changeling|transform\\w*)\\b","colour and texture change, as in octopus skin. No animal changes its skeleton",{traits:["chromato","mimicry"]}),

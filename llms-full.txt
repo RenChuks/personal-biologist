@@ -1,0 +1,3872 @@
+# The Personal Biologist
+
+> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 110 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
+
+Answers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.
+
+
+---
+
+## How it works and how sure it is
+
+Page: https://personal-biologist.pages.dev/read/about/
+
+The Personal Biologist is a free speculative evolution lab. You describe a creature, start from a real animal or bend a world, and it works out what biology allows, what that costs and where it breaks. It runs in the browser from fixed rules and data. No AI writes the answers, there is no account and nothing you make is sent anywhere.
+
+### What is measured
+- Body weights, brain weights and resting energy use of real animals, where published measurements exist.
+- How bone, blood pressure, heat, breathing and speed change with body size, from published scaling rules.
+- Which animals have which abilities, and which crosses between species have been recorded.
+
+### What is estimated
+- Food needs, top speeds and lifespans of invented animals. Expect them to be right to within about a factor of two.
+- Dates in deep time. They come from fossils and from DNA clocks, and the two often disagree by millions of years. Every date here is approximate.
+- Skin temperature, blood pressure limits and the body shapes in the drawings.
+
+### What is a guess
+- Extra limbs. No backboned animal has ever grown a working third pair of limbs over generations, so anything with one is marked a long shot.
+- How invented animals behave. In the seven worlds, each guess is labelled as a guess.
+
+### What it is not
+It is a tool for thinking, teaching and worldbuilding. It is not peer reviewed and it does not predict what will evolve. If you find a mistake, please report it on the project's public page.
+
+---
+
+## Could a dragon exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/dragon/
+
+A huge, winged, fire-breathing reptile that hoards treasure.
+
+### The short answer
+A flying dragon is possible only as a wyvern with arm-wings, no heavier than about 250 kg on Earth, roughly a big tiger. True fire is not, but a scalding chemical spray is.
+
+### What stands in the way
+- Four legs plus two wings means six limbs, and every backboned animal has four.
+- The largest known flier, the pterosaur Quetzalcoatlus, had a 10–11 m wingspan but weighed only about 200–250 kg.
+- No animal has ever made fire.
+
+### What nature has really done
+
+#### Wings
+Pterosaurs, bats and birds all built wings from their arms, never from extra limbs.
+
+#### Launching
+Big pterosaurs vaulted into the air on all four limbs, like a pole-vaulter, instead of running and flapping.
+
+#### Fire
+Bombardier beetles mix chemicals that react at about 100 °C and spray them in pulses. That is the closest nature comes. A gas such as methane from gut fermentation could burn, but it needs a spark, and no animal makes one.
+
+#### Hoard
+Crocodiles and birds swallow stones (gastroliths) to grind food. A 'treasure hoard' could start as a pile of bright stones, the way bowerbirds collect blue objects to court mates.
+
+#### Scales and armour
+Crocodiles have bony skin plates (osteoderms), but armour is heavy, so a flier would carry little.
+
+### Ways it could work
+
+#### A wyvern-style giant flier
+Wings from the arms, as in pterosaurs. Thicker air and a little extra oxygen make a big flier possible.
+
+#### A true six-limbed dragon
+Only possible if its ancestors already had six limbs, so this uses the six-limbed alien lineage on a low-gravity world.
+
+#### A flightless fire-drake
+A giant venomous monitor lizard, like Komodo dragons or its much bigger extinct cousin Megalania (Varanus priscus), whose weight is very uncertain.
+
+---
+
+## Could a wyvern exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/wyvern/
+
+A two-legged dragon whose forelimbs are wings.
+
+### The short answer
+Very plausible. Nature has built wyverns at least three times.
+
+### What stands in the way
+- Mostly none: this is simply the design every real vertebrate flier uses.
+
+### What nature has really done
+
+#### Body plan
+Pterosaurs, birds and bats are all 'wyverns': two legs and two arm-wings.
+
+#### Venomous tail
+Stingrays have venomous tail spines, and some extinct birds may have had spiked wings.
+
+#### Size
+Quetzalcoatlus stood as tall as a giraffe on the ground.
+
+### Ways it could work
+
+#### A giant bat-wyvern
+Bats are limited to about 1.6 kg on Earth by their energy budget; thick air and lower gravity raise the ceiling.
+
+#### A bird-of-prey wyvern
+Haast's eagle hunted 200 kg moa with talons the size of a tiger's claws.
+
+---
+
+## Could a sea serpent exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/seaserpent/
+
+An immense snake-like monster of the open sea.
+
+### The short answer
+Plausible: long-bodied giants have existed. Heat loss limits them to warm seas or to whales with blubber.
+
+### What stands in the way
+- Long, thin bodies lose heat fast and swim inefficiently at huge sizes.
+
+### What nature has really done
+
+#### Oarfish
+The giant oarfish reaches about 8 m and is probably the source of many sightings.
+
+#### Basilosaurus
+An early whale up to about 18 m long with a long, serpentine body (about 40 million years ago).
+
+#### Sea snakes
+True sea snakes are venomous and breathe air; Titanoboa, a freshwater snake, reached 13 m.
+
+### Ways it could work
+
+#### A giant sea snake
+A snake lineage takes to warm open ocean, as sea kraits and sea snakes have.
+
+#### A serpent whale
+A whale that re-elongates, like Basilosaurus did.
+
+---
+
+## Could a kraken exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/kraken/
+
+A ship-sized squid or octopus that drags sailors under.
+
+### The short answer
+Plausible at a few tonnes; ship-sinking size is not.
+
+### What stands in the way
+- Squid are short-lived and soft-bodied; growing huge in one or two years needs abundant food.
+
+### What nature has really done
+
+#### Colossal squid
+The colossal squid reaches about 500 kg, with the largest eyes of any animal (about 27 cm).
+
+#### Giant squid
+Architeuthis reaches about 12–13 m including its long tentacles.
+
+#### Sperm whales
+Their skin is scarred by squid suckers, proof of real battles in the deep.
+
+### Ways it could work
+
+#### An abyssal giant
+Deep-sea gigantism: cold water slows metabolism and lengthens life.
+
+---
+
+## Could a mermaid exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/mermaid/
+
+A human above the waist and a fish below.
+
+### The short answer
+Plausible as a seal-like human descendant with a horizontal fluke. Not plausible as the classic fish-tailed beauty.
+
+### What stands in the way
+- A mammal's tail beats up and down, like a dolphin's; only fish and reptiles swing their tails side to side. A real 'mermaid' would have a horizontal fluke.
+- Long hair and a bare upper body lose heat fast in water; real marine mammals carry thick blubber.
+- A human face drags; sea mammals have smooth, tapered heads.
+
+### What nature has really done
+
+#### Breath-holding
+The Bajau 'sea nomads' of Southeast Asia evolved larger spleens for diving, linked to a gene variant (PDE10A).
+
+#### Sea cows
+Sailors' mermaid sightings were probably manatees and dugongs.
+
+#### Echolocation
+Toothed whales echolocate; some blind humans click their tongues to do it too.
+
+### Ways it could work
+
+#### A fully aquatic human descendant
+Humans pushed into the sea for 15 million years: the body becomes a seal or dolphin, not a fish.
+
+#### Shore-diving 'merfolk'
+A few million years of diving for food: an otter-like human.
+
+---
+
+## Could a vampire exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/vampire/
+
+A pale, sun-shunning humanoid that lives on blood.
+
+### The short answer
+Small blood-drinkers are real and successful. A human-sized one is a long shot: blood is a poor, iron-loaded food for a big body.
+
+### What stands in the way
+- Blood is about 80% water. A litre holds only about 800 kcal, almost all of it protein, so a human-sized drinker needs about 2.5 litres a day.
+- That much blood carries roughly a hundred times the iron a person should eat in a day. Iron overload would kill it unless it evolved special ways to dump iron.
+- Living on protein alone is dangerous: humans fall ill when protein exceeds about a third of their energy.
+
+### What nature has really done
+
+#### Vampire bats
+They drink about half their body weight in blood a night, start urinating within minutes of feeding and have genes adapted for iron and protein handling.
+
+#### Heat vision
+Vampire bats sense the warmth of veins with infrared-sensitive nose pits.
+
+#### Anticoagulants
+Their saliva contains draculin, which stops blood clotting.
+
+#### Sharing
+Vampire bats regurgitate blood to starving roost-mates, and remember who helped them.
+
+#### Sun-shunning
+Nocturnal, depigmented animals sunburn easily: no curse required.
+
+### Ways it could work
+
+#### A giant vampire bat
+Vampire bats scaled up. The audit shows why big blood-drinkers struggle.
+
+#### A blood-drinking human descendant
+Sapient, nocturnal and pale, living alongside the large mammals it feeds from.
+
+---
+
+## Could a werewolf exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/werewolf/
+
+A person who becomes a wolf. Beast-men run through European story from Greece to Scandinavia.
+
+### The short answer
+Changing shape in a night is impossible. A heavy, meat-eating human of the cold is not: Neanderthals came close. The thick fur is the lab's addition.
+
+### What stands in the way
+- A body cannot rebuild its bones or change its mass in minutes. Growing bone and muscle takes weeks to months, and the material has to come from food.
+- No adult mammal rebuilds its skull into another shape, and a wolf's long snout is a different build from a human face.
+- Moonlight is a real signal in biology, but it sets calendars, not transformations. Many corals spawn on set nights after a full moon.
+
+### What nature has really done
+
+#### Beast-men in the oldest stories
+In Greek myth, Zeus turns King Lycaon into a wolf as a punishment. In the Norse Völsunga saga, Sigmund and Sinfjötli put on enchanted wolf skins and cannot take them off until the tenth day. The word lycanthrope is simply Greek for wolf-man.
+
+#### The wild man of the woods
+Medieval Europe also told of the woodwose, a man covered in hair who lived outside the village. By the 1100s he was almost always described with a full coat. He has his own entry here.
+
+#### Was he a Neanderthal?
+It's a popular idea and there is no evidence for it. Neanderthals died out about 40,000 years ago, far too long for a clear memory to survive. The lab treats it as a good starting point for a creature, not as history.
+
+#### Hairy people
+Congenital hypertrichosis covers the face and body in hair. Only about 50 cases of the best-known form are on record since the Middle Ages, so it can't explain a belief held across a continent. The first well-documented person, Petrus Gonsalvus, lived in the 1500s.
+
+#### Rabies
+A bite really can pass on a disease that changes behaviour. Rabies travels in saliva, reaches the brain, and can bring confusion, aggression and trouble swallowing water.
+
+#### Porphyria
+Often named as the cause. Some forms do bring blistering in sunlight, extra hair or reddish teeth, but doctors who have looked at the idea find the match weak, and patients have been hurt by the comparison.
+
+#### A real meat-eating human
+Neanderthals had stockier bodies and heavier bones than ours. Chemistry in their bones points to a diet heavy in meat, mostly large plant-eaters such as reindeer and horses. How hairy they were is unknown, because hair almost never fossilises.
+
+### Ways it could work
+
+#### A cold-country hunting hominid
+A Neanderthal-like body pushed further by cold: heavy bones, a thick coat, a better nose and pack hunting. This is the closest a human line gets to a wolf-man.
+
+#### A moon-timed wolf people
+Thinking canids whose hunting and breeding follow the moon, with a seasonal change of coat.
+
+#### Seasonal were-humans
+A human descendant that grows a heavy coat and turns to meat each winter. The change takes weeks, and the ability took ten million years.
+
+### Checked against
+- Lycanthrope, word history https://www.etymonline.com/word/lycanthropy
+- Sigmund and the wolf skins https://en.wikipedia.org/wiki/Sigmund
+- Porphyria and the vampire myth https://www.atlasobscura.com/articles/myth-medical-explanation-vampirism-porphyria
+- Hypertrichosis portraits https://journals.openedition.org/apparences/1283
+- Neanderthal diet, Max Planck https://www.mpg.de/12728073/neandertals-main-food-source-was-definitely-meat
+
+---
+
+## Could a griffin exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/griffin/
+
+A lion's body with an eagle's head and wings.
+
+### The short answer
+As described, no. A terror bird is a real 'griffin' that once lived.
+
+### What stands in the way
+- Six limbs on a vertebrate.
+- A lion's weight is far too much to fly on Earth.
+
+### What nature has really done
+
+#### Fossil origin
+Historian Adrienne Mayor suggested the legend grew from Protoceratops skeletons, beaked dinosaurs found by ancient gold miners in Central Asia.
+
+#### Terror birds
+Phorusrhacids were 2–3 m flightless birds with eagle-like beaks that hunted mammals.
+
+### Ways it could work
+
+#### A six-limbed alien griffin
+A six-limbed predator on a thick-air world.
+
+#### A terror bird
+A flightless bird of prey that runs down mammals.
+
+---
+
+## Could a centaur exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/centaur/
+
+A human torso on a horse's body.
+
+### The short answer
+Only from a six-limbed ancestor.
+
+### What stands in the way
+- Six limbs on a vertebrate.
+- Two sets of lungs and hearts? A real centaur has one chest in the horse body and a narrow upright 'neck-torso'.
+
+### What nature has really done
+
+#### Six-limbed animals
+Insects and other arthropods have six legs; praying mantises already raise the front pair as grabbing 'arms'.
+
+### Ways it could work
+
+#### A six-limbed alien centaur
+The front pair of limbs rises to become arms.
+
+#### The nearest Earth version
+A sapient hoofed mammal would keep four legs and use its lips and tongue as hands.
+
+---
+
+## Could a harpy exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/harpy/
+
+A bird with a human head and torso.
+
+### The short answer
+A sapient bird is plausible; a winged human is not.
+
+### What stands in the way
+- Flight caps brain weight.
+- Arms cannot be both wings and hands.
+
+### What nature has really done
+
+#### Harpy eagle
+The real harpy eagle has talons longer than a grizzly's claws and hunts monkeys and sloths.
+
+#### Clever birds
+Crows and parrots solve multi-step puzzles with brains under 20 g.
+
+### Ways it could work
+
+#### A sapient bird of prey
+Feet become the hands, the beak a tool.
+
+#### A grounded harpy
+Gives up flight for a bigger brain, as the kakapo gave up flight for weight.
+
+---
+
+## Could a unicorn exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/unicorn/
+
+A horse with a single spiralled horn.
+
+### The short answer
+Very plausible. It nearly existed.
+
+### What stands in the way
+- Nothing serious: single horns exist.
+
+### What nature has really done
+
+#### The Siberian unicorn
+Elasmotherium, a 3.5-tonne rhino with one huge horn, survived until about 39,000 years ago.
+
+#### Narwhals
+Medieval 'unicorn horns' were narwhal tusks, a spiralled tooth up to 3 m.
+
+#### Rhino horn
+Rhino horns are packed keratin, like hair, not bone.
+
+### Ways it could work
+
+#### A single-horned horse
+A median horn grown for sexual display and fighting.
+
+---
+
+## Could a basilisk exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/basilisk/
+
+A serpent king whose gaze kills.
+
+### The short answer
+A deadly gaze is impossible, but a venom jet at the eyes is real.
+
+### What stands in the way
+- A gaze cannot kill: eyes only take light in.
+
+### What nature has really done
+
+#### Spitting cobras
+They aim venom at the eyes from about 2.5 m, causing intense pain and possible blindness.
+
+#### Crowns
+Many snakes and lizards display crests and hoods.
+
+#### The real basilisk
+Basiliscus lizards sprint across water on their hind legs.
+
+### Ways it could work
+
+#### A spitting serpent king
+Venom sprayed at the eyes is the grounded 'deadly gaze'.
+
+---
+
+## Could a gorgon exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/gorgon/
+
+A woman with living snakes for hair whose gaze turns people to stone.
+
+### The short answer
+Living 'hair' is plausible as tentacles. Petrification is not.
+
+### What stands in the way
+- Separate snakes would need their own brains and digestion.
+- Nothing turns flesh to stone.
+
+### What nature has really done
+
+#### Head tentacles
+The star-nosed mole has 22 fleshy touch-tentacles on its nose; octopus arms have their own nerve centres.
+
+#### Paralysis
+The blue-ringed octopus carries tetrodotoxin that paralyses within minutes.
+
+### Ways it could work
+
+#### Tentacle-crowned sapients
+A land octopus descendant with a crown of semi-independent, venomous arms.
+
+---
+
+## Could a hydra exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/hydra/
+
+A many-headed serpent that grows two heads for each one cut off.
+
+### The short answer
+Many 'heads' make sense in a colony. Regrowing two for one, no.
+
+### What stands in the way
+- Two-headed snakes occur but rarely survive: the heads fight over food and steering.
+
+### What nature has really done
+
+#### Hydra
+The real freshwater Hydra regrows its whole body from small pieces and shows almost no ageing.
+
+#### Regeneration
+Axolotls regrow limbs and parts of the brain; planarian worms regrow heads.
+
+### Ways it could work
+
+#### A regenerating serpent
+A snake with axolotl-style regeneration.
+
+#### A colonial hydra
+A cnidarian colony with many feeding 'heads', which is how real colonial animals work.
+
+---
+
+## Could a troll exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/troll/
+
+A huge, ugly, regenerating brute that turns to stone in daylight.
+
+### The short answer
+A giant, sun-shy ape is plausible. Turning to stone is not.
+
+### What stands in the way
+- Giant size means slow healing, not fast.
+
+### What nature has really done
+
+#### Gigantopithecus
+An ape that may have weighed up to about 300 kg, in southern China until somewhere between 295,000 and 215,000 years ago.
+
+#### Sunlight
+Nocturnal, depigmented skin burns quickly in UV; a cave or night giant would avoid the sun.
+
+### Ways it could work
+
+#### A nocturnal mountain giant
+A giant ape of the night.
+
+---
+
+## Could an orc exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/orc/
+
+A tusked, muscular, warlike humanoid.
+
+### The short answer
+Very plausible. Everything here is a dial humans could turn back.
+
+### What stands in the way
+- None serious: tusks and robust bodies are well within primate biology.
+
+### What nature has really done
+
+#### Tusks
+Male mandrills have canines about 4.5 cm long. Our ancestors' canines shrank only in the last few million years, so the genes are still there.
+
+#### Robust hominins
+Paranthropus had huge jaws, a skull crest and massive cheek teeth.
+
+#### Brow ridges
+Homo erectus and Neanderthals had heavy brows.
+
+### Ways it could work
+
+#### A tusked, robust human descendant
+Fierce competition between males brings back big canines.
+
+---
+
+## Could a goblin exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/goblin/
+
+A small, cunning, cave-dwelling humanoid.
+
+### The short answer
+Very plausible. It has already happened.
+
+### What stands in the way
+- None: small humans have evolved at least twice.
+
+### What nature has really done
+
+#### Island dwarfism
+Homo floresiensis, about 1.1 m tall, lived on Flores until about 50,000 years ago; Homo luzonensis was also small.
+
+### Ways it could work
+
+#### Island-dwarfed humans
+Scarce food on an island shrinks a lineage within a few hundred thousand years.
+
+---
+
+## Could an elf exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/elf/
+
+A tall, slender, long-lived people.
+
+### The short answer
+Plausible in a safe environment, but over hundreds of thousands of years.
+
+### What stands in the way
+- Long life evolves only where few things kill you young.
+
+### What nature has really done
+
+#### Ageing theory
+The disposable soma theory: bodies invest in repair only if they are likely to live long enough to benefit.
+
+#### Island opossums
+Opossums on a predator-free island age more slowly than mainland ones (Austad, 1993).
+
+#### Long-lived mammals
+Bowhead whales can live over 200 years.
+
+### Ways it could work
+
+#### Safe, slow-ageing humans
+Remove predators and many dangers, and selection favours slower ageing.
+
+---
+
+## Could fantasy dwarves exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/dwarf/
+
+Short, stocky, bearded mountain miners.
+
+### The short answer
+Very plausible.
+
+### What stands in the way
+- None serious.
+
+### What nature has really done
+
+#### Highlanders
+Tibetans carry a version of the EPAS1 gene, inherited from Denisovans, that helps at altitude.
+
+#### Cold bodies
+Allen's rule: cold-adapted mammals have short limbs and stocky bodies to save heat.
+
+### Ways it could work
+
+#### High-altitude humans
+Thin, cold air rewards barrel chests, short limbs and strong blood.
+
+---
+
+## Could a giant exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/giant/
+
+A human scaled up to many metres tall.
+
+### The short answer
+On Earth, a 3 m human would need thick, pillar-like legs. On a small world, real giants are plausible.
+
+### What stands in the way
+- The square-cube law: double the height and weight rises eightfold but bone strength only fourfold.
+- The tallest recorded human, Robert Wadlow (2.72 m), needed leg braces and died at 22.
+
+### What nature has really done
+
+#### Gigantopithecus
+Probably about 3 m tall standing, but it walked on all fours.
+
+#### Gravity
+On a world of 0.4 g, a 4 m biped is far easier.
+
+### Ways it could work
+
+#### A low-gravity giant
+Reduce gravity and giants become possible.
+
+---
+
+## Could a cyclops exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/cyclops/
+
+A one-eyed giant.
+
+### The short answer
+Not as a giant, but the legend probably started with real dwarf elephants.
+
+### What stands in the way
+- Cyclopia in mammals is a fatal developmental defect, caused by faulty Sonic hedgehog signalling.
+
+### What nature has really done
+
+#### The skull clue
+Palaeontologist Othenio Abel suggested in 1914 that dwarf elephant skulls, with one large central nasal opening, inspired the myth.
+
+#### Real one-eyed animals
+The copepod Cyclops and the water flea Daphnia have a single central eye.
+
+### Ways it could work
+
+#### The elephants behind the myth
+Island-dwarfed elephants of the Mediterranean.
+
+---
+
+## Could a phoenix exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/phoenix/
+
+A fiery bird reborn from its own ashes.
+
+### The short answer
+Rebirth from ashes, no. A bird that spreads fire, yes: it exists.
+
+### What stands in the way
+- No animal survives burning.
+
+### What nature has really done
+
+#### Firehawks
+Black kites, whistling kites and brown falcons in Australia carry burning sticks to spread fires and flush prey (Bonta et al., 2017).
+
+#### Fire-chasers
+Melanophila beetles fly towards forest fires using infrared sensors, to lay eggs in burnt wood.
+
+#### Rebirth
+Many plants need fire to release seeds.
+
+### Ways it could work
+
+#### A fire-spreading raptor
+A kite that lives by fire.
+
+---
+
+## Could a fairy exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/fairy/
+
+A tiny, winged, clever humanoid.
+
+### The short answer
+A tiny humanoid, no. A clever colony of tiny fliers, possibly.
+
+### What stands in the way
+- Six limbs again (arms, legs, wings).
+- Tiny brains: a 5 cm humanoid's brain would weigh well under a gram.
+
+### What nature has really done
+
+#### Tiny brains
+The wasp Megaphragma has about 7,400 neurons and still flies, finds hosts and mates.
+
+#### Colony minds
+A honeybee swarm chooses its new home by a quorum vote among scouts.
+
+### Ways it could work
+
+#### A clever flying colony
+Tiny individuals, intelligence pooled in the hive.
+
+#### A tiny clever bird
+A dwarf parrot-descendant pushes the limits of small brains.
+
+---
+
+## Could an owlbear exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/owlbear/
+
+A bear with an owl's head, beak and feathers.
+
+### The short answer
+A hybrid, never. An owl-faced bear by convergence, plausible.
+
+### What stands in the way
+- Feathers and beaks belong to birds; mammals use different genes.
+- Hybrids between birds and mammals are impossible: over 300 million years apart.
+
+### What nature has really done
+
+#### Convergence
+A nocturnal bear could evolve a stiff facial ruff of fur that funnels sound to the ears, as barn owls' facial discs do.
+
+#### Night hunting
+Bears' smell is already superb; owls add silent approach and directional hearing.
+
+### Ways it could work
+
+#### A night-hunting 'owl-faced' bear
+Nocturnal life rebuilds a bear's face for hearing.
+
+---
+
+## Could a mimic exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/mimic/
+
+A monster disguised as an object, waiting for prey.
+
+### The short answer
+Plausible, as long as it mimics something its prey trusts.
+
+### What stands in the way
+- Real mimics copy food or harmless things, not furniture, because their prey evolved alongside them.
+
+### What nature has really done
+
+#### Aggressive mimicry
+Anglerfish lures, orchid mantises that look like flowers and alligator snapping turtles with worm-like tongues.
+
+#### Decorator crabs
+They stick algae and sponges on their shells to look like rocks.
+
+### Ways it could work
+
+#### A rock-mimic cave crab
+A big ambush crab disguised as stone, with a lure.
+
+---
+
+## Could an ooze exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/ooze/
+
+A creeping, dissolving blob of slime.
+
+### The short answer
+Real oozes are slime moulds, and they are amazing, but they are not animals.
+
+### What stands in the way
+- Big, soft animals need some structure to move and breathe.
+
+### What nature has really done
+
+#### Slime moulds
+Physarum is a single giant cell that solves mazes and mapped Tokyo's rail network in an experiment.
+
+#### Sea slugs and jellies
+Many soft animals are mostly water.
+
+### Ways it could work
+
+#### A slime-coated, transparent octopus descendant
+The lab models animals, so this is its closest 'ooze'.
+
+---
+
+## Could a manticore exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/manticore/
+
+A lion with a scorpion's stinging tail.
+
+### The short answer
+A long shot, but venom has evolved in mammals more than once.
+
+### What stands in the way
+- Venom is rare in large mammals.
+
+### What nature has really done
+
+#### Venomous mammals
+Platypus spurs, shrews, solenodons and slow lorises are all venomous.
+
+#### Tail spikes
+Stegosaurus 'thagomizers' and stingray barbs.
+
+### Ways it could work
+
+#### A venom-tailed big cat
+A cat that evolves a venomous tail spur.
+
+---
+
+## Could a yeti exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/yeti/
+
+A huge, hairy ape of the high snows.
+
+### The short answer
+Plausible biology, but the evidence says it doesn't exist.
+
+### What stands in the way
+- Very little food at high altitude.
+
+### What nature has really done
+
+#### Samples tested
+DNA from 'yeti' hair and bones turned out to come from bears and a dog (Lindqvist et al., 2017).
+
+#### Snow apes
+Japanese macaques live in snowy mountains and bathe in hot springs.
+
+### Ways it could work
+
+#### A snow ape
+A large ape adapted to cold and altitude.
+
+---
+
+## Could a wild man of the woods exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/wildman/
+
+A hairy man who lives in the forest, outside every village and law. Woodwose in England, wilder Mann in Germany.
+
+### The short answer
+No hidden people, but a believable body. Great apes already do most of it.
+
+### What stands in the way
+- People don't grow fur by living outdoors. A full coat would need many generations of selection, or a rare gene.
+- Humans have relied on tools, fire and other people for a very long time. One person alone in a northern winter has little chance.
+
+### What nature has really done
+
+#### An old idea
+The type goes back at least to Enkidu, the hairy man of the wild in the Epic of Gilgamesh. A Spanish church text from the 800s or 900s already mentions a wild-man dance.
+
+#### Medieval Europe
+By the 1100s he was almost always described as covered in hair except for the hands, feet and face. He is carved on English churches and turns up in German romances.
+
+#### Hairy people
+Petrus Gonsalvus, born in the Canary Islands in the 1500s, and several of his children had hair over their faces. They were painted and shown at European courts.
+
+#### Living apes
+Gorillas and orangutans show that a large, hairy, mostly quiet forest ape is a perfectly good design. They just never lived in medieval Europe.
+
+### Ways it could work
+
+#### A cold-forest ape
+A gorilla line moved north: thicker coat, heavier build, and fat laid down for winter.
+
+#### A forest human
+Our own line, gone back to the woods for a few million years: hairier, stronger, active at night.
+
+### Checked against
+- Wild man https://en.wikipedia.org/wiki/Wild_man
+- British Library: a field guide to wodewoses https://www.bl.uk/stories/blogs/posts/a-field-guide-to-wodewoses
+- Hypertrichosis portraits https://journals.openedition.org/apparences/1283
+
+---
+
+## Could Sasquatch or Bigfoot exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/sasquatch/
+
+A tall, hairy, two-legged ape of the North American forest that leaves huge footprints.
+
+### The short answer
+The body is possible. The evidence that one is out there now is missing.
+
+### What stands in the way
+- A species needs a breeding population, not one animal. That many giant apes should have left bones, bodies or DNA, and none has been confirmed.
+- No fossil ape has ever been found in the Americas. Monkeys got there; apes, as far as anyone knows, did not, until humans.
+
+### What nature has really done
+
+#### A real giant ape
+Gigantopithecus blacki lived in southern China. It is known from about 2,000 teeth and four jawbones, and is estimated at about 3 metres and 200 to 300 kg. With no other bones, that size is an inference. It died out between 295,000 and 215,000 years ago.
+
+#### Bears
+A 2024 study compared sightings with black bear numbers across the US and Canada. Where there are more bears there are more Bigfoot reports, even after allowing for people and forest. That suggests many are bears, though it can't prove it for any one sighting.
+
+#### The footprints
+The name Bigfoot took off with tracks found at Bluff Creek, California, in 1958. When Ray Wallace died in 2002, his family said he had made them with carved wooden feet. Some researchers dispute that the carvings match.
+
+### Ways it could work
+
+#### A North American great ape
+If apes had reached the cold forests of the northwest: heavy, upright, thick-coated, eating whatever the season gives.
+
+#### Something like Gigantopithecus
+A giant forest ape with heavy jaws for tough plants. The real animal's body is unknown, so everything below the jaw here is the lab's guess.
+
+### Checked against
+- Zhang and others 2024, Nature https://www.nature.com/articles/s41586-023-06900-0.pdf
+- Sightings and black bears https://www.livescience.com/animals/bears/bigfoot-sasquatch-nope-its-probably-just-a-black-bear-unless-you-live-in-florida
+- Ray Wallace https://en.wikipedia.org/wiki/Raymond_L._Wallace
+
+---
+
+## Could a thunderbird or a roc exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/thunderbird/
+
+Birds big enough to darken the sky. The thunderbird brings storms in many Native American traditions; the roc of Arabian tales carries off elephants.
+
+### The short answer
+On Earth, a bird that takes prey many times its own weight has already lived. One that flies away with an elephant can't.
+
+### What stands in the way
+- The power needed to fly climbs faster with size than the muscle to supply it. The heaviest flying bird known weighed about 70 kg.
+- Lifting prey costs even more than lifting yourself, so nothing that flies could carry an elephant.
+- Only pterosaurs flew at greater weights, and they launched with their wing-arms, which birds can't do.
+
+### What nature has really done
+
+#### The heaviest flying bird
+Argentavis of Argentina weighed about 70 kg. Its wingspan is argued over, because so little of the wing is known; older figures of 7 metres are now doubted.
+
+#### The widest wings
+Pelagornis sandersi, a seabird, is estimated at 6.1 to 7.4 metres across, with a much lighter body.
+
+#### An eagle that hunted giants
+Haast's eagle of New Zealand weighed roughly 10 to 18 kg and hunted moa many times heavier than itself. It died out some 500 to 600 years ago, so people did live alongside it.
+
+#### The heaviest bird of all
+The elephant birds of Madagascar averaged up to about 650 kg in the largest kind. They couldn't fly.
+
+### Ways it could work
+
+#### A giant soaring hunter
+At the weight of the heaviest flying bird known. It rides rising air and eats where it kills.
+
+#### The same bird in thicker air
+Air two and a half times as dense and weaker gravity both make flight cheaper. To get a bigger bird, change the planet.
+
+### Checked against
+- Pelagornis and Argentavis (Ksepka 2014) https://pmc.ncbi.nlm.nih.gov/articles/PMC4115518
+- Haast's eagle, NZ Birds Online https://www.nzbirdsonline.org.nz/species/haasts-eagle
+- Elephant birds (Hansford and Turvey 2018) https://pmc.ncbi.nlm.nih.gov/articles/PMC6170582
+
+---
+
+## Could a chimera exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/chimera/
+
+A lion in front, a goat in the middle and a serpent behind.
+
+### The short answer
+The monster is impossible, but the word is real. Try the chamber to see which crosses could work.
+
+### What stands in the way
+- Body parts can't be joined like bricks. A body grows from one embryo in which every part signals to its neighbours.
+- Lions, goats and snakes are far too distantly related to have young together. Mammals and reptiles parted more than 300 million years ago.
+
+### What nature has really done
+
+#### Real chimeras exist
+In biology a chimera is one animal built from two sets of cells. It can happen in people when two early embryos fuse, and many never find out.
+
+#### The sheep-goat
+In 1984 researchers combined sheep and goat embryos and got living animals made of both. That is not a hybrid: every cell is either sheep or goat, side by side.
+
+#### Human and monkey cells
+In 2021 a team put human stem cells into macaque embryos in a dish. Three were still alive on day 19. On average only 3 to 4% of the cells were human, and none was implanted in an animal.
+
+### Ways it could work
+
+#### One line that grew all three
+No joining: a big cat lineage that evolved horns and a venomous bite of its own.
+
+#### A lizard with a lure for a tail
+The serpent tail taken seriously. Some real snakes wriggle a worm-like tail tip to draw prey in.
+
+### Checked against
+- Fehilly and others 1984, Nature https://www.nature.com/articles/307634a0
+- Human and monkey embryos, 2021 https://www.statnews.com/2021/04/15/international-team-creates-first-chimeric-human-monkey-embryos/
+
+---
+
+## Could a selkie exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/selkie/
+
+A seal that sheds its skin on the shore and becomes a person. Hide the skin and it can't go back. Told in Orkney, Shetland and beyond.
+
+### The short answer
+Nobody steps out of a skin. A human line that slowly becomes more seal-like is possible, and the Bajau show how the first step looks.
+
+### What stands in the way
+- Skin isn't a coat. It is living tissue fed by blood and nerves, and no mammal can take it off and live.
+- A seal's skeleton is rebuilt for swimming, with short limbs mostly inside the body. It can't unfold into walking legs.
+
+### What nature has really done
+
+#### Seals do shed
+Seals come ashore every year to moult. Elephant seals lose the outer skin along with the hair, in ragged sheets.
+
+#### Kayaks in Scottish waters
+One theory starts from the Finn-men, strangers seen in skin kayaks around Orkney in the 1600s. Writers have argued they were Sami or Inuit. It is a suggestion, not a finding.
+
+#### They came from land
+Seals descend from four-legged land carnivores, and they still come out of the water to give birth.
+
+#### Human divers
+The Bajau of Southeast Asia have spleens about 50% larger than their non-diving neighbours, even those who don't dive. It looks like a real inherited change for life in the sea.
+
+### Ways it could work
+
+#### A seal that walks
+A seal line pushed back onto land, slowly rebuilding legs that can carry weight.
+
+#### A sea people
+Our own line after ten million years of diving for a living.
+
+### Checked against
+- Selkie https://en.wikipedia.org/wiki/Selkie
+- The Orkney Finnmen legends https://publicdomainreview.org/essay/the-orkney-finnmen-legends/
+- Bajau spleens, UC Berkeley https://news.berkeley.edu/2018/04/19/enlarged-spleen-key-to-diving-endurance-of-sea-nomads/
+
+---
+
+## Could a wendigo exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/wendigo/
+
+A being of winter, hunger and greed from the traditions of Algonquian-speaking peoples of North America. Some tell of a gaunt figure, others of a giant.
+
+### The short answer
+As an animal, a lean winter scavenger works well. The story itself is about people.
+
+### What stands in the way
+- Starvation makes a body smaller and weaker. The body burns fat, then muscle, including the heart.
+- Eating people doesn't transform anyone. It can pass on disease.
+
+### What nature has really done
+
+#### What it is about
+The stories belong to living cultures and carry a warning about selfishness and taking too much. The lab builds an animal for the same winter, not the being itself.
+
+#### The antlers are modern
+The deer skull and antlers of films and games aren't in the traditional accounts. An illustration from 1944 already has antlers, and a 2001 film helped spread them.
+
+#### Kuru
+Among the Fore people of Papua New Guinea, a fatal brain disease spread through funeral feasts. It is caused by prions, often takes 10 years or more to appear, and has no cure. The practice ended around 1960.
+
+### Ways it could work
+
+#### A famine-built hunter
+A human line shaped by hungry winters: fat stored in autumn, deep sleep in the worst weeks, and a stomach that can handle old meat.
+
+#### A cold-forest scavenger
+The same winter solved by a bear line: long legs, a superb nose and a huge range walked for carcasses.
+
+### Checked against
+- Windigo, The Canadian Encyclopedia https://thecanadianencyclopedia.ca/en/article/windigo
+- Antlers in art and film https://www.mdpi.com/2313-5778/8/2/50
+- Kuru, MedlinePlus https://medlineplus.gov/ency/article/001379.htm
+
+---
+
+## Could a chupacabra exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/chupacabra/
+
+The goat-sucker: a creature said to kill livestock and drink the blood. First reported in Puerto Rico in 1995.
+
+### The short answer
+Largely explained: a film monster, then sick coyotes.
+
+### What stands in the way
+- Only three mammals live on blood alone, all of them small bats.
+- Blood is mostly water and nearly all of its energy is protein. The bigger the drinker, the harder that is to live on.
+
+### What nature has really done
+
+#### Where the look came from
+Investigator Benjamin Radford traced the spiny, big-eyed description to one witness in August 1995, who had recently seen the science-fiction film Species. Its monster looks much the same.
+
+#### The Texas animals
+Hairless blue-grey carcasses found in Texas from 2004 on were tested and turned out to be coyotes, with severe mange.
+
+#### Mange
+Tiny mites burrow into the skin. The hair falls out and the skin thickens and crusts, until a familiar animal looks like a stranger.
+
+#### The real blood drinkers
+A vampire bat can drink about half its own weight in a night. It finds warm blood with heat sensors around the nose, and its saliva stops clotting.
+
+### Ways it could work
+
+#### A bigger blood feeder
+A vampire bat line pushed to ten times the usual weight, with heat sensing and a body built to shed water.
+
+#### A coyote without a coat
+Mange does this to one animal in weeks. Here it is a permanent, healthy version.
+
+### Checked against
+- Radford's investigation https://www.livescience.com/13356-el-chupacabra-mystery-solved.html
+- Chupacabra legends in Texas https://www.texasobserver.org/chupacabra-legends-texas/
+- Vampire bats, UW-Madison https://news.cals.wisc.edu/2018/10/24/five-things-everyone-should-know-about-vampire-bats/
+
+---
+
+## Could a zombie exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/zombie/
+
+In Haiti, a dead person raised by a sorcerer, the bokor, and made to work. In films, a rotting corpse whose bite spreads.
+
+### The short answer
+The dead can't walk. Parasites that change how a living animal behaves are real.
+
+### What stands in the way
+- Muscles need oxygen and fuel delivered by blood. With no heartbeat they stop, then stiffen within hours.
+- Without oxygen, brain cells start to die within minutes.
+- Walking burns energy. A body that doesn't eat, breathe or circulate blood has no way to pay for it.
+
+### What nature has really done
+
+#### Where it comes from
+The Haitian zombi grew out of West African beliefs and the horror of plantation slavery: being made to work even after death. It doesn't bite and it isn't catching. The biting crowd is a film invention.
+
+#### The zombie ant
+The fungus Ophiocordyceps makes an ant climb, clamp its jaws on a plant and die there. It fills the jaw muscles but not the brain. How it takes control is still being worked out.
+
+#### Toxoplasma
+This parasite breeds in cats. Many studies find that infected rats lose their fear of cat smell, though not all agree. Links to human behaviour have been reported but are not settled.
+
+#### Rabies
+The real disease that spreads by biting and changes behaviour. The victim is alive throughout.
+
+### Ways it could work
+
+#### A biter that carries its passenger
+A living animal in partnership with something in its nervous system that spreads when it bites.
+
+#### An ant that fights back
+The other side of the story: a colony shaped by constant fungus attack.
+
+### Checked against
+- Zombi in Haiti, Duke University https://sites.duke.edu/ginalisgh323/zombi-in-haiti/
+- Zombie ant jaws (Mangold 2019) https://pmc.ncbi.nlm.nih.gov/articles/PMC6679347
+- Toxoplasma and cat smell https://pubmed.ncbi.nlm.nih.gov/21858053/
+
+---
+
+## Could a giant spider exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/giantspider/
+
+A spider the size of a horse, waiting in the dark.
+
+### The short answer
+A horse-sized land spider can't work on Earth. Arthropods as long as a person have lived, on land and in water.
+
+### What stands in the way
+- Double a spider's length and it weighs eight times as much, on legs only four times as strong.
+- Spiders have no heart-driven lungs like ours. Oxygen has to seep in through thin plates, called book lungs, or fine tubes, which gets harder as a body grows.
+- It has to shed its shell to grow. A heavy animal would have nothing stiff to stand on while the new one hardens.
+
+### What nature has really done
+
+#### The heaviest spider
+The Goliath birdeater reaches about 175 g, with legs spanning up to 30 cm. It rarely eats birds.
+
+#### The biggest land arthropod
+Arthropleura, a relative of millipedes, reached about 2.6 metres and perhaps 50 kg some 326 million years ago.
+
+#### It wasn't only the oxygen
+Giant arthropods are often put down to oxygen-rich air. That Arthropleura fossil is older than the oxygen peak, so oxygen can't be the whole answer. Rich food may have mattered too.
+
+#### Bigger in water
+The sea scorpion Jaekelopterus is estimated at about 2.5 metres, from a claw 46 cm long. Water held up its weight.
+
+#### Legs that work by pressure
+Spiders have no muscles to straighten some of their leg joints. They pump body fluid in instead, which is why dead spiders curl up.
+
+### Ways it could work
+
+#### A spider past the record
+Oxygen-rich, dense air and an ambush life. Even so, it stays closer to a cat than a horse.
+
+#### The sea-scorpion way
+A big armoured hunter with claws, held up by water.
+
+### Checked against
+- Arthropleura, Cambridge https://www.cam.ac.uk/stories/giantmillipede
+- Jaekelopterus (Braddy 2008) https://pmc.ncbi.nlm.nih.gov/articles/PMC2412931
+- Largest spider, Guinness https://www.guinnessworldrecords.com/world-records/463425-largest-spider-species
+- Spider leg hydraulics https://asknature.org/strategy/legs-use-hydraulics
+
+---
+
+## Could a minotaur exist? The real biology
+
+Page: https://personal-biologist.pages.dev/read/legends/minotaur/
+
+A bull's head on a man's body, kept in a maze on Crete.
+
+### The short answer
+As a cross, impossible. As one animal that evolved all of it, possible given enough time.
+
+### What stands in the way
+- Cattle and humans parted roughly 90 to 95 million years ago. No mammals anywhere near that far apart have ever had young together.
+- A bull's head is heavy and hangs from a strong, level neck. A human skull balances on top of an upright spine.
+- A cow's mouth needs a cow's gut: a four-chambered stomach and hours of chewing. A human belly has no room for it.
+
+### What nature has really done
+
+#### The animal behind it
+The aurochs, the wild ancestor of cattle, was huge. Bulls stood about 160 to 180 cm at the shoulder. The last one died in Poland in 1627.
+
+#### Bulls on Crete
+Frescoes from the palace at Knossos show people leaping over bulls. A real, dangerous animal stood at the centre of that culture.
+
+#### Where the limit is
+Crosses happen between close relatives, such as horse and donkey or lion and tiger. The young are often sterile, males most of all.
+
+### Ways it could work
+
+#### An upright horned grazer
+One hoofed line that stood up and kept its horns and its gut.
+
+#### A horned human line
+Our own body with a thicker neck, heavier jaws and horns for fighting rivals.
+
+### Checked against
+- Aurochs https://en.wikipedia.org/wiki/Aurochs
+- Human and cow split, BioNumbers https://bionumbers.hms.harvard.edu/bionumber.aspx?id=105153
+
+---
+
+## How big, fast and deep can life go?
+
+Page: https://personal-biologist.pages.dev/read/limits/
+
+
+### How heavy can something be and still fly?
+Power needed to stay up rises faster with weight than the power of muscle. Double the weight and you need more than double the muscle, until there is no room for anything else.
+
+#### What moves the limit
+- Thicker air: the wings push against more. On Titan, with thick air and a seventh of our gravity, a person could fly with strapped-on wings.
+- Weaker gravity.
+- Launching with all four limbs, as pterosaurs probably did, instead of running.
+- Soaring on rising air instead of flapping.
+
+#### The rule used here
+Limit ≈ 250 kg × air pressure ÷ gravity^1.5, anchored on the largest pterosaurs.
+
+#### How sure is it?
+Fair. Estimates of the biggest pterosaurs' weight range from 180 to 250 kg.
+
+### How big can something get on land?
+Make an animal twice as long and it weighs eight times more, but its bones are only four times stronger. Galileo worked this out in 1638.
+
+#### What moves the limit
+- Weaker gravity, the biggest lever by far.
+- Pillar legs held straight, so bone is squeezed and not bent.
+- Air-filled bones, as sauropods had.
+- Moving into water, which carries the weight.
+
+#### The rule used here
+Limit ≈ 80 t ÷ gravity³, scaled by legs.
+
+#### How sure is it?
+Rough. The heaviest dinosaurs are known from partial skeletons, with estimates that differ by half.
+
+### How big can an insect get?
+Insects have no lungs that pump blood-borne oxygen. Air drifts along branching tubes. Bigger bodies need tubes that take up more and more of the inside.
+
+#### What moves the limit
+- More oxygen, as in the Carboniferous 300 million years ago (about 30%).
+- Pumping the body to push air, as large beetles do.
+- Fewer predators: birds may matter as much as oxygen for insect size since the Cretaceous.
+- A lung, as coconut crabs have.
+
+#### The rule used here
+Limit ≈ 0.5 kg × (oxygen pressure ÷ today's)^4.
+
+#### How sure is it?
+Weak. Arthropleura was far heavier than this rule allows, which hints that it breathed in a better way. Treat the curve as an insect rule and not a law.
+
+### How high can a head be held?
+The heart has to push a column of blood uphill. Each metre costs about 78 mmHg at Earth's gravity.
+
+#### What moves the limit
+- Weaker gravity.
+- A thicker heart wall, at a steep energy cost.
+- Holding the neck level, which many sauropods may have done.
+- Tight skin on the legs, as giraffes have, to stop blood pooling.
+
+#### The rule used here
+Height = (heart pressure − 90) ÷ (78 × gravity).
+
+#### How sure is it?
+Good for the pressure itself. How sauropods coped is still argued.
+
+### How small can something be and stay warm?
+Tiny bodies have a lot of skin for very little flesh. An Etruscan shrew's heart beats up to about 1,500 times a minute to keep up.
+
+#### What moves the limit
+- Better insulation, although a thick coat on a tiny animal gets in its way.
+- Letting the body cool at night (torpor), as hummingbirds do.
+- Living in a warmer place, or in a group huddle.
+
+#### The rule used here
+Smallest mass where 4.2 × resting heat covers loss through the skin.
+
+#### How sure is it?
+Fair. Torpor lets real animals beat the curve.
+
+### How fast can something run?
+Speed rises with size, then falls. Hirt and colleagues showed in 2017 that one curve fits animals from mites to whales: big bodies need more time to accelerate than their quick fuel lasts.
+
+#### What moves the limit
+- Long, light lower legs with springy tendons.
+- A flexible spine, which adds about a body length per stride in cheetahs.
+- Slightly stronger gravity gives more grip, up to the point where bones complain.
+
+#### The rule used here
+25.5 × mass^0.26 × (1 − e^(−22 × mass^−0.6)), × 1.65 for a specialist runner.
+
+#### How sure is it?
+Good for the shape. Individual animals differ by about a third. The gravity effect is a rough guess.
+
+### How high can something jump?
+A flea and a horse reach similar heights, give or take. Work from muscle grows with weight, and so does the work of lifting, so size cancels out.
+
+#### What moves the limit
+- Weaker gravity: on the Moon the same jump goes six times higher.
+- Storing energy in a spring, as galagos and froghoppers do.
+- More leg muscle and less of everything else.
+
+#### The rule used here
+Height = muscle share × 70 J/kg × spring ÷ gravity.
+
+#### How sure is it?
+Good.
+
+### How much brain can a body afford?
+Brain tissue burns about ten times more per gram than the body average, day and night. Cooking, meat and shorter guts helped pay for ours.
+
+#### What moves the limit
+- Richer or cooked food.
+- Smaller, denser nerve cells, as in crows and parrots.
+- A smaller gut.
+- Helpers that feed the mother.
+
+#### The rule used here
+Affordable brain ≈ share of resting energy ÷ 15 W per kg.
+
+#### How sure is it?
+Fair. The food part is a simplified index.
+
+### How long can something hold its breath?
+Big bodies use oxygen more slowly per kilogram, so size buys time.
+
+#### What moves the limit
+- Muscle packed with myoglobin, which is why whale meat is almost black.
+- Slowing the heart to a few beats a minute.
+- Being bigger.
+
+#### The rule used here
+Stored oxygen ÷ (5.7 × mass^−0.25) ml per kg per minute.
+
+#### How sure is it?
+Fair, within about a factor of two.
+
+### How tall can a plant grow?
+Trees don't pump. Drying leaves pull water up in an unbroken thread, and the pull gets harder with every metre.
+
+#### What moves the limit
+- Weaker gravity.
+- Fog that wets the top leaves directly.
+- Smaller water pipes, which resist bubbles but carry less.
+
+#### The rule used here
+Limit ≈ 122 m × moisture ÷ gravity (Koch and others, 2004: 122–130 m).
+
+#### How sure is it?
+Good for Earth.
+
+---
+
+## Why are animals built the way they are?
+
+Page: https://personal-biologist.pages.dev/read/why/
+
+
+### Why do giraffes have such long necks?
+Reaching food, plus males fighting with their necks.
+Reaching high leaves is part of it: giraffes feed above everyone else, especially in dry seasons. Males also swing their necks like clubs to win mates. A fossil relative, Discokeryx, had a thick helmet head built for ramming, which hints that fighting shaped this family early.
+Every extra metre costs blood pressure. A giraffe's heart runs at about 200 mmHg, twice yours.
+The bigger idea: Most famous traits have more than one cause.
+
+### Why are elephant legs like pillars?
+Because heavy bodies must keep their bones straight.
+Bone is strong when squeezed and weak when bent. Small animals can crouch on bent legs. A 5-tonne animal that did so would snap them, so it stands with every bone stacked.
+That is why elephants cannot jump, and why their fast walk never leaves the ground entirely.
+The bigger idea: Shape follows size.
+
+### How does a beetle fire boiling liquid without cooking itself?
+It mixes two chemicals only at the moment of firing.
+Two chambers hold hydroquinones and hydrogen peroxide. A valve lets them into a hard-walled third chamber where enzymes set off the reaction. It reaches about 100 °C and fires in pulses, about 500 a second, which lets the chamber cool.
+Each part was useful before: many beetles make the same chemicals simply to taste bad.
+The bigger idea: Complex weapons are built from parts that already had jobs.
+
+### Why do whales have hip bones?
+Leftovers that found a second job.
+Whales descend from hoofed land animals. Ambulocetus still had working legs 49 million years ago.
+The tiny hips that remain anchor the muscles of the penis, and they are larger in species where males compete more.
+The bigger idea: Evolution edits. It doesn't start again.
+
+### Why does a gazelle leap in the air when a cheetah is watching?
+To show it is too fit to be worth chasing.
+Stotting wastes speed, and that is the point. Only a healthy animal can afford it. Cheetahs more often give up on gazelles that stott.
+Costly signals are hard to fake, which makes them worth believing.
+The bigger idea: Honest signals are expensive.
+
+### Why don't insects grow as big as dogs?
+Oxygen can't reach deep into their bodies fast enough.
+Insects breathe through tubes that branch to every cell. The bigger the body, the more of its inside has to be tube.
+300 million years ago the air held about 30% oxygen, and griffinflies flew with 70 cm wings. Hunting birds later made being a large, slow insect a bad idea too.
+The bigger idea: The plumbing sets the size.
+
+### How does an animal survive with no weapons at all?
+By hiding, tasting bad, breeding fast or warning others.
+Most animals have no serious weapons. Voles breed faster than they are eaten. Hares freeze, then outrun. Poison frogs borrow toxins from the ants they eat.
+A weapon is one answer to the question 'how do I not get eaten?', and an expensive one.
+The bigger idea: Defence is a budget. There are many ways to spend it.
+
+### Why are octopuses so clever but dead within a few years?
+Their body self-destructs after breeding.
+After breeding, glands near the eyes switch on a programme that stops the octopus eating. Remove those glands and it lives longer.
+Without a shell, few would survive to breed twice anyway, so selection never favoured a long life. No parent ever meets its young, so nothing learned is passed on.
+The bigger idea: Intelligence alone doesn't make a culture.
+
+### Why did humans lose their fur?
+To keep cool while active in the heat.
+Bare skin plus millions of sweat glands can shed far more heat than panting. It let our ancestors walk and run through the midday heat when lions rest.
+Genes for darker skin became common soon after, which suggests bare skin needed a sunscreen. The aquatic-ape idea has little evidence behind it.
+The bigger idea: Losing something can be the adaptation.
+
+### Why would anything grow a tail that gets it eaten?
+Females choose it.
+If females prefer showy males, showy males leave more young, even if they die sooner. Preference and tail then drive each other on.
+The tail also works as proof: surviving with it says something about the owner.
+The bigger idea: Being chosen can beat staying alive.
+
+### What is in a camel's hump?
+Fat.
+Fat, in one place so the rest of the body can lose heat. The water trick is elsewhere: camels let their body temperature climb by several degrees, make very dry dung, and can drink over 100 litres in one go.
+Camels first evolved in North America, some of them in the cold Arctic, where fat and wide feet were for snow.
+The bigger idea: Old parts get new jobs.
+
+### Why are sloths so slow?
+Leaves give so little energy that saving it is the best plan.
+Leaves are poor food and take weeks to digest. A sloth runs on less than half the energy expected for its size.
+Slowness is also camouflage. Eagles hunt by movement.
+The bigger idea: Doing less can win.
+
+### Why do our eyes have a blind spot?
+Our retina is wired back to front, an accident we inherited.
+In backboned animals the nerve cells lie in front of the light sensors and must dive out through a hole. Octopus eyes, which evolved separately, are wired the sensible way round and have no blind spot.
+No small step leads from our design to theirs, so we are stuck with it.
+The bigger idea: History sets the options.
+
+### Why do naked mole-rats live ten times longer than mice?
+A safe life underground lets slow ageing pay off.
+If something is likely to eat you this year, genes that protect you in thirty years do nothing. Deep tunnels remove that risk.
+They also resist cancer and can survive about 18 minutes with no oxygen. They live past 30.
+The bigger idea: Safety buys time.
+
+### Why has no animal evolved wheels?
+Blood and nerves can't cross a spinning joint, and roads are rare.
+A wheel must spin freely, and vessels would twist off. Bacteria do have a rotating motor in their tails, but it is so small that chemicals can simply drift across.
+Even where wheels could work, natural ground is mostly soft, steep or broken.
+The bigger idea: Some designs have no useful first step.
+
+### How did wolves become pugs so quickly?
+Strong human choice acting on existing variation.
+Most breeds are under 200 years old. People picked the parents every generation, which is far stronger selection than nature usually applies.
+Much of the size difference comes from a handful of genes. Selection had the variation already waiting.
+The bigger idea: Evolution is quick when selection is strong.
+
+### Why do elephants shrink on islands, and rats grow?
+With few predators and little food, both drift to the size that works best.
+Big bodies exist partly to put off predators. Remove them, cut the food, and small elephants do better: Sicily's stood about a metre tall.
+Rats have the opposite problem. With no larger rivals, they can grow into the gap.
+The bigger idea: Size is an answer to who else is there.
+
+### Why do bats sleep upside down?
+They can't easily take off from the ground, so they drop.
+Their legs were rebuilt to hold a wing and are too weak to jump well. Falling gives them flying speed for free.
+A tendon locks the toes shut under the body's own weight, so hanging costs no effort. Dead bats can stay hanging.
+The bigger idea: One big change drags others with it.
+
+### How can a fish live with no red blood?
+Very cold water carries so much oxygen that plain plasma is enough.
+Antarctic icefish lost the gene for haemoglobin. Cold water holds more oxygen, and their hearts are several times larger than usual to pump thin blood quickly.
+They probably did not gain by losing it. They survived losing it.
+The bigger idea: Not every change is an improvement.
+
+### If venom is so good, why don't all animals have it?
+It is slow and costly to refill, and prey evolves resistance.
+A rattlesnake that empties its glands is short for days to weeks, and its metabolism rises while it refills. Many species choose dry warning bites.
+Ground squirrels in rattlesnake country carry proteins that block the venom. The snake's advantage keeps leaking away.
+The bigger idea: Every weapon starts a race.
+
+### Why do birds on islands stop flying?
+Flight muscles are expensive, and without predators there is little to escape.
+Flight muscles burn energy even at rest. On an island with no ground predators, the birds that spend less on them raise more young.
+Rails alone have done it on island after island, probably hundreds of times. It almost never reverses.
+The bigger idea: Use it or lose it is really: don't pay for what you don't need.
+
+### Why do all land animals with backbones have four limbs?
+Their fishy ancestor had two pairs of fins.
+It is history. The fish that crawled ashore had two pairs of fins, and the body plan was fixed before anyone needed a third.
+Insects started with six and centipedes with many. So a four-legged dragon with wings is the wrong shape for Earth, but not for a world where six-finned fish came ashore.
+The bigger idea: The first draft limits every later one.
+
+### Why don't animals just photosynthesise?
+Our skin area is far too small for our fuel bill.
+A person covered in perfect leaf would make roughly 1% to 5% of what they burn. Plants manage because they hardly move and spread out flat.
+Corals, some sea slugs and spotted salamander embryos do keep algae in their tissue. All of them are slow, small or still.
+The bigger idea: Do the sum first.
+
+---
+
+## Evolution questions, answered
+
+Page: https://personal-biologist.pages.dev/read/questions/
+
+
+### Why do whales have hip bones?
+Whales descend from four-legged, hoofed land mammals that lived about 50 million years ago. Fossils such as Pakicetus, Ambulocetus and Basilosaurus show the hind legs shrinking step by step as the animals took to the water.
+Modern whales keep small, floating pelvic bones. They are not useless: in males they anchor the muscles of the penis, and species with more competitive mating have larger pelvic bones. It is a good example of a reduced structure taking on a new job.
+
+### Why are there no six-limbed vertebrates like dragons or centaurs?
+Every land vertebrate descends from one lobe-finned fish with two pairs of fins. The genes that place limbs along the body, including Hox genes, set up exactly two limb fields, and this plan has held for about 370 million years.
+Lineages do not add limbs; they repurpose the ones they have. Birds, bats and pterosaurs all turned their arms into wings. A realistic dragon is a pterosaur-like animal that walks on its wing-hands. Centaurs need a world whose first land animals had six fins.
+
+### Could a dragon breathe fire?
+Nothing on Earth breathes fire, but the pieces exist. Bombardier beetles mix hydroquinone and hydrogen peroxide with enzymes in a reaction chamber and spray a boiling defensive fluid at about 100 °C. Gut bacteria make flammable methane, and some animals store chemicals in glands.
+The hard part is ignition and not burning yourself. A speculative route is a chamber of catalysts that ignite a flammable spray outside the mouth, like a scaled-up bombardier beetle. It would cost energy and need heat-proof tissues, so it should be rare and used for defence.
+
+### Why don't insects grow bigger?
+Insects breathe through tracheae, tiny tubes that carry air directly into tissues. Air moves through them slowly, so the bigger the insect, the harder it is to supply oxygen to the centre of its body, and the more of the body the tubes take up.
+When atmospheric oxygen peaked at about 30% or more around 300 million years ago, giant insects appeared, such as the griffinfly Meganeura with a 70 cm wingspan. Moulting is another limit: a large animal is soft and helpless while its new exoskeleton hardens.
+
+### How big could a land animal get?
+The largest known land animals were sauropod dinosaurs such as Argentinosaurus, estimated at roughly 70 tonnes, though estimates vary widely. Weight grows with the cube of size but bone and muscle strength only with the square: double the length and the animal is eight times heavier on bones only four times stronger.
+Sauropods coped with columnar legs, air-filled bones and long necks that let them feed without walking. Heat is a further limit, because big bodies struggle to shed it. On a planet with twice Earth's gravity, the ceiling falls roughly eight-fold.
+
+### What is the largest possible flying animal?
+The largest fliers known are the azhdarchid pterosaurs such as Quetzalcoatlus, with wingspans around 10–11 metres and masses often estimated at about 200–250 kg. Among birds, Argentavis reached about 70 kg. Its span is argued over, at somewhere between 5 and 7 metres.
+Pterosaurs probably launched by vaulting off all four limbs, using their powerful arms, which let them grow bigger than birds, which jump with the legs alone. Denser air or weaker gravity would raise the limit.
+
+### How did eyes evolve?
+Eyes started as patches of light-sensitive cells. Folding the patch into a cup gives direction, narrowing the opening gives a pinhole camera like the Nautilus eye, and a clear fluid or lens adds focus. Every step is an improvement on the last.
+A classic model by Nilsson and Pelger estimated a camera eye could form from a flat patch in under 400,000 generations. Eyes have evolved many times independently, although they share deep genetic tools such as the Pax6 gene and opsin proteins.
+
+### How did feathers evolve?
+Feathers came before flight. Many dinosaurs had simple filament feathers, and the large tyrannosaur relative Yutyrannus had long fluffy ones, probably for warmth. Branched feathers then served for display and brooding eggs.
+Flight feathers with asymmetric vanes appeared later in small theropods. Feathers are a textbook exaptation: a structure that evolved for one job and was later borrowed for another.
+
+### Why did snakes lose their legs?
+Two main ideas compete. One says snakes evolved from burrowing lizards, where legs get in the way; the other says from swimming ancestors. Fossils such as Najash, a snake with hind legs, and studies of the inner ear lean towards a burrowing origin.
+The genes for limbs are still there. Snake embryos switch off a key limb enhancer (ZRS) that controls the Sonic hedgehog gene, which is why only tiny hip spurs remain in pythons and boas.
+
+### Are birds really dinosaurs?
+Yes. Birds are a group of small feathered theropod dinosaurs, as closely related to Tyrannosaurus as people are to monkeys. Wishbones, hollow bones, brooding on nests and feathers all appeared in dinosaurs before birds.
+So dinosaurs did not entirely die out 66 million years ago. About 11,000 species of them are alive today.
+
+### Why is blood red, and could it be another colour?
+Our blood is red because haemoglobin carries oxygen on iron atoms. Octopuses, crabs and spiders use haemocyanin, which carries oxygen on copper and turns blue when oxygenated.
+Some worms have green chlorocruorin or violet-pink haemerythrin. Several New Guinea skinks have green blood because it is loaded with the bile pigment biliverdin, at levels that would kill most animals.
+
+### What colour would plants be on other planets?
+It depends on the star. Plants should absorb the light that is most plentiful and useful. Astrobiologists, notably Nancy Kiang and colleagues in 2007, suggested plants around cooler red dwarfs might look dark purple to black, absorbing nearly all visible and near-infrared light.
+Around hotter F stars, with more blue and ultraviolet light, plants might reflect blue and look bluish. These are hypotheses: Earth's own plants are green partly through evolutionary history, not perfect design.
+
+### Why are plants green?
+Chlorophyll absorbs red and blue light strongly and reflects much of the green, so leaves look green. Green light is not wasted entirely: it penetrates deeper into the leaf and is partly used.
+One idea, the 'purple Earth' hypothesis, suggests early microbes used a purple pigment called retinal that absorbs green, and chlorophyll evolved to use the leftover red and blue. Another is that absorbing a steady, not maximal, amount of light protects plants from damage in fluctuating light.
+
+### Could animals photosynthesize?
+A few do, partly. The sea slug Elysia chlorotica keeps chloroplasts stolen from algae alive in its gut cells for months, and spotted salamander embryos have algae living inside their cells. Corals depend on algae partners.
+For active animals it doesn't add up. A human-sized body in full sun could gather only a few percent of its daily energy needs. Photosynthetic animals must be flat, slow, sunny and low-energy, closer to a sea slug than a tiger.
+
+### Why are there no wheels in nature?
+A wheel must spin freely while staying connected to the body for blood, nerves and growth, which is very hard for living tissue. Wheels also need roads; legs work on rough ground, sand, branches and slopes.
+Nature does have one true rotary motor: the bacterial flagellum, which spins like a propeller powered by a flow of ions. Some animals also roll, like the Namib wheel spider that cartwheels down dunes.
+
+### Are humans still evolving?
+Yes. In the last 10,000 years, lactase persistence (digesting milk as adults) spread in several herding peoples, Tibetans gained an altitude-adapted EPAS1 variant from Denisovans, and Bajau sea nomads evolved larger spleens for diving.
+Culture now changes our environment faster than genes can follow, so future change is hard to predict. Medicine relaxes some pressures, and global travel mixes populations, which slows divergence.
+
+### Would aliens look like us?
+Probably not in detail. Some features may be common because they solve universal problems: a front end with senses near the brain for an animal that moves forwards, bilateral symmetry for movement, eyes because light is useful, and limbs or fins.
+But the specifics depend on history. Four limbs, five fingers and a face are accidents of our lineage. Biologists debate how repeatable evolution is: Stephen Jay Gould stressed contingency, Simon Conway Morris stressed convergence.
+
+### How fast can evolution happen?
+Sometimes very fast. Italian wall lizards brought to the island of Pod Mrčaru in 1971 evolved larger heads and new gut valves for eating plants within about 36 years. Peppered moths darkened in sooty industrial areas within decades.
+Cichlid fish in Lake Victoria diversified into hundreds of species in about 15,000 years. But new body plans take far longer: whales took roughly 10 million years to go from land to fully marine.
+
+### What is convergent evolution?
+Convergent evolution is unrelated lineages arriving at similar solutions to the same problem. Dolphins, ichthyosaurs and sharks share the same streamlined shape; bats, birds and pterosaurs each invented wings.
+The famous joke example is carcinisation: a crab-like body has evolved at least five separate times among decapod crustaceans, including in king crabs, which evolved from hermit-crab-like ancestors.
+
+### How do new species form?
+Most often a population is split, by a river, mountain range or sea, and the two halves change separately until they can no longer interbreed (allopatric speciation). Darwin's finches spread across separate islands this way.
+Species can also split without a barrier, when individuals specialise on different foods or hosts. In plants, doubling the chromosome number (polyploidy) can create a new species in one generation.
+
+### Why do animals age?
+Natural selection weakens with age: genes that cause harm late in life are barely removed if most animals die young anyway, and genes that help early but harm later can even be favoured. Animals that face few dangers, such as tortoises or bats, evolve longer lives.
+Some barely age at all. Naked mole-rats' risk of death does not rise with age, Greenland sharks may live several hundred years, and the hydrozoan Turritopsis dohrnii can turn back into a younger stage.
+
+### Why do animals have sex instead of cloning?
+Sex is costly: only half the population can bear young. The leading explanations are that mixing genes keeps species ahead of fast-evolving parasites (the Red Queen hypothesis) and that it helps purge harmful mutations.
+Some lineages do without it. Bdelloid rotifers have been asexual for tens of millions of years and pick up foreign genes from their environment instead.
+
+### Could there be silicon-based life?
+Silicon sits below carbon in the periodic table and can also form four bonds, but its bonds are weaker and less varied. Silicon dioxide, the equivalent of carbon dioxide, is solid rock, so a silicon creature could not breathe out its waste.
+Carbon chemistry is far more versatile in water at moderate temperatures. Silicon life is not impossible in exotic conditions, but most astrobiologists expect carbon-based life.
+
+### Why do zebras have stripes?
+The best-supported answer is protection from biting flies. In experiments, horseflies approached striped coats but failed to land on them, apparently because stripes confuse their approach.
+Other ideas, such as cooling or confusing lions, have weaker support. Zebras with the boldest stripes live where biting flies are most common.
+
+### What would evolve if humans disappeared?
+Survivors of mass extinctions tend to be small, adaptable and fast-breeding. Rats, crows, pigeons, cockroaches and grasses would spread into the empty space, and over millions of years their descendants could fill many niches.
+Intelligence is not guaranteed to return. Big brains evolved in several lineages, but only once did they combine with hands, language and fire to build technology.
+
+### What is the cooking hypothesis?
+Primatologist Richard Wrangham proposed that cooking made food softer and more digestible, letting our ancestors shrink their guts and teeth and fuel bigger brains. Cooked food gives more energy for less chewing.
+It is debated because firm evidence of controlled fire is patchy before about 400,000 years ago, while bodies changed earlier. Pounding and slicing raw food may have played a role first.
+
+### Why are island animals giant or tiny?
+On islands, large mammals often shrink (dwarf elephants, island deer) because food is limited, while small animals often grow (giant rats, giant tortoises, Komodo dragons) because there are fewer predators and competitors. This tendency is called the island rule.
+It is a tendency, not a law, and it varies between groups. It even happened to humans: Homo floresiensis on Flores stood about a metre tall.
+
+### What is the Red Queen hypothesis?
+Leigh Van Valen proposed in 1973 that species must keep evolving just to keep their place, because their predators, prey, parasites and competitors are evolving too. The name comes from Through the Looking-Glass, where the Red Queen has to run to stay still.
+It helps explain arms races, the extinction patterns in the fossil record and the persistence of sex.
+
+### Why haven't other animals become as intelligent as humans?
+Big brains are expensive, and many animals are very clever: crows, parrots, dolphins, elephants and great apes. What is unusual about humans is the combination of high intelligence with dexterous hands, language, a long childhood, cooperation and fire.
+Each of these exists elsewhere, but rarely together. That suggests technological intelligence may be rare even where intelligence is common.
+
+### How did flight evolve?
+Powered flight evolved four times: in insects, pterosaurs, birds and bats. Two classic ideas are 'trees down' (gliders became fliers) and 'ground up' (running leapers became fliers).
+Young birds today run up steep slopes by flapping half-grown wings (wing-assisted incline running), which suggests partial wings were useful long before full flight. Bats and pterosaurs probably went through gliding stages.
+
+### Why are there no green mammals?
+Mammals make only two kinds of melanin, black-brown and red-yellow, and no green pigment. Birds, reptiles and frogs get green from structural colour and yellow pigments, a toolkit mammals lack.
+The nearest thing is the sloth, whose hair grooves grow green algae. Many mammals see only two colour channels anyway, so green camouflage matters less against mammal predators.
+
+### Could an animal be immortal?
+The hydrozoan Turritopsis dohrnii can turn its adult medusa back into a juvenile polyp, restarting its life cycle, and Hydra show little sign of ageing. Both can still be eaten or killed by disease.
+For larger animals, repair costs grow with time, and evolution usually favours putting energy into reproduction instead of perfect maintenance.
+
+### Why are big, fierce animals rare?
+Only about a tenth of the energy at one feeding level passes to the next. A hundred kilograms of grass supports about ten of grazer and one of predator, so top predators are always few and spread out.
+That is why the biggest animals that ever lived are filter feeders and herbivores, and why apex predators are first to vanish when habitats shrink.
+
+### Could humans adapt to low gravity, like on Mars?
+Over generations, low gravity would relax the load on bones and muscles, and bodies might become lighter and taller. Astronauts lose roughly 1% of bone density per month in orbit, which shows how quickly bodies respond to load even within one lifetime.
+Real evolution would also be shaped by radiation, small founding populations and medical technology, so the outcome is genuinely uncertain.
+
+### Did whales and dolphins evolve from wolves?
+No. Early scientists thought so because of wolf-like teeth in fossils such as the mesonychids, but DNA and ankle-bone fossils show whales descend from even-toed hoofed mammals. Their closest living relatives are hippos.
+Pakicetus (about 50 million years ago) looked like a long-tailed dog but had the ankle bone of a hoofed mammal. Within about 10 million years its descendants were fully marine.
+Dolphins are much younger than dinosaurs: modern dolphins appeared about 11 million years ago.
+
+### Can a lost organ come back? (atavisms and Dollo's law)
+Dollo's law says complex structures, once lost, are not regained in the same form. It mostly holds, because unused genes collect mutations and decay.
+But if genes are lost recently, or keep another job, structures can return. Dolphins are occasionally born with hind fins; some stick insects regained wings; some frogs regained lower teeth after 200 million years.
+The longer a structure has been gone, and the more its genes have decayed, the less likely it is to come back.
+
+### Is there a part of the brain that makes us sapient?
+No unique organ. Humans have the same brain parts as other mammals.
+What differs is scale and wiring: about 16 billion neurons in the cerebral cortex, an enlarged and densely connected prefrontal cortex, and language that lets ideas nest inside ideas.
+Sapience is more like a threshold of brainpower plus culture than a switch. Once knowledge accumulates across generations faster than genes change, cultural evolution takes over.
+
+### What pressures make animals evolve intelligence?
+Three ideas have strong support. The social brain hypothesis: big, complex groups demand mental bookkeeping of allies, rivals and debts.
+Extractive foraging: food locked in shells, nuts, mounds or burrows rewards planning and tools.
+Climate variability: rapidly changing environments favour flexible generalists who invent new behaviours instead of waiting for bodies to change.
+All three need an energy surplus. Brains are expensive, so intelligence must pay for itself in better food.
+
+### Why are brains so expensive?
+The human brain is about 2% of body weight but uses about 20% of resting energy.
+The expensive tissue hypothesis suggests our guts shrank as brains grew, made possible by rich, cooked food.
+For most animals, a bigger brain would not pay its fuel bill. This is why most lineages never get very clever.
+
+### Could you force or breed an animal into sapience?
+Selection works on behaviour fast: Soviet foxes bred for tameness changed within 40 generations, and dogs read human gestures after a few thousand years.
+Breeding only the best problem-solvers for many thousands of generations could raise intelligence, but it would also need bigger brains, longer childhoods and better food.
+Genes such as ARHGAP11B, which lets human brain stem cells keep dividing, show how small changes can enlarge the cortex; in experiments it expands marmoset brain tissue.
+
+### How would an octopus or crow think differently from us?
+An octopus has two-thirds of its neurons in its arms, so its mind may be partly distributed, a central self coordinating semi-independent arms.
+Birds pack neurons densely into clusters rather than a layered cortex. A crow's brain is walnut-sized but has as many neurons as some monkeys'.
+Each sense shapes thought: a sonar animal might share sound-pictures instead of words, and a smell-based mind might tell time by how stale a scent is.
+
+### What is exaptation?
+Exaptation is when a trait evolved for one job is borrowed for another. Feathers probably first insulated and displayed, and only later helped flight.
+Lungs and swim bladders are the same organ used two ways. Whale pelvic bones now anchor reproductive muscles.
+Speculative evolution is mostly exaptation: deciding which existing parts a lineage could reuse.
+
+### Can a parasite control an animal's mind?
+Yes, in narrow ways. Toxoplasma makes rats less afraid of cat urine, helping the parasite reach cats.
+Ophiocordyceps fungi make ants climb and bite onto leaves before dying, so spores rain down.
+Leucochloridium flatworms pulse in snail eyestalks, attracting the birds they need next. Most of these effects work by changing brain chemistry.
+
+### Why does a dolphin's tail go up and down but a fish's side to side?
+Mammals' ancestors ran with their spines flexing up and down. When whales returned to water they kept that motion, so flukes are horizontal.
+Fish and reptiles bend side to side, so their tails are vertical.
+A mermaid with a fish tail on a mammal body is the wrong way round: a real one would have a whale-like fluke.
+
+### Could an animal live on blood alone?
+Yes: vampire bats, some finches, leeches, ticks and mosquitoes do.
+Blood is mostly water and protein with very little fat or carbohydrate, and is loaded with iron. Blood feeders evolved fast kidneys, special gut bacteria and ways to handle iron.
+It works best for small animals. A large blood-drinker would need litres a day.
+
+### Can a cat and a lion have babies? (hybrids explained)
+No. House cats and lions split about 11 million years ago, and a lion is about forty times heavier. No hybrid has ever been recorded.
+Lions and tigers split only about 4 million years ago, and their hybrids, ligers and tigons, do occur in zoos. Males are sterile, as Haldane's rule predicts.
+As a rough guide for mammals: parents split under about 2 million years ago often make fertile hybrids; up to about 6 million, hybrids are possible but usually sterile; beyond about 10 million, almost never. Birds and frogs stay compatible far longer.
+Try Ask with two animals, such as 'what if a horse mated with a zebra', to see the lab's hybrid check.
+
+### Could a civilisation develop underwater without fire?
+Fire cannot burn underwater, so metal smelting, pottery and glass would be out of reach early on.
+An aquatic species would lean on biology: breeding useful organisms, growing structures from coral or shell, and using stone and bone tools.
+Possible later routes include hot-vent minerals, electroplating with electric fish as batteries, or working in air trapped under domes, but all are far harder than lighting a fire.
+
+### How do animals survive drying out or freezing?
+Tardigrades and some rotifers can lose almost all their water, replacing it with sugars like trehalose that turn cell contents glassy.
+Wood frogs freeze solid each winter: their hearts stop and they flood their cells with glucose to prevent damage.
+Arctic ground squirrels cool their bodies below 0 °C during hibernation without freezing.
+
+### What happens to life after an asteroid impact?
+The Chicxulub impact 66 million years ago threw dust and soot that darkened the sky, collapsing plant growth and food chains.
+Survivors were mostly small, burrowing or freshwater animals that ate seeds, insects or detritus, and could wait out the dark.
+Within about 10 million years mammals and birds had filled the empty niches with whole new forms.
+
+### Could life exist on a planet with no sunlight?
+Yes, in principle. On Earth, whole ecosystems at hydrothermal vents run on chemical energy, with bacteria making food from hydrogen sulphide.
+Ice moons such as Europa and Enceladus have oceans under their ice, warmed by tidal flexing; Enceladus vents water containing hydrogen and silica.
+Such life would be dark, slow and patchy, clustered around energy sources.
+
+### How do animals that can't move survive?
+Sessile animals let food come to them, filtering water or catching drifting prey with tentacles.
+They defend themselves with chemicals, stinging cells or hard shells, and they spread by drifting larvae or by cloning.
+Sea squirts are relatives of vertebrates: their larvae swim with a nerve cord, then settle and absorb most of their own nervous system.
+
+### Why do some animals live so long?
+The disposable soma theory says bodies only invest in repair if they are likely to live long enough to benefit.
+So animals safe from predators, by flight, shells, size or living underground, tend to age slowly: tortoises, bats, naked mole-rats and bowhead whales.
+Animals that face high early death rates breed fast and die young.
+
+### What is carcinisation?
+The crab body shape, with a wide, flat shell and the tail tucked underneath, evolved at least five separate times in crustaceans.
+King crabs, for example, evolved from hermit-crab-like ancestors.
+It is a famous example of convergent evolution.
+
+### Could an animal breathe fire?
+No animal makes flame. The nearest is the bombardier beetle, which mixes hydroquinone and hydrogen peroxide with enzymes to spray a boiling, noxious liquid in rapid pulses.
+A methane-breathing animal would still need a spark, and no animal makes one.
+Even if one could, a flame would burn the animal's own mouth unless it was lined with heat-proof tissue.
+
+---
+
+## The rules of body size and life
+
+Page: https://personal-biologist.pages.dev/read/laws/
+
+
+### Square-cube law
+strength ∝ L², weight ∝ g·L³
+Double an animal's length and it gets eight times heavier but its bones only four times stronger. Giants need thicker bones, and strong gravity lowers the ceiling.
+Source: Galileo, 1638
+
+### Kleiber's law
+BMR ≈ 3.4 · M^0.75 watts (mammals, M in kg)
+Metabolic rate rises more slowly than body mass, so big animals need less food per kilogram.
+Source: Kleiber, 1932
+
+### Bergmann's rule
+colder → larger body
+Within a group, populations in colder places tend to be larger, losing less heat per kilogram.
+Source: Bergmann, 1847
+
+### Allen's rule
+colder → shorter extremities
+Ears, limbs and tails get shorter in colder climates to reduce heat loss.
+Source: Allen, 1877
+
+### Gloger's rule
+humid → darker colours
+Animals in warm, humid places tend to be darker; pigment may resist bacteria and UV.
+Source: Gloger, 1833
+
+### Island rule
+big shrink, small grow
+On islands, large species tend to dwarf and small ones to become giants.
+Source: Foster, 1964
+
+### Cope's rule
+lineages tend to grow
+Many lineages get larger over time, though it is a tendency, not a law.
+Source: Cope, 19th century
+
+### Lilliput effect
+survivors are small
+After mass extinctions, the surviving species tend to be small-bodied.
+Source: Urbanek, 1993
+
+### Dollo's law
+lost complexity rarely returns
+Once a complex structure is lost, its genes decay and it is very unlikely to re-evolve in the same form.
+Source: Dollo, 1893
+
+### Damuth's law
+density ≈ 10^4.23 · M(g)^−0.75 per km²
+Bigger mammals live at lower population densities, in a strikingly regular way.
+Source: Damuth, 1981
+
+### Hamilton's rule
+help if r·B > C
+An altruistic act spreads if the benefit to relatives, weighted by relatedness, outweighs its cost. It explains colonies of sterile workers.
+Source: Hamilton, 1964
+
+### Fisherian runaway
+preference × ornament feedback
+If mates prefer a trait, the preference and the trait can amplify each other into extravagant ornaments.
+Source: Fisher, 1930
+
+### Handicap principle
+costly signals are honest
+A display that is expensive to produce proves the bearer's quality, because weak individuals cannot fake it.
+Source: Zahavi, 1975
+
+### Red Queen hypothesis
+run to stay in place
+Species keep evolving because their enemies and partners do.
+Source: Van Valen, 1973
+
+### Thayer's law
+darker back, paler belly
+Countershading cancels the shadow under a body, flattening its appearance.
+Source: Thayer, 1896
+
+### Encephalization quotient
+brain(g) ≈ EQ · 0.12 · M(g)^(2/3)
+Compares brain size to the size expected for a body of that mass. Humans are about 7, dolphins about 4–5, dogs about 1.2.
+Source: Jerison, 1973
+
+### Expensive tissue hypothesis
+bigger brain ↔ smaller gut
+Brains and guts are both energy-hungry; a larger brain may need a smaller gut and higher-quality food.
+Source: Aiello and Wheeler, 1995
+
+### Froude walking limit
+v_max ≈ √(0.5 · g · leg length)
+Walking turns into running at about the same Froude number in all animals; stronger gravity allows faster walking.
+Source: Alexander, 1976
+
+### Running speed and size
+v = 25.5 · M^0.26 · (1 − e^(−22·M^−0.6)) km/h
+Top speed rises with size, then falls for the biggest animals because they cannot accelerate their bulk in time.
+Source: Hirt et al., 2017
+
+### Heart and breathing rates
+heart ≈ 241 · M^−0.25 bpm, breaths ≈ 53.5 · M^−0.26 per min
+Small animals live fast. Most mammals get roughly a billion heartbeats in a lifetime.
+Source: Stahl, 1967; Calder, 1984
+
+### Hydraulic height limit of trees
+about 120–130 m on Earth
+Water must be pulled to the treetop against gravity and friction; leaves at the top starve of water. Weaker gravity would raise the limit.
+Source: Koch et al., 2004
+
+### Energy pyramid
+about 10% passes up each level
+Each feeding level passes on about a tenth of its energy, so predators are always rarer than prey.
+Source: Lindeman, 1942
+
+### Exaptation
+old structure → new job
+Traits are borrowed for new roles. Feathers, swim bladders and whale pelvic bones all changed jobs.
+Source: Gould and Vrba, 1982
+
+### Atavism
+dormant genes switch back on
+Ancestral traits occasionally reappear, such as hind fins on dolphins, extra toes on horses and tails on human babies.
+Source: Hall, 1984
+
+### Haldane's rule
+hybrid sterility hits the XY sex first
+When one sex of a hybrid is sterile or missing, it is the one with two different sex chromosomes: males in mammals, females in birds.
+Source: Haldane, 1922
+
+### Disposable soma theory
+repair ∝ chance of a long life
+Animals that face few dangers invest more in body maintenance and age more slowly.
+Source: Kirkwood, 1977
+
+### Social brain hypothesis
+neocortex size ∝ group size
+In primates, relative neocortex size predicts typical group size (Dunbar's number of about 150 for humans).
+Source: Dunbar, 1992
+
+### Variability selection
+unstable climate → flexible behaviour
+Rapid environmental swings favour general adaptability over fixed specialisations.
+Source: Potts, 1998
+
+### Tsiolkovsky rocket equation
+Δv = vₑ · ln(m₀ / m₁)
+Reaching orbit needs a speed change that grows with the planet's gravity and size, and fuel grows exponentially with it.
+Source: Tsiolkovsky, 1903
+
+### Cooperative eye hypothesis
+white sclera → visible gaze
+Human eye whites may have evolved to show where we are looking, aiding cooperation.
+Source: Tomasello et al., 2007
+
+---
+
+## What bodies can do, how it evolves and what it costs
+
+Page: https://personal-biologist.pages.dev/read/traits/
+
+
+### Body
+
+#### Upright walking
+Frees the forelimbs for carrying and tool use, lifts the eyes above cover and makes long walks cheap.
+How: The pelvis shortens and widens, the spine gains an S-curve, the skull balances on top of the neck and the big toe lines up with the others.
+Seen in: Hominins, Theropod dinosaurs, Kangaroos (hopping).
+The price: Slower sprinting, back and knee strain, and harder childbirth through a narrower pelvis.
+
+#### Grasping hands
+Handles food and branches precisely, and later tools.
+How: Digits gain independent control and the first digit rotates to oppose the others; claws flatten into nails over sensitive fingertip pads.
+Seen in: Primates, Raccoons, Giant panda's wrist-bone 'thumb'.
+The price: Less effective for digging and running.
+
+#### Gripping tail
+An extra hand for hanging and steadying on thin branches.
+How: The tail tip gains bare, ridged skin and strong muscles.
+Seen in: Spider monkeys, Seahorses, Chameleons, Tree pangolins.
+
+#### Six limbs
+Four legs carry the body while a third pair works as arms.
+How: Only possible if the ancestor already had six. Every land vertebrate inherited four limbs from one lobe-finned fish; Hox genes pattern exactly two limb pairs.
+Seen in: Insects, Tiktaalik (why we have four).
+
+#### Pillar-like limbs
+Strong gravity multiplies the load on every bone.
+How: Limb bones thicken, roughly with the square root of gravity, and straighten under the body as in elephants and sauropods.
+Seen in: Elephants, Sauropods.
+
+#### Low, wide stance
+A low centre of gravity resists toppling, and falls hurt less.
+How: Shorter limbs held further out from the body.
+Seen in: Crocodiles, Tortoises, Badgers.
+
+#### Slender, long limbs
+Weak gravity means bones need less strength, so long, light limbs give longer strides and bounding leaps.
+How: Thinner bones, longer limb segments and lighter muscles.
+Seen in: Gibbons, Wading birds, Maned wolf.
+
+#### Long running legs
+Open country rewards speed and cheap travel.
+How: The lower limb lengthens, muscle moves up towards the hip and long tendons store elastic energy like springs.
+Seen in: Cheetahs, Pronghorns, Ostriches, Maned wolves.
+
+#### Hoofed toes
+Running on the tips of the toes lengthens the leg and saves energy on hard ground.
+How: Side toes shrink and the central toes grow thick keratin hooves.
+Seen in: Horses, Antelopes, Extinct litopterns (a convergent group).
+
+#### Digging claws
+Burrows give shelter, and soil, mounds and logs hide food.
+How: Short, powerful forearms with a long elbow lever and long curved claws.
+Seen in: Moles, Aardvarks, Mole crickets (an insect that converged).
+
+#### Flippers
+Water is about 800 times denser than air; paddles beat legs.
+How: Limb bones shorten and flatten, and the digits sit inside one webbed paddle.
+Seen in: Seals, Sea turtles, Ichthyosaurs, Penguins.
+
+#### Powered wings
+Flight reaches food and escapes predators no walker can.
+How: Forelimbs become a lifting surface: feathers on the arm (birds), skin on long fingers (bats) or on one huge finger (pterosaurs). Vertebrate flight evolved only three times, insects once more.
+Seen in: Birds, Bats, Pterosaurs, Insects.
+The price: Severe limits on body mass and brain weight.
+
+#### Gliding membrane
+Escapes predators and crosses gaps between trees cheaply.
+How: Skin folds between the limbs widen into a patagium. Gliding has evolved separately in many lineages.
+Seen in: Colugos, Flying squirrels, Sugar gliders, Draco lizards.
+
+#### Air-filled bones
+Light bones cut the cost of flight.
+How: Air sacs from the lungs hollow out the bones (pneumatisation).
+Seen in: Birds, Pterosaurs, Sauropods (for lightness).
+
+#### Keeled breastbone
+Anchors the huge chest muscles that power the downstroke.
+How: The breastbone grows a deep central ridge.
+Seen in: Flying birds, Bats (a smaller ridge).
+
+#### Long neck
+Reaches food others can't, and lets a large body stay still while the head moves.
+How: Neck vertebrae lengthen (giraffes still have seven) or multiply (some sauropods had 19).
+Seen in: Giraffes, Sauropods, Swans.
+
+#### Short ears and limbs
+Shorter extremities lose less heat (Allen's rule).
+How: Ears, tail and limbs grow less during development.
+Seen in: Arctic fox vs fennec fox, Musk ox.
+
+#### Gigantism
+Big bodies hold heat, store fuel, outgrow predators and digest tough food slowly.
+How: Growth runs longer; bones thicken faster than they lengthen to carry the weight.
+Seen in: Sauropods, Elephants, Komodo dragon (an island giant).
+The price: Slow breeding and high food needs make giants vulnerable to extinction.
+
+#### Dwarfism
+Small bodies need little food and hide easily.
+How: Growth stops earlier; on islands, large animals can shrink in a few thousand generations.
+Seen in: Dwarf elephants of Sicily and Malta, Homo floresiensis, Island foxes.
+
+#### Limb loss
+A long, limbless body slides through burrows, grass and crevices.
+How: The trunk lengthens with extra vertebrae and limb buds stop forming; it happened in snakes, legless lizards and caecilians.
+Seen in: Snakes, Glass lizards, Caecilians.
+
+#### Raised front body
+Sees over cover and frees the front of the body without legs.
+How: Extra muscle and stiffer spinal joints let the front third stand up, as in a rearing cobra.
+Seen in: King cobra, Meerkat sentries.
+
+#### Streamlined body
+Drag in water rises steeply with every bump and corner.
+How: The body becomes spindle-shaped, the neck shortens and the skin smooths.
+Seen in: Dolphins, Tuna, Ichthyosaurs (a classic convergence).
+
+#### Webbed feet
+Paddles in water without losing the ability to walk.
+How: The skin between the toes, which normally dies off in the embryo, is kept.
+Seen in: Ducks, Otters, Frogs.
+
+#### Snowshoe feet
+Wide feet spread weight on soft snow.
+How: Larger feet with dense fur or feathers between the toes.
+Seen in: Snowshoe hare, Canada lynx, Ptarmigan.
+
+#### Flightlessness
+Flight is costly; with no predators, or in strong winds, it stops paying.
+How: Wing bones and flight muscles shrink and the breastbone keel flattens.
+Seen in: Dodo, Kiwi, Kākāpō, Ostrich.
+
+#### Fan-fingered flippers
+A flipper that spreads its hidden fingers to grip, then folds back into a smooth blade for swimming.
+How: Dolphin and whale flippers still contain arm and finger bones, locked in tissue. The wrist and finger joints unlock and the webbing between the outer fingers recedes.
+Seen in: Hidden finger bones in dolphin flippers, Sea turtles' claws, Seals' clawed fore-flippers.
+The price: A little more drag when spread.
+
+#### Re-evolved hind limb
+A small belly limb grown back from a vestigial pelvis, freeing the head from tool work.
+How: An atavism: dormant limb genes switch back on. A bottlenose dolphin caught in Japan in 2006 had a second pair of fins; pythons keep spurs where legs once were.
+Seen in: Atavistic dolphin fins (2006), Python spurs, Rare 'tail' and extra-toe atavisms in mammals.
+The price: Rarely works: limb genes decay. In snakes the key limb enhancer (ZRS) is broken.
+
+#### Crushing claws (chelae)
+Pincer claws that crush, cut, hold and signal.
+How: A limb's last segment grows a fixed 'finger' opposed by a moveable one.
+Seen in: Crabs, Lobsters, Scorpions, Pseudoscorpions.
+
+#### Holdfast anchor
+Cements or grips the body permanently to the ground or a host.
+How: The base becomes a sucker, root-like grip or glue gland; barnacles glue themselves down head-first.
+Seen in: Barnacles, Sea anemones, Sea squirts, Mussels (byssus threads).
+
+### Defence
+
+#### Tail club
+A heavy weapon swung at a predator's legs.
+How: Fused bony plates at the tail tip, with stiffened tail vertebrae.
+Seen in: Ankylosaurs, Glyptodonts.
+
+#### Tail spikes
+A spiked tail makes any attack from behind costly.
+How: Bony skin plates elongate into spikes.
+Seen in: Stegosaurus, Spiny-tailed lizards.
+
+#### Bony armour
+Survives crushing bites and blows.
+How: Bony plates (osteoderms) form inside the skin, or keratin scales overlap.
+Seen in: Armadillos, Ankylosaurs, Pangolins, Crocodiles.
+
+#### Defensive quills
+A mouthful of spines teaches predators fast.
+How: Hairs thicken into stiff, barbed spines; this happened separately in porcupines, hedgehogs, tenrecs and echidnas.
+Seen in: Porcupines, Hedgehogs, Echidnas.
+
+#### Shell
+A portable fortress.
+How: Ribs and backbone broaden and fuse with bony skin plates, as fossils like the half-shelled Odontochelys show.
+Seen in: Turtles, Glyptodonts, Armadillos.
+
+#### Mineral armour
+Hard minerals from the water make cheap armour.
+How: Iron sulfide or calcium carbonate is laid down in scales and shells.
+Seen in: Scaly-foot snail (iron-plated), Molluscs.
+
+#### Toxic flesh
+Predators that eat it get sick and learn.
+How: Stores toxins from its food or makes its own.
+Seen in: Poison dart frogs, Monarch butterflies, Rough-skinned newts, Pitohui birds.
+
+#### Mimicry
+Copies a dangerous species so predators leave it alone.
+How: Pattern genes shift towards the model's look (Batesian mimicry).
+Seen in: Hoverflies, Viceroy butterflies, Mimic octopus.
+
+#### Stinging cells
+Microscopic harpoons that inject venom on contact.
+How: Cnidarians fire nematocysts in under a microsecond. Some sea slugs eat jellyfish and steal their unfired stinging cells.
+Seen in: Jellyfish, Sea anemones, Blue sea slugs (stolen stingers).
+
+#### Bony skin plates
+Bone grows in the skin, forming armour that also stores calcium and soaks up heat.
+How: Osteoderms form in the dermis as small bony plates.
+Seen in: Crocodiles, Armadillos, Ankylosaurs, Some lizards.
+
+#### Playing dead
+Predators that only take live prey lose interest.
+How: A fear reflex locks the body limp, sometimes with foul smells.
+Seen in: Opossums, Hognose snakes, Many beetles.
+
+#### Shedding body parts
+Drops a tail or limb to escape, then regrows it.
+How: Weak fracture planes form inside bones; muscles pinch blood vessels shut.
+Seen in: Lizards' tails, Spiny mice (shed skin), Crabs' legs, Sea cucumbers (guts).
+
+#### Ink or smoke screen
+Squirts a dark cloud to blind attackers and escape.
+How: An ink sac stores melanin; some squid release 'pseudomorphs', blobs shaped like themselves.
+Seen in: Squid and octopuses, Sea hares.
+
+#### Spitting venom
+Sprays venom into an attacker's eyes from a distance.
+How: Fang openings narrow and face forward so venom leaves as a jet; spitting evolved three times in cobras, perhaps as a defence against early humans, though that is only an idea.
+Seen in: Spitting cobras (up to about 2.5 m), Spitting spiders.
+
+#### Boiling chemical spray
+Fires a hot, noxious spray at attackers.
+How: Two chemicals (hydroquinones and hydrogen peroxide) mix with enzymes in a reaction chamber and explode out at about 100 °C, in hundreds of pulses a second.
+Seen in: Bombardier beetles.
+
+#### Stunning electric organ
+Discharges electricity to stun prey and attackers.
+How: Muscle cells lose their contractile machinery and stack like batteries. Electric eels reach about 860 volts.
+Seen in: Electric eels, Torpedo rays, Electric catfish.
+
+#### Inflating body
+Swells up to look too big to swallow.
+How: A stretchy stomach or lungs fill with water or air.
+Seen in: Pufferfish, Toads, Puff adders.
+
+### Skin
+
+#### Thick insulating coat
+Holds body heat in cold air.
+How: Dense underfur or down feathers trap still air; some hairs are hollow.
+Seen in: Musk ox, Snow leopard, Emperor penguin.
+
+#### Blubber
+Insulates in cold water, where heat drains away about 25 times faster than in air.
+How: A thick fat layer under the skin, which also stores energy and adds buoyancy.
+Seen in: Whales, Seals, Penguins.
+
+#### Bare, sweating skin
+Sheds heat during long, hot chases (persistence hunting).
+How: Hair thins and sweat glands multiply; dark skin protects against UV.
+Seen in: Humans, Hippos (secrete a red sunscreen).
+
+#### Camouflage pattern
+Breaks up its outline against the background.
+How: Spots and stripes form from chemical signals spreading through embryonic skin (Turing patterns).
+Seen in: Leopards, Zebras, Leaf-tailed geckos.
+
+#### Countershading
+A pale belly cancels the shadow beneath the body, making it look flat (Thayer's law).
+How: Pigment cells are spread unevenly from back to belly.
+Seen in: Sharks, Deer, Penguins.
+
+#### Loss of pigment
+In permanent darkness colour has no use, and pigment costs energy.
+How: Mutations in pigment genes such as oca2 spread because nothing selects against them.
+Seen in: Mexican blind cavefish, Olm, Cave crayfish.
+
+#### Protective dark pigment
+Shields DNA from ultraviolet light and stellar flares.
+How: Melanin-like pigments absorb UV in the outer skin.
+Seen in: Humans in high-UV regions, Radiation-tolerant fungi at Chernobyl.
+
+#### Warning colours
+Bold colours advertise that it is dangerous, so predators learn to avoid it (aposematism).
+How: High-contrast red, yellow and black patterns, backed by a toxin or weapon.
+Seen in: Poison dart frogs, Monarch butterflies, Skunks.
+
+#### Colour-changing skin
+Instant camouflage and signalling.
+How: Pigment cells (chromatophores) expand and contract under nerve control.
+Seen in: Octopus and cuttlefish, Chameleons (using structural colour).
+
+#### Keratin scales
+A tough, overlapping armour that also stops water and sun getting through.
+How: Reptiles and birds already make keratin scales. A mammal would build them from fused hair, as pangolins did.
+Seen in: Pangolins, Lizards, Bird legs.
+The price: Less flexible skin and poorer heat loss by sweating.
+
+#### Natural sunscreen
+Secretes coloured pigments that block ultraviolet light and kill bacteria.
+How: Skin glands secrete pigment-rich fluid. Hippos make red and orange 'blood sweat' (hipposudoric acid).
+Seen in: Hippos, Fish mucus with UV-absorbing compounds (gadusol).
+
+#### Prominent brow ridge
+A bony shelf over the eyes. It is often said to shade the eyes, but the evidence points more to skull mechanics and social signalling.
+How: The browridge grows with face size and testosterone; in humans it shrank as faces became smaller and more expressive.
+Seen in: Homo erectus, Gorillas, Neanderthals.
+The price: Little, though it adds weight to the skull.
+
+#### Slime coat
+A mucus layer that blocks parasites, keeps skin moist and makes it slippery to grab.
+How: Skin glands multiply. Hagfish release litres of slime in seconds to choke attackers.
+Seen in: Hagfish, Frogs, Fish, Slugs.
+
+#### Glass-like transparency
+Hides it by letting light pass straight through.
+How: Tissues are thin and evenly structured; glass frogs even hide their red blood in their liver while resting.
+Seen in: Glass frogs, Glass squid, Larval eels.
+
+#### Thick hide
+Skin centimetres thick resists bites, thorns and horns.
+How: The dermis thickens with dense collagen.
+Seen in: Rhinos, Elephants, Hippos (skin up to 6 cm).
+
+### Senses
+
+#### Bioluminescence
+Lights to lure prey, find mates or confuse predators in the dark.
+How: An enzyme reaction (luciferin and luciferase) or glowing symbiotic bacteria. It has evolved dozens of times independently.
+Seen in: Anglerfish, Fireflies, Bobtail squid.
+
+#### Night eyes
+Sees by starlight or in deep water.
+How: Larger eyes and pupils, rod-rich retinas and often a reflective layer behind the retina (tapetum lucidum).
+Seen in: Tarsiers (each eye as big as the brain), Owls, Cats.
+
+#### Forward-facing eyes
+Overlapping fields give depth perception for pouncing and leaping.
+How: The eye sockets rotate forward and the brain compares both views (stereopsis).
+Seen in: Cats, Owls, Primates.
+
+#### Wide-angle eyes
+Spots predators coming from any direction.
+How: Eyes sit on the sides of the head, often with horizontal pupils that stay level with the horizon.
+Seen in: Horses, Goats, Rabbits (almost 360°).
+
+#### Reduced eyes
+Eyes are costly to build and run, and in darkness they give nothing back.
+How: Eye development stops early: cavefish embryos start eyes that then degenerate.
+Seen in: Cavefish, Moles, Olm.
+
+#### Red and infrared vision
+Under a red dwarf, most light is red and near-infrared.
+How: Visual pigments shift to longer wavelengths; some deep-sea dragonfish already see far-red light.
+Seen in: Dragonfish, Pit vipers (sense heat instead).
+
+#### Heat-sensing pits
+Finds warm-blooded prey in total darkness.
+How: Pit organs lined with heat-sensitive TRPA1 receptors form a rough heat image.
+Seen in: Pit vipers, Pythons, Vampire bats.
+
+#### Ultraviolet vision
+Under a hot, UV-rich star, flowers, urine trails and plumage show UV patterns.
+How: A fourth cone type sensitive to UV.
+Seen in: Bees, Most birds, Reindeer.
+
+#### Echolocation
+Builds a picture of the world from echoes in darkness or murky water.
+How: Rapid clicks or calls plus specialised inner ears and brain circuits; it evolved separately in bats, toothed whales and some birds.
+Seen in: Bats, Dolphins, Oilbirds, Shrews.
+
+#### Electrical sense
+Detects the faint electric fields of hidden prey's muscles.
+How: Jelly-filled skin pores packed with electroreceptor cells. It works only in water.
+Seen in: Sharks, Platypus, Electric eels.
+
+#### Large ears
+Sharper hearing, and in heat a radiator full of blood vessels.
+How: Ear flaps grow larger and thinner with dense blood vessels.
+Seen in: Fennec fox, Jackrabbits, African elephants.
+
+#### Touch whiskers
+Feels the way and finds prey by touch when it cannot see.
+How: Long, nerve-rich vibrissae; seals can follow fish wakes with them.
+Seen in: Seals, Rats, Cats.
+
+#### Keen nose
+Smell works at night, round corners and underground.
+How: A larger nasal cavity lined with more smell receptors and a bigger olfactory bulb.
+Seen in: Bears, Dogs, Kiwi (nostrils at the beak tip).
+
+#### Full colour vision
+Picks ripe fruit and young red leaves out of green foliage.
+How: A duplicated cone gene gives a third colour channel, as happened in Old World monkeys and apes.
+Seen in: Howler monkeys, Apes, Birds (four colour channels).
+
+#### Magnetic sense
+Navigates long migrations without landmarks.
+How: Possibly light-sensitive cryptochrome proteins in the eye, or iron-rich cells.
+Seen in: Sea turtles, Migratory birds, Salmon.
+
+#### Third eyelid
+A clear eyelid that sweeps sand, water or dust off the eye while it stays open.
+How: Most vertebrates already have a nictitating membrane; primates reduced it to a small fold.
+Seen in: Camels, Sharks, Birds, Polar bears.
+
+#### Reflective eyes (tapetum)
+A mirror behind the retina sends light back through it a second time, nearly doubling night sensitivity.
+How: A layer of reflective cells or crystals forms behind the retina. It is why cats' and deer's eyes shine in headlights.
+Seen in: Cats, Deer, Crocodiles, Sharks.
+The price: Slightly blurrier vision.
+
+#### Tubular eyes
+Huge, barrel-shaped eyes that catch the faintest flashes from above.
+How: The eye stretches into a tube with a large lens. The barreleye fish looks up through a transparent head.
+Seen in: Barreleye fish, Telescope octopus.
+
+#### Polarisation vision
+Sees the angle of light waves, which reveals transparent prey, water surfaces and the sun's position under cloud.
+How: Photoreceptors line up in ordered rows. Mantis shrimps even see circular polarisation.
+Seen in: Mantis shrimps, Cuttlefish, Honeybees.
+
+#### Vertical slit pupils
+Lets an ambush hunter judge distance precisely and shut out bright light.
+How: Banks et al. (2015) found vertical slits in ambush predators whose eyes sit close to the ground.
+Seen in: Cats, Vipers, Crocodiles, Geckos.
+
+#### Horizontal pupils
+A wide, level view of the horizon, ideal for spotting predators while grazing.
+How: The pupil is a horizontal bar, and the eyeball rotates to keep it level when the head drops to graze.
+Seen in: Goats, Sheep, Horses, Toads.
+
+#### Third (parietal) eye
+A light-sensing spot on top of the head that tracks day length and aerial shadows.
+How: Reptiles and amphibians keep a parietal eye linked to the pineal gland; mammals buried it inside the brain.
+Seen in: Tuataras, Iguanas, Lampreys.
+
+#### Infrasound calls
+Very low sounds travel for kilometres through air, water and ground.
+How: A large larynx or nasal passages produce calls below human hearing (under 20 Hz).
+Seen in: Elephants, Blue whales, Cassowaries, Hippos.
+
+#### Ground-vibration sense
+Feels footsteps and drumming through the ground.
+How: Pressure receptors (Pacinian corpuscles) in the feet or jaw pick up vibrations.
+Seen in: Elephants (through their feet), Golden moles, Mole-rats (head drumming).
+
+#### Lateral line
+Feels water movement from prey, predators and obstacles.
+How: Rows of hair cells in canals along the body detect pressure changes.
+Seen in: Fish, Tadpoles, Aquatic salamanders.
+
+### Display
+
+#### Mane or ruff
+Signals strength to rivals and mates and protects the neck in fights.
+How: Longer hair grows on the neck and shoulders, often driven by hormones.
+Seen in: Lions, Bison, Gelada baboons.
+
+#### Horns
+Contests between rivals, and defence.
+How: Bony cores with a keratin sheath grow from the skull.
+Seen in: Antelopes, Triceratops, Rhinoceros beetles.
+
+#### Display crest
+Attracts mates and helps tell its own kind apart.
+How: Sexual selection: choosy mates favour bigger, brighter crests.
+Seen in: Cockatoos, Parasaurolophus, Basilisk lizards.
+
+#### Back sail
+Display and, possibly, heat exchange.
+How: Spines on the vertebrae lengthen with skin stretched between them.
+Seen in: Dimetrodon, Sailfin lizards, Sailfish.
+
+#### Throat pouch
+Booming calls or bright displays.
+How: Skin and air sacs in the throat enlarge.
+Seen in: Frigatebirds, Anole dewlaps, Siamangs.
+
+#### Bright display colours
+Shows off health and genetic quality to mates.
+How: Carotenoid pigments from food or structural colour from nanostructures.
+Seen in: Mandrills, Peacocks, Birds of paradise.
+
+#### Structural colour
+Shimmering colour made by microscopic structure rather than pigment.
+How: Nanoscale layers or ridges reflect certain wavelengths, as in a soap bubble.
+Seen in: Morpho butterflies, Peacocks, Hummingbirds, Beetles.
+
+### Feeding
+
+#### Shearing teeth
+Slices meat and tendon like scissors.
+How: Upper and lower cheek teeth become blades that slide past each other.
+Seen in: Cats, Dogs, Hyenas, Extinct marsupial lion.
+
+#### High-crowned teeth
+Grass is laced with silica and grit that grind teeth down.
+How: Tooth crowns grow taller, or keep growing for life as in rodents and wombats.
+Seen in: Horses, Grazing antelopes, Wombats.
+
+#### Fermentation gut
+Only microbes can break down cellulose.
+How: A chambered stomach (ruminants) or enlarged hindgut (horses) houses fermenting microbes.
+Seen in: Cows, Horses, Hoatzin (a bird with a fermenting crop).
+
+#### All-purpose teeth
+Handles a mixed diet of meat, roots and fruit.
+How: Low, rounded cheek teeth crush instead of shearing or grinding.
+Seen in: Pigs, Bears, Humans.
+
+#### Long sticky tongue
+Reaches deep into tunnels and flowers.
+How: Tongue muscles anchor far back in the body (near the pelvis in pangolins) and huge salivary glands coat it.
+Seen in: Anteaters, Pangolins, Hummingbirds, Sun bears.
+
+#### Toothless jaws
+Insects need no chewing.
+How: Teeth shrink or vanish; pangolins grind food in a muscular stomach with swallowed grit.
+Seen in: Anteaters, Pangolins, Birds, Turtles.
+
+#### Filter feeding
+Swarms of tiny food are too small to catch one by one.
+How: Baleen plates, comb-like gill rakers or beak sieves strain water.
+Seen in: Baleen whales, Flamingos, Manta rays, Whale sharks.
+
+#### Needle teeth
+Grips slippery fish.
+How: Many slender, cone-shaped teeth in long, narrow jaws.
+Seen in: Gharials, Dolphins, Spinosaurus.
+
+#### Acid stomach
+Kills the bacteria in rotting meat.
+How: Stomach acid becomes extreme; vultures' stomach acid is about pH 1.
+Seen in: Vultures, Hyenas.
+
+#### Venom
+Subdues prey or deters attackers quickly.
+How: Ordinary salivary or immune proteins are repurposed and delivered by grooved teeth, fangs or spurs.
+Seen in: Slow loris (a venomous primate), Platypus spurs, Short-tailed shrews.
+
+#### Shell-crushing jaws
+Breaks shells, nuts and bones.
+How: Broad, flat crushing teeth and huge jaw muscles.
+Seen in: Sea otters (with rocks), Wrasses, Placodonts.
+
+#### Tusks
+Digging, fighting and display.
+How: Ever-growing incisors or canines.
+Seen in: Elephants, Walruses, Warthogs.
+
+#### Hovering flight
+Feeds at flowers without landing.
+How: Rapid figure-of-eight wingbeats producing lift on both strokes.
+Seen in: Hummingbirds, Hawkmoths, Nectar bats.
+
+#### Soaring flight
+Covers huge distances to find scattered food for almost no energy.
+How: Long, broad wings that ride rising warm air or ocean winds.
+Seen in: Vultures, Albatrosses, Pterosaurs.
+
+#### Detoxifying liver
+Eats plants that poison others.
+How: Extra copies of detox enzyme genes (cytochrome P450s) and gut microbes that break toxins down.
+Seen in: Koalas (eucalyptus), Woodrats (creosote).
+
+#### Massive chewing jaws
+Raw, uncooked food takes huge forces and hours to chew.
+How: Bigger molars and jaw muscles anchored on a bony crest along the top of the skull.
+Seen in: Paranthropus boisei, Gorillas.
+
+#### Niche shift
+Avoids competing head-on with a stronger rival.
+How: Character displacement: on one Galápagos island, a finch's beak shrank within a few years after a larger rival arrived.
+Seen in: Darwin's finches, Anolis lizards.
+
+#### Trunk (proboscis)
+A muscular, boneless arm on the face that grips, sucks, smells and touches.
+How: The nose and upper lip fuse and lengthen. Elephants' trunks have tens of thousands of muscle bundles; tapirs and elephant shrews show early stages.
+Seen in: Elephants, Tapirs, Elephant shrews, Proboscis monkeys (partly).
+The price: Years of practice for young to master it.
+
+#### Prehensile lips
+Muscular, sensitive lips that pluck, hold and turn objects.
+How: Lip muscles enlarge and gain fine nerve control. Black rhinos, giraffes and manatees (with bristles) already use their lips as fingers.
+Seen in: Black rhinos, Giraffes, Manatees, Proposed for tool-using dolphins.
+
+#### Grasping tongue
+A long, muscular tongue that wraps around food or objects.
+How: The tongue lengthens and its muscles gain fine control.
+Seen in: Giraffes and okapis, Chameleons (projectile), Woodpeckers.
+
+#### Beak-and-foot handling
+One foot holds while the beak works, like a pair of hands.
+How: Toes gain independent control and the beak sharpens into a precision tool.
+Seen in: Parrots, New Caledonian crows (hooked twig tools), Keas.
+
+#### Blood feeding
+Feeds on the blood of larger animals.
+How: Razor teeth or piercing mouthparts, anticoagulant saliva (vampire bats make 'draculin'), heat sensors to find veins and kidneys that dump water within minutes of feeding.
+Seen in: Vampire bats, Vampire finches, Mosquitoes, Leeches, Lampreys.
+The price: Blood is about 80% water with little fat, so it must feed every night or two; vampire bats die after about 70 hours without a meal.
+
+#### Stomach stones
+Swallowed stones grind tough food in a muscular gizzard.
+How: A gizzard evolves, and the animal learns to swallow and keep stones.
+Seen in: Birds, Crocodiles, Plesiosaurs, Seals (possibly as ballast).
+
+#### Lure
+A body part that imitates food draws prey into reach.
+How: A fin ray, tongue or tail tip is reshaped and coloured to look like a worm or a glowing morsel.
+Seen in: Anglerfish, Alligator snapping turtles, Death adders (tail lure), Margay (call mimicry, reported).
+
+### Physiology
+
+#### Warm-blooded metabolism
+A steady, high body temperature allows sustained activity in cold and at night.
+How: More mitochondria, heat-producing tissues and insulation; it evolved separately in mammals and birds.
+Seen in: Mammals, Birds, Tuna (partly), Leatherback turtles (partly).
+The price: Needs roughly 5 to 10 times more food than a reptile of the same size.
+
+#### Antifreeze blood
+Stops ice crystals from forming in its body.
+How: Antifreeze proteins bind ice; wood frogs flood cells with glucose and freeze solid.
+Seen in: Antarctic icefish, Wood frogs, Snow fleas.
+
+#### Water-saving kidneys
+Survives without drinking for long periods.
+How: Long kidney loops concentrate urine, and moist breath is reclaimed in the nose.
+Seen in: Kangaroo rats (never need to drink), Camels.
+
+#### Hibernation and torpor
+Sleeps through cold or famine on stored fat.
+How: Body temperature, heart rate and metabolism drop for hours or months.
+Seen in: Bears, Hummingbirds (nightly torpor), Dormice.
+
+#### Helper hearts
+Extra pumps share the work of lifting blood to a high head.
+How: A stretch of artery would have to grow thick, beating muscle that keeps time with the main heart. No land animal with a backbone is known to have done it for blood.
+Seen in: Octopuses (three hearts), Hagfish (several), Frogs (small hearts that move lymph).
+
+#### High-altitude blood
+Extracts oxygen from thin air.
+How: Haemoglobin that binds oxygen more tightly, and changes in oxygen-sensing genes; Tibetans carry an EPAS1 variant inherited from Denisovans.
+Seen in: Bar-headed geese, Tibetans, Llamas.
+
+#### Large lungs
+Moves more air when oxygen is scarce.
+How: A deeper chest, more lung surface or one-way air-sac breathing like birds.
+Seen in: Andean highlanders, Birds' air-sac lungs.
+
+#### Feathery gills
+Breathes water without surfacing.
+How: Keeping larval gills into adulthood (paedomorphosis) is the realistic route.
+Seen in: Axolotl.
+
+#### Air-breathing organ
+Survives in low-oxygen water and out of water.
+How: A swim bladder or throat pouch becomes a lung-like organ.
+Seen in: Lungfish, Mudskippers, Bettas.
+
+#### Slow metabolism
+Lives on poor or scarce food.
+How: Lower body temperature and resting metabolic rate.
+Seen in: Sloths, Anteaters, Pangolins.
+
+#### Heat-tolerant body
+Survives temperatures that would cook other animals.
+How: Heat-shock proteins and stable enzymes.
+Seen in: Sahara silver ant, Pompeii worm.
+
+#### Strong immune defences
+Survives constant parasite attack.
+How: Diverse immune genes (MHC), often chosen by mates through health signals.
+Seen in: Bats (tolerate many viruses), Vultures.
+
+#### Photosynthetic partners
+Food from sunlight in poor waters.
+How: Keeps algae or stolen chloroplasts inside its tissues.
+Seen in: Leaf sheep sea slugs (stolen chloroplasts), Corals, Spotted salamander embryos.
+
+#### Regeneration
+Recovers from injuries and lost limbs.
+How: Cells at the wound return to a stem-like state and rebuild the missing part.
+Seen in: Axolotls, Starfish, Lizard tails.
+
+#### Water-saving nose
+Folded bones in the nose recapture moisture from every outgoing breath.
+How: Scroll-like turbinate bones cool exhaled air, condensing water back onto the nasal lining.
+Seen in: Camels, Kangaroo rats, Most mammals and birds.
+
+#### Salt glands
+Excretes concentrated salt, so it can drink seawater and eat salty food.
+How: Glands near the eyes or nose secrete brine; seabirds' 'tears' and sea turtles' crying are salt.
+Seen in: Albatrosses, Sea turtles, Marine iguanas.
+
+#### Closable nostrils and ears
+Seals out water or sand.
+How: Muscular valves close the nostrils; flaps fold over the ears.
+Seen in: Seals, Hippos, Camels, Crocodiles.
+
+#### Drying out alive
+Survives losing almost all its water, then revives when wet.
+How: Sugars (trehalose) and special proteins replace water and glass-like hold cells together.
+Seen in: Tardigrades, Bdelloid rotifers, Sleeping chironomid larvae (Polypedilum).
+
+#### Radiation tolerance
+Repairs DNA faster than radiation breaks it.
+How: Extra DNA repair enzymes, protective proteins (tardigrade Dsup) and melanin, which some fungi at Chernobyl may use to harvest radiation.
+Seen in: Deinococcus bacteria, Tardigrades, Chernobyl fungi.
+
+#### Low-oxygen tolerance
+Keeps its organs alive with little or no oxygen.
+How: Naked mole-rats switch the brain to burning fructose and survive 18 minutes with no oxygen; crucian carp make alcohol instead of lactic acid.
+Seen in: Naked mole-rats, Crucian carp, Painted turtles.
+
+#### Pressure-proof proteins
+Keeps its proteins working under hundreds of atmospheres.
+How: Cells fill with TMAO, a molecule that braces proteins against pressure. TMAO limits fish to about 8,200 m.
+Seen in: Mariana snailfish, Deep-sea amphipods.
+
+#### Heat-proof proteins
+Survives temperatures that cook other animals.
+How: Heat-shock proteins and stiffer protein structures.
+Seen in: Pompeii worms, Saharan silver ants (forage at 53 °C), Vent shrimps.
+
+#### Diving spleen and muscle oxygen
+Stores oxygen in muscle and in red cells squeezed from the spleen.
+How: Muscles pack myoglobin and the spleen enlarges. The Bajau 'sea nomads' of Southeast Asia have evolved larger spleens.
+Seen in: Weddell seals, Sperm whales, Bajau people.
+
+#### Antioxidant defences
+Protects cells from the damage oxygen causes.
+How: More enzymes that mop up reactive oxygen (superoxide dismutase, catalase).
+Seen in: Diving mammals, Long-lived bats and birds.
+
+#### Cancer resistance
+A big, long-lived body has more cells that could turn cancerous.
+How: Elephants have about 20 copies of the tumour-suppressor gene TP53; bowhead whales have extra DNA repair.
+Seen in: Elephants, Bowhead whales, Naked mole-rats.
+
+#### Chemical-eating symbionts
+Bacteria inside its body make food from hydrogen sulphide.
+How: A gutless trophosome houses bacteria; the animal feeds them chemicals and oxygen with special haemoglobin.
+Seen in: Giant tubeworms (Riftia), Scaly-foot snails, Vent mussels.
+
+#### Fat stores
+Banks energy for lean months in a hump or tail.
+How: Fat collects in one place rather than under all the skin, so heat can still escape.
+Seen in: Camels, Fat-tailed sheep, Gila monsters, Hibernating bears.
+
+#### Heat-exchanging blood vessels
+Warm outgoing blood heats the cold returning blood, so feet and flippers lose little heat.
+How: Arteries and veins wind together in a network (rete mirabile).
+Seen in: Penguin feet, Arctic fox paws, Tuna, Dolphin flippers.
+
+### Life
+
+#### Long childhood
+Gives time to learn complex skills from adults.
+How: Slower growth and delayed maturity, with heavy parental care.
+Seen in: Humans, Elephants, Crows, Orcas.
+The price: Fewer young and slower population recovery.
+
+#### Live birth
+Keeps young protected and warm inside the mother.
+How: Eggs are retained and nourished internally; it evolved over 100 times in lizards and snakes.
+Seen in: Mammals, Many sharks, Common lizard.
+
+#### Many small young
+Rebuilds numbers fast after disasters.
+How: Earlier maturity, larger litters and shorter generations (r-selection).
+Seen in: Rodents, Rabbits, Most fish.
+
+#### Cooperative breeding
+Helpers improve the survival of a few precious young.
+How: Relatives stay to help raise siblings (kin selection).
+Seen in: Meerkats, Florida scrub-jays, Humans.
+
+#### Cloning
+Copies itself without mating, filling a good spot fast.
+How: Budding, splitting or virgin birth (parthenogenesis).
+Seen in: Corals, Aphids, Whiptail lizards (all-female), Komodo dragons (occasionally).
+The price: Clones share the same weaknesses; one disease can wipe them out.
+
+#### Phase change (polyphenism)
+The same genes build different bodies depending on conditions.
+How: Hormones switch development: crowded locusts turn gregarious, darker and long-winged, triggered by serotonin.
+Seen in: Desert locusts, Spadefoot toad cannibal tadpoles, Stoats (white winter coat), Ant castes.
+
+#### Staying juvenile (neoteny)
+Keeps youthful features into adulthood: a big head, flat face and playful learning.
+How: Developmental timing shifts so adults resemble their ancestors' young.
+Seen in: Axolotls, Domestic dogs, Humans (partly, debated).
+
+#### Breeding once, then dying
+Pours everything into one huge breeding event.
+How: Hormones drive the body to spend all reserves on reproduction, then shut it down.
+Seen in: Octopuses, Pacific salmon, Male antechinus marsupials, Mayflies.
+
+#### Moon-timed breeding
+Everyone spawns on the same night, swamping predators.
+How: Light-sensitive proteins (cryptochromes) track moonlight and set a monthly clock.
+Seen in: Great Barrier Reef corals, Palolo worms, Grunion fish.
+
+#### Brood pouch
+Carries eggs or young in a pouch until they can survive.
+How: A fold of skin forms a pouch with a blood supply.
+Seen in: Seahorses (males), Marsupials, Darwin's frogs (in the vocal sac).
+
+### Mind
+
+#### Large brain
+Rewards complex social life, hard-to-get foods and changing environments.
+How: Brain growth before and after birth runs longer. It needs an energy budget: the human brain uses about 20% of resting energy at 2% of body weight.
+Seen in: Crows and parrots, Dolphins, Octopuses, Great apes.
+The price: Costly to fuel; needs rich food, a smaller gut or more efficient neurons.
+
+#### Complex language
+Coordinates hunts, shares knowledge and teaches across generations.
+How: Vocal learning circuits plus fine control of breath and mouth. Vocal learning evolved separately in songbirds, parrots, hummingbirds, bats, whales, elephants and humans.
+Seen in: Humans, Parrots, Humpback whale song.
+
+#### Tool use
+Extends what its body can do.
+How: Learned and passed on socially, then shapes the body over time.
+Seen in: Chimpanzees, New Caledonian crows, Sea otters, Veined octopus (carries shells).
+
+#### Culture and teaching
+Spreads good ideas faster than genes can.
+How: Learning by imitation and teaching creates traditions that differ between groups.
+Seen in: Orca hunting traditions, Chimp tool cultures.
+
+#### Food-processing culture
+Without fire, pounding, soaking and fermenting pre-digest food.
+How: Learned techniques: experiments show pounding raw meat greatly cuts chewing effort.
+Seen in: Raw-meat pounding experiments (2016), Fermented foods worldwide.
+
+#### Built shelters
+Shelter from predators, floods and cold.
+How: Instinctive or learned building behaviour.
+Seen in: Chimpanzee sleeping nests, Beaver lodges, Termite mounds.
+
+#### Food caching
+Stores food for lean times.
+How: Hides food and remembers thousands of places with a bigger hippocampus.
+Seen in: Clark's nutcracker, Squirrels, Acorn woodpeckers.
+
+#### Night activity
+Avoids heat, rivals or daytime hunters.
+How: Body clock shifts; senses adapt to low light.
+Seen in: Most desert mammals, Owls, Hedgehogs.
+
+#### Burrow dwelling
+A stable refuge from heat, cold, fire and predators.
+How: Digging behaviour first, then digging anatomy.
+Seen in: Prairie dogs, Gopher tortoises, Wombats.
+
+#### Pack hunting
+Groups bring down prey no single hunter could.
+How: Social bonds, signals and division of roles during the chase.
+Seen in: Wolves, African wild dogs, Harris's hawks, Orcas.
+
+#### Alarm calls
+Warns the group, with different calls for different dangers.
+How: Vervet monkeys give distinct calls for leopards, eagles and snakes, and listeners react to each correctly.
+Seen in: Vervet monkeys, Meerkats, Prairie dogs.
+
+#### Long migrations
+Follows food and good weather across the year.
+How: Inherited direction and timing, plus learned routes.
+Seen in: Arctic terns, Wildebeest, Humpback whales.
+
+#### Colony with castes
+Division of labour makes the colony work like a single organism.
+How: Close relatedness (kin selection) favours sterile helpers; it evolved in insects, shrimp and two mole-rats.
+Seen in: Ants, Termites, Naked mole-rats, Snapping shrimp.
+
+#### Tameness syndrome
+Breeding for tameness changes far more than behaviour.
+How: Selection on stress hormones and neural crest cells brings floppy ears, patchy coats, curly tails and smaller teeth; Soviet fox breeders saw this within about 20 generations.
+Seen in: Domestic foxes (Belyaev experiment), Dogs, Bonobos (self-domesticated?).
+
+#### City adaptations
+Cities are a new habitat of glass, noise and night light.
+How: Fast evolution: city lizards evolved stickier toe pads, and city birds sing at higher pitches.
+Seen in: Puerto Rican city anoles, Urban blackbirds, London Underground mosquitoes.
+
+#### Grooming
+Removes parasites and builds friendships.
+How: Social grooming spreads through a group as both hygiene and bonding.
+Seen in: Primates, Impala (comb-like teeth).
+
+#### Visible eye whites
+Shows where it is looking, which helps cooperating partners follow its gaze.
+How: The 'cooperative eye hypothesis' (Tomasello, 2007): human eyes evolved white sclera to advertise gaze.
+Seen in: Humans, Some chimpanzees and dogs, to a lesser degree.
+
+#### Vocal mimicry
+Learns and copies sounds to impress mates, confuse rivals or lure prey.
+How: Brain circuits for vocal learning, which evolved separately in songbirds, parrots, hummingbirds, bats, whales, elephants and humans.
+Seen in: Lyrebirds, Parrots, Mockingbirds.
+
+#### Behaviour-altering symbiont
+A microbe or parasite inside the brain or gut tunes its behaviour.
+How: The partner releases neurochemicals. Toxoplasma makes rats bold near cats; gut microbes influence mood in mammals.
+Seen in: Toxoplasma in rodents, Ophiocordyceps fungus in ants, Leucochloridium in snails.
+The price: Its decisions are not entirely its own.
+
+#### Partnership with another species
+Trades services with another species for food or safety.
+How: Each partner gains enough that cheaters are punished or abandoned.
+Seen in: Honeyguides and human honey hunters, Cleaner wrasse, Gobies and pistol shrimps.
+
+#### Farming
+Cultivates another organism for food.
+How: Begins with tending wild food, then selecting and protecting it. Insects invented agriculture tens of millions of years before humans.
+Seen in: Leafcutter ants (fungus gardens), Termites, Damselfish (algae gardens), Ambrosia beetles.
+
+#### Tactical deception
+Misleads others to gain food, mates or safety.
+How: Needs a sense of what others know (theory of mind, at least in simple form).
+Seen in: Ravens faking food caches, Chimpanzees, Cuttlefish males disguised as females.
+
+#### Active teaching
+Adults slow down to help young learn skills.
+How: Meerkats give pups disabled scorpions to practise on; ants lead others by 'tandem running'.
+Seen in: Meerkats, Rock ants, Humans, Possibly killer whales.
+
+#### Group decisions
+The group weighs options and chooses together.
+How: Scouts advertise options and the choice is made when support crosses a threshold (a quorum).
+Seen in: Honeybee swarms choosing a home, Baboon troops deciding where to go, Fish schools.
+
+---
+
+## How real animals get round their limits
+
+Page: https://personal-biologist.pages.dev/read/solutions/
+
+
+### Holding up a huge weight
+
+#### Legs like columns
+The bones stand straight under the body, so weight squeezes them instead of bending them. Bone is far better at being squeezed.
+Seen in: Elephants and the giant long-necked dinosaurs.
+The price: No galloping and no jumping.
+Living animals do this.
+
+#### A cushion behind the toes
+A thick pad of fat and springy tissue spreads the load over the whole foot, propped up by an extra toe-like bone.
+Seen in: Elephants.
+The price: Slower off the mark.
+Living animals do this.
+
+#### Bones full of air
+Air pockets that grow out of the lungs hollow out the neck and back, saving weight where strength is not needed.
+Seen in: Birds and long-necked dinosaurs.
+The price: Only the bird and dinosaur line, and the pterosaurs, are known to have done this.
+Real, but not in this kind of body.
+
+#### Let water carry it
+Floating takes the weight off every leg. The largest animal ever, the blue whale, could not hold itself up on land.
+Seen in: Whales. Hippos do it by day.
+The price: It is tied to water.
+Living animals do this.
+
+### Getting blood to a high head
+
+#### A stronger heart and tight legs
+The heart wall thickens and runs at about twice our blood pressure. Tight skin on the legs stops blood pooling, and valves in the neck veins control the return.
+Seen in: Giraffes.
+The price: The heart works hard all day, and drinking with the head down needs special vessels.
+Living animals do this.
+
+#### Helper hearts
+Extra pumps share the climb. With one halfway up the neck, each pump only has to lift blood half as far.
+Seen in: Octopuses have three hearts and hagfish have several. Frogs have small hearts that move lymph, not blood.
+The price: No land animal with a backbone is known to pump blood this way. It was once suggested for long-necked dinosaurs and most researchers rejected it.
+An idea: no animal like this has done it.
+
+#### Keep the head low
+A neck held level needs almost no extra pressure. Some researchers think many long-necked dinosaurs fed this way.
+Seen in: Most grazing animals.
+The price: It gives up the high leaves.
+Living animals do this.
+
+### Getting enough air
+
+#### Bigger lungs, or air that flows one way
+A bird's lungs are fed by air sacs, so fresh air passes through on the way in and on the way out.
+Seen in: Birds. Andean people have large chests.
+The price: More room and more weight in the chest.
+Living animals do this.
+
+#### Blood that grabs harder
+A small change in the blood protein lets it load oxygen from thin air.
+Seen in: Bar-headed geese and llamas.
+The price: It lets go of oxygen less easily in the muscles.
+Living animals do this.
+
+#### Pumping the air tubes
+Squeezing the body drives air through the tubes instead of waiting for it to seep in.
+Seen in: Grasshoppers, bees and large beetles.
+The price: It costs energy, and the tubes take up more of the body as insects get bigger.
+Living animals do this.
+
+#### Breathe through wet skin too
+Oxygen soaks straight in through thin, damp skin.
+Seen in: Frogs, and salamanders with no lungs at all.
+The price: It only works for small or slow animals that stay damp.
+Living animals do this.
+
+### Finding enough food
+
+#### Chew it twice
+Food goes into a large first stomach full of microbes, comes back up as cud to be chewed again, then passes through three more chambers. Cows get more out of tough plants than other animals their size.
+Seen in: Cows, sheep, deer and giraffes. Camels manage it with three chambers.
+The price: It is slow and cannot be hurried, which may be why cud-chewers never became as big as elephants.
+Living animals do this.
+
+#### Ferment it at the far end
+Microbes work in a huge hind gut instead. Food moves through faster, so the animal takes less from each mouthful and eats far more.
+Seen in: Horses, rhinos and elephants.
+The price: More of the food is wasted.
+Living animals do this.
+
+#### Stones in the gut
+A muscular stomach grinds food against swallowed stones, so the head can stay small and light.
+Seen in: Ostriches, chickens and some dinosaurs.
+The price: It has to keep finding stones.
+Living animals do this.
+
+#### Burn less
+A slower body needs fewer meals.
+Seen in: Sloths and pythons.
+The price: Slow to move, slow to grow and slow to heal.
+Living animals do this.
+
+#### Hunt together
+Several hunters bring down prey that one could not.
+Seen in: Wolves, lions, orcas and African wild dogs.
+The price: The meal is shared.
+Living animals do this.
+
+#### Store the good days
+Fat, or a hidden larder, carries it through the bad ones.
+Seen in: Bears, squirrels and jays.
+The price: Fat is heavy and larders get robbed.
+Living animals do this.
+
+### Shedding heat
+
+#### Ears as radiators
+Warm blood passes close to thin skin and the breeze cools it.
+Seen in: Elephants, fennec foxes and jackrabbits.
+The price: They lose heat in the cold too.
+Living animals do this.
+
+#### Sweat on bare skin
+Drying sweat carries heat away faster than anything else a body can do.
+Seen in: Humans. Horses sweat through their hair.
+The price: Litres of water a day.
+Living animals do this.
+
+#### Come out at night
+It avoids the heat altogether.
+Seen in: Most desert mammals.
+The price: It needs eyes, ears or a nose that work in the dark.
+Living animals do this.
+
+#### Let itself warm up
+It lets its body warm by a few degrees in the day and cools off at night, so it wastes no water on sweating.
+Seen in: Camels short of water.
+The price: Only large bodies warm up slowly enough.
+Living animals do this.
+
+#### Heat-proof proteins
+Repair proteins are made before the heat arrives.
+Seen in: Saharan silver ants.
+The price: It works for minutes at about 50 °C, not in fire.
+Living animals do this.
+
+### Keeping warm
+
+#### A thicker coat
+Still air trapped in fur or feathers holds heat in.
+Seen in: Musk oxen and Arctic foxes.
+The price: It overheats in summer.
+Living animals do this.
+
+#### Fat under the skin
+Blubber keeps working when wet, which fur mostly does not.
+Seen in: Seals, whales and walruses.
+The price: Heavy on land.
+Living animals do this.
+
+#### Heat swapped between vessels
+Blood going out to the feet warms the blood coming back, so the feet stay cold and the body stays warm.
+Seen in: Penguins, Arctic foxes and dolphins.
+The price: Cold feet are slower feet.
+Living animals do this.
+
+#### Sleep through it
+The body cools, the heart slows and stored fat lasts for months.
+Seen in: Ground squirrels, dormice and hedgehogs.
+The price: Months of helplessness.
+Living animals do this.
+
+#### Stand together
+A huddle has far less skin facing the wind.
+Seen in: Emperor penguins.
+The price: Somebody has to take the outside.
+Living animals do this.
+
+#### Antifreeze in the blood
+Proteins stick to ice crystals and stop them growing.
+Seen in: Antarctic fish. Wood frogs use sugar and survive partly frozen.
+The price: A slow life.
+Living animals do this.
+
+### Living with little water
+
+#### Kidneys that waste nothing
+Long loops in the kidney pull water back out of the urine.
+Seen in: Kangaroo rats, which can live without drinking.
+The price: It needs dry food that still yields water when burned.
+Living animals do this.
+
+#### A nose that catches its own breath
+Cool, folded passages take the water back before the breath leaves.
+Seen in: Camels and kangaroo rats.
+The price: A longer, more delicate nose.
+Living animals do this.
+
+#### Spend the day underground
+A burrow is cooler and damper than the air above it.
+Seen in: Desert rodents and tortoises.
+The price: Digging takes energy, and burrows flood.
+Living animals do this.
+
+### Staying in the air
+
+#### Hollow, braced bones
+Thin walls with struts inside, joined to the air sacs.
+Seen in: Large birds and pterosaurs.
+The price: They break more easily when hit.
+Living animals do this.
+
+#### Somewhere to fix the muscles
+A deep keel on the breastbone anchors flight muscles that make up a sixth or more of the body.
+Seen in: Pigeons and hummingbirds.
+The price: Heavy, and expensive to feed.
+Living animals do this.
+
+#### Glide on rising air
+Long wings ride warm air or wind over waves with hardly a flap.
+Seen in: Vultures and albatrosses.
+The price: It is grounded when the air is still.
+Living animals do this.
+
+#### Jump up on all four limbs
+The wings themselves push off the ground, so the strongest muscles do the launching.
+Seen in: Vampire bats. Many researchers think giant pterosaurs did it.
+The price: The wings must be strong enough to walk on.
+Real, but not in this kind of body.
+
+### Feeding a big brain
+
+#### Pack the cells tighter
+Crows and parrots fit about twice as many nerve cells into each gram as the brains of small monkeys the same size.
+Seen in: Crows and parrots.
+The price: Mammal brains have never done it to this degree.
+Real, but not in this kind of body.
+
+#### Better food
+Cooking, pounding and fermenting do part of the gut's work outside the body.
+Seen in: Humans.
+The price: It needs hands and learning first.
+Living animals do this.
+
+#### Grow the brain slowly
+A long childhood spreads the bill over many years.
+Seen in: Humans, great apes and elephants.
+The price: The young need care for longer.
+Living animals do this.
+
+### Living in huge numbers
+
+#### Eat lower on the food chain
+Plants feed many times more animals than meat does.
+Seen in: Bears and giant pandas come from meat-eating ancestors.
+The price: It needs a longer gut and flatter teeth.
+Living animals do this.
+
+#### More young, sooner
+Large litters refill the numbers after a bad year.
+Seen in: Rabbits and rats.
+The price: Each one gets less care.
+Living animals do this.
+
+#### Follow the food
+Moving with the seasons lets a much bigger herd live on the same land.
+Seen in: Wildebeest and caribou.
+The price: Long, dangerous journeys.
+Living animals do this.
+
+### Climbing when heavy
+
+#### A tail that holds on
+A fifth grip spreads the weight over several branches.
+Seen in: Spider monkeys and kinkajous.
+The price: Another limb to feed.
+Living animals do this.
+
+---
+
+## Gene edits scientists have really made
+
+Page: https://personal-biologist.pages.dev/read/gene-edits/
+
+
+### Snake limb switch
+Takes the legs away. The switch that tells a limb bud to keep growing is broken, so the limb stops early.
+What was really done: Mice were given the python or cobra version of this one switch (the ZRS, which controls Shh in the limb bud). Their legs came out severely shortened. Putting 17 missing letters back into the python version gave the mice normal legs again.
+Keep in mind: In snakes this took tens of millions of years and came with a hundred other changes.
+- Kvon and others, 2016, Cell https://www.cell.com/cell/fulltext/S0092-8674(16)31310-1
+
+### Extra limb bud
+Grows a whole extra pair of limbs from the flank.
+What was really done: Beads soaked in FGF protein were placed on the side of a chick embryo. Complete extra limbs grew from the flank: wings when the bead sat forward, legs when it sat back. The new limbs even pulled nerves out of the flank to work them.
+Keep in mind: The extra limbs were made in the egg, one animal at a time. Nothing about it is inherited.
+- Cohn and others, 1995, Cell https://pubmed.ncbi.nlm.nih.gov/7889567/
+
+### Parasite limb scrambler
+Scrambles the back legs: extra ones, missing ones, legs that point the wrong way.
+What was really done: Field frogs with extra legs turned out to be carrying a fluke that burrows into the tadpole's limb buds. In the laboratory the deformities rose step by step with the number of parasites.
+Keep in mind: This is damage, not heredity. The frog's young are normal.
+- Johnson and others, 1999, Science https://www.science.org/doi/10.1126/science.284.5415.802
+
+### Bat arm switch
+Lengthens the front limbs a little.
+What was really done: The mouse version of a switch next to the Prx1 gene was swapped for the bat's. The knock-in mice grew measurably longer forelimbs. It is a small, real step: one switch does not make a wing.
+- Cretekos and others, 2008, Genes & Development https://genesdev.cshlp.org/content/22/2/141
+
+### Double muscle
+Much more muscle for the same frame.
+What was really done: Belgian Blue and Piedmontese cattle carry a broken myostatin gene, the brake on muscle growth, and carry 20 to 25% more muscle. Mice with the gene knocked out grow about twice the muscle.
+Keep in mind: Calves are so big that many are born by caesarean.
+- McPherron and Lee, 1997, PNAS https://pubmed.ncbi.nlm.nih.gov/9356471/
+
+### Woolly coat
+A long, thick coat.
+What was really done: Seven genes linked to hair and fat were edited at once in mouse embryos. The mice were born with long woolly hair. Whether they stand the cold better had not been tested when they were announced.
+- Colossal Biosciences, 2025 https://en.wikipedia.org/wiki/Woolly_mouse
+
+### Tardigrade shield
+Protects the DNA from radiation.
+What was really done: A protein the tardigrade wraps around its own DNA, Dsup, was put into human cells grown in a dish. X-ray damage to their DNA fell by about 40%.
+- Hashimoto and others, 2016, Nature Communications https://www.nature.com/articles/ncomms12808
+
+### Mole-rat hyaluronan
+Longer life and less cancer.
+What was really done: Mice were given the naked mole-rat's version of HAS2, which floods the body with very long hyaluronan. Median lifespan rose 4.4%, the oldest lived 12% longer, and cancer among mice over 27 months fell from 83% to 49%.
+- Zhang and others, 2023, University of Rochester https://pmc.ncbi.nlm.nih.gov/articles/PMC10666664/
+
+### Tick antifreeze
+Stops ice forming in the flesh.
+What was really done: Mice were made to carry the tick's antifreeze glycoprotein. After a freezing test, 60% of them had no frostbite, against 11% of ordinary mice.
+- Heisig and others, 2015, PLOS ONE https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4340617/
+
+### Human brain gene
+A bigger, folded brain surface.
+What was really done: ARHGAP11B is a gene only humans have. Marmoset fetuses given it grew more brain stem cells, more upper-layer neurons, a larger neocortex, and folds a marmoset brain does not normally have.
+Keep in mind: The work stopped at the fetal stage on purpose. No animal was born with it.
+- Heide and others, 2020, Science https://www.science.org/doi/10.1126/science.abb2401
+
+### Red cone
+Adds a colour the eye could not see.
+What was really done: Mice given the human red-sensitive pigment in place of one of their own gained a new colour dimension in tests. Later, adult squirrel monkeys born red-green blind were given the same gene in the eye and began passing colour tests within weeks.
+- Jacobs and others 2007, Science; Mancuso and others 2009, Nature https://www.ncbi.nlm.nih.gov/pmc/articles/PMC2782927/
+
+### Eye master switch
+Grows extra eyes wherever it is switched on.
+What was really done: Switching the eyeless gene on in the wrong part of a fly larva grew whole extra eyes there: on legs, on wings, on antennae, with proper light-catching cells. The mouse and human versions of the gene are so alike that they can start the same thing.
+Keep in mind: The extra eyes were wired to nothing useful. Seeing needs a brain to match.
+- Halder, Callaerts and Gehring, 1995, Science https://pubmed.ncbi.nlm.nih.gov/7892602/
+
+### Hen's teeth
+Brings teeth back to a toothless beak.
+What was really done: A mutant chicken, talpid2, forms teeth in the egg: not mammal teeth, but the conical first teeth of a crocodile. The same start was then triggered in ordinary chicken embryos.
+Keep in mind: Birds have gone without teeth for about 100 million years and the plans are still there.
+- Harris and others, 2006, Current Biology https://pubmed.ncbi.nlm.nih.gov/16488870/
+
+### Jellyfish glow
+The whole animal glows green under blue light.
+What was really done: Kittens were born carrying the jellyfish's green fluorescent protein alongside a monkey antiviral gene, so researchers could see which cells had taken the gene. Their cells glowed, and resisted the cat version of HIV.
+- Wongsrikeao and others, 2011, Nature Methods https://www.nature.com/articles/nmeth.1703
+
+---
+
+## The 110 real animals in the lab
+
+Page: https://personal-biologist.pages.dev/read/animals/
+
+Weights are typical adult values; real animals vary a lot, and males and females can differ. The time beside each group is roughly when its living members last shared an ancestor.
+| Animal | Typical weight | Chromosomes | Group | Group is about this old |
+|---|---|---|---|---|
+| Lion | 159 kg | 38 | Panthera | 4 million years |
+| Tiger | 162 kg | 38 | Panthera | 4 million years |
+| Leopard | 52 kg | 38 | Panthera | 4 million years |
+| Jaguar | 84 kg | 38 | Panthera | 4 million years |
+| Snow leopard | 32.5 kg | 38 | Panthera | 4 million years |
+| House cat | 4 kg | 38 | Felis | 3 million years |
+| Wildcat | 5 kg | 38 | Domestic and wild cat | 0.13 million years |
+| Leopard cat | 2.8 kg | 38 | Leopard cat and house cat | 6.2 million years |
+| Serval | 12 kg | 36 | Caracal, lynx, puma and house cat | 8.5 million years |
+| Canada lynx | 10 kg | 38 | Lynx | 3.2 million years |
+| Bobcat | 6.4 kg | 38 | Lynx | 3.2 million years |
+| Puma | 54 kg | 38 | Puma and cheetah | 4.9 million years |
+| Cheetah | 50 kg | 38 | Puma and cheetah | 4.9 million years |
+| Wolf | 32 kg | 78 | Wolf and dog | 0.03 million years |
+| Dog | 25 kg | 78 | Wolf and dog | 0.03 million years |
+| Coyote | 13 kg | 78 | Canis | 3 million years |
+| Golden jackal | 10 kg | 78 | Canis | 3 million years |
+| Pampas fox | 4.5 kg | 74 | Wolf and South American fox | 6.7 million years |
+| Red fox | 4.8 kg | 34 | Canidae | 9 million years |
+| Polar bear | 372 kg | 74 | Brown and polar bear | 0.5 million years |
+| Brown bear | 196 kg | 74 | Brown and polar bear | 0.5 million years |
+| Black bear | 120 kg | 74 | Ursus | 5 million years |
+| Horse | 500 kg | 64 | Equus | 4.5 million years |
+| Donkey | 165 kg | 62 | Equus | 4.5 million years |
+| Zebra | 280 kg | 44 | Equus | 4.5 million years |
+| White rhino | 2.29 t | 82 | Perissodactyla | 58 million years |
+| Dromedary camel | 500 kg | 74 | Camelus | 4.4 million years |
+| Bactrian camel | 600 kg | 74 | Camelus | 4.4 million years |
+| Llama | 150 kg | 74 | Camelidae | 11 million years |
+| Cattle | 700 kg | 60 | Bos and Bison | 2 million years |
+| Bison | 700 kg | 60 | Bos and Bison | 2 million years |
+| Yak | 500 kg | 60 | Bos and Bison | 2 million years |
+| Sheep | 70 kg | 54 | Caprini | 6 million years |
+| Goat | 60 kg | 60 | Caprini | 6 million years |
+| Red deer | 241 kg | 68 | Cervus | 2 million years |
+| Sika deer | 50 kg | 64 | Cervus | 2 million years |
+| Giraffe | 1 t | 30 | Ruminant | 25 million years |
+| Domestic pig | 150 kg | 38 | Sus | 0.5 million years |
+| Wild boar | 90 kg | 38 | Sus | 0.5 million years |
+| Bottlenose dolphin | 300 kg | 44 | Dolphin | 10 million years |
+| False killer whale | 1.5 t | 44 | Dolphin | 10 million years |
+| Orca | 5.63 t | 44 | Dolphin | 10 million years |
+| Narwhal | 940 kg | 44 | Narwhal and beluga | 5 million years |
+| Beluga | 1.3 t | 44 | Narwhal and beluga | 5 million years |
+| Blue whale | 154 t | 44 | Rorqual | 8 million years |
+| Fin whale | 47.5 t | 44 | Rorqual | 8 million years |
+| Human | 65 kg | 46 | Homo | 0.6 million years |
+| Neanderthal | 75 kg | 46 | Homo | 0.6 million years |
+| Chimpanzee | 45 kg | 48 | Chimpanzee and bonobo | 1.8 million years |
+| Bonobo | 35 kg | 48 | Chimpanzee and bonobo | 1.8 million years |
+| Gorilla | 113 kg | 48 | African ape | 8.5 million years |
+| Orangutan | 53 kg | 48 | Great ape | 15 million years |
+| Olive baboon | 20 kg | 42 | Baboon and gelada | 4.5 million years |
+| Gelada | 15 kg | 42 | Baboon and gelada | 4.5 million years |
+| Rhesus macaque | 7 kg | 42 | Baboon and macaque | 9 million years |
+| Mouse | 19 g | 40 | Mouse and rat | 12 million years |
+| Rat | 300 g | 42 | Mouse and rat | 12 million years |
+| Rabbit | 1.6 kg | 44 | Rabbit and hare | 12 million years |
+| Hare | 4 kg | 48 | Rabbit and hare | 12 million years |
+| African elephant | 3.83 t | 56 | Elephantidae | 7.5 million years |
+| Asian elephant | 3.27 t | 56 | Asian elephant and mammoth | 6.5 million years |
+| Woolly mammoth | 6 t | 58 | Asian elephant and mammoth | 6.5 million years |
+| Red kangaroo | 39 kg | 20 | Live-bearing mammal | 160 million years |
+| Platypus | 1.5 kg | 52 | Mammalia | 180 million years |
+| Chicken | 2 kg | 78 | Pheasant family | 35 million years |
+| Pheasant | 1.2 kg | 82 | Pheasant family | 35 million years |
+| Turkey | 8 kg | 80 | Pheasant family | 35 million years |
+| Guinea fowl | 1.5 kg | 78 | Landfowl | 47 million years |
+| Mallard duck | 1.2 kg | 80 | Duck, goose and swan | 28 million years |
+| Greylag goose | 3.5 kg | 80 | Goose and swan | 20 million years |
+| Mute swan | 10 kg | 80 | Goose and swan | 20 million years |
+| Peregrine falcon | 900 g | 50 | Falco | 2.1 million years |
+| Gyrfalcon | 1.5 kg | 52 | Falco | 2.1 million years |
+| Golden eagle | 5 kg | 62 | Land bird | 65 million years |
+| Barn owl | 500 g | 92 | Land bird | 65 million years |
+| Carrion crow | 500 g | 80 | Corvus crow | 0.1 million years |
+| Hooded crow | 500 g | 80 | Corvus crow | 0.1 million years |
+| Canary | 20 g | 80 | Finch | 9 million years |
+| Goldfinch | 16 g | 80 | Finch | 9 million years |
+| Blue-and-yellow macaw | 1 kg | 70 | Ara macaw | 5 million years |
+| Scarlet macaw | 1 kg | 70 | Ara macaw | 5 million years |
+| Tyrannosaurus rex | 8 t | not listed | Coelurosaur dinosaur | 165 million years |
+| Saltwater crocodile | 400 kg | 34 | Crocodylus | 10 million years |
+| Siamese crocodile | 60 kg | 30 | Crocodylus | 10 million years |
+| American alligator | 250 kg | 32 | Crocodylia | 90 million years |
+| Corn snake | 700 g | 36 | Colubrid snake | 13 million years |
+| Kingsnake | 1 kg | 36 | Colubrid snake | 13 million years |
+| Ball python | 1.5 kg | 36 | Snake | 100 million years |
+| King cobra | 6 kg | 36 | Snake | 100 million years |
+| Marine iguana | 3 kg | 36 | Galápagos iguana | 4.5 million years |
+| Galápagos land iguana | 8 kg | 36 | Galápagos iguana | 4.5 million years |
+| Gecko | 50 g | 38 | Iguana and gecko | 190 million years |
+| Green sea turtle | 160 kg | 56 | Sea turtle | 60 million years |
+| Loggerhead turtle | 120 kg | 56 | Sea turtle | 60 million years |
+| Axolotl | 150 g | 28 | Mole salamander | 5 million years |
+| Tiger salamander | 120 g | 28 | Mole salamander | 5 million years |
+| Common frog | 30 g | 26 | Amphibian | 290 million years |
+| Atlantic salmon | 5 kg | 58 | Salmo | 10 million years |
+| Brown trout | 2 kg | 80 | Salmo | 10 million years |
+| Goldfish | 200 g | 100 | Carp family | 10 million years |
+| Common carp | 4 kg | 100 | Carp family | 10 million years |
+| Russian sturgeon | 30 kg | 250 | Sturgeon and paddlefish | 184 million years |
+| American paddlefish | 25 kg | 120 | Sturgeon and paddlefish | 184 million years |
+| Common blacktip shark | 60 kg | 86 | Carcharhinus | 4 million years |
+| Australian blacktip shark | 40 kg | 86 | Carcharhinus | 4 million years |
+| Hammerhead shark | 200 kg | 86 | Shark | 170 million years |
+| Octopus | 3 kg | 60 | Mollusc | 540 million years |
+| Tarantula | 50 g | 40 | Arthropod | 540 million years |
+| Honeybee | 100 mg | 32 | Insect | 400 million years |
+| Ant | 5 mg | 28 | Insect | 400 million years |
+
+---
+
+## Which animals can have young together?
+
+Page: https://personal-biologist.pages.dev/read/hybrids/
+
+
+### Lion and Tiger
+Liger (lion father) and tigon (tiger father).
+Female ligers and tigons are sometimes fertile; males are sterile. Ligers grow larger than either parent, because growth-limiting genes are imprinted differently from each parent.
+
+### Leopard and Lion
+Leopon.
+Born in zoos; rare.
+
+### Jaguar and Lion
+Jaglion.
+A few born in zoos.
+
+### Jaguar and Leopard
+Jagupard.
+Rare, in zoos.
+
+### Leopard and Tiger
+Dogla (reported).
+Old reports only; unconfirmed.
+
+### Donkey and Horse
+Mule (donkey father) and hinny (horse father).
+Horses have 64 chromosomes and donkeys 62, so the hybrid has 63 and almost always cannot breed.
+
+### Horse and Zebra
+Zorse.
+Sterile; zebra stripes appear on the legs and body.
+
+### Donkey and Zebra
+Zonkey.
+Sterile.
+
+### Dromedary camel and Llama
+Cama.
+Made by artificial insemination in Dubai in 1998: the parents differ about sixfold in weight and split about 16 million years ago.
+
+### Coyote and Wolf
+Coywolf (eastern coyote).
+Wild hybrids are common in eastern North America.
+
+### Dog and Wolf
+Wolfdog.
+The same species, so fully fertile.
+
+### Brown bear and Polar bear
+Pizzly or grolar bear.
+Fertile; found in the wild as Arctic ice retreats.
+
+### Bison and Cattle
+Beefalo.
+Fertile hybrids are farmed; most American bison carry some cattle DNA.
+
+### Goat and Sheep
+(rare true hybrid; most 'geeps' are chimeras).
+Sheep have 54 chromosomes and goats 60. True hybrids are usually stillborn; the famous 'geep' was made by fusing embryos in a lab.
+
+### Chimpanzee and Human
+None.
+Never documented. Humans have 46 chromosomes and chimpanzees 48, and the lines split about 6.5 million years ago. Attempts in the 1920s failed and would be unethical.
+
+### Coyote and Dog
+Coydog.
+Fertile, though breeding seasons rarely match.
+
+### Bottlenose dolphin and False killer whale
+Wholphin.
+Born in Hawaii in 1985, and fertile. The two look very different but have matching chromosome numbers.
+
+### House cat and Wildcat
+Domestic × wildcat.
+So common that Scottish wildcats are now nearly all part house cat.
+
+### House cat and Leopard cat
+Bengal cat.
+The first few generations of males are sterile; later ones breed normally.
+
+### House cat and Serval
+Savannah cat.
+Males are usually sterile for the first four generations or so. The parents split about 8.5 million years ago, one of the widest gaps among cats.
+
+### Bobcat and Canada lynx
+Blynx.
+Found in the wild in Maine, Minnesota and New Brunswick.
+
+### Leopard and Puma
+Pumapard.
+Bred at a German zoo around 1900. The cubs were dwarfed and died young.
+
+### Dog and Golden jackal
+Jackal-dog.
+Bred in Russia as airport sniffer dogs (the Sulimov dog).
+
+### Golden jackal and Wolf
+Jackal × wolf.
+Rare; gene traces show it has happened in the wild.
+
+### Dog and Pampas fox
+Dogxim.
+One animal, found in Brazil in 2021 after a road accident and confirmed by its DNA.
+
+### Black bear and Brown bear
+Black × brown bear.
+Reported in zoos; very rare.
+
+### Bactrian camel and Dromedary camel
+Tulu.
+Bigger and stronger than either parent, and used as a pack animal for over 2,000 years.
+
+### Cattle and Yak
+Dzo.
+Males are sterile, females fertile. A mainstay of Himalayan farming.
+
+### Red deer and Sika deer
+Red × sika hybrid.
+Common in parts of Scotland and Ireland, where it blurs both species.
+
+### Wild boar and Domestic pig
+Boar-pig.
+The same species (Sus scrofa), so fully fertile.
+
+### Blue whale and Fin whale
+Flue whale.
+Several found in the wild. At least one was pregnant.
+
+### Beluga and Narwhal
+Narluga.
+One skull from Greenland, confirmed by DNA in 2019. Its teeth were halfway between the parents'.
+
+### Human and Neanderthal
+Early modern human × Neanderthal.
+People outside Africa carry about 1–2% Neanderthal DNA, and a bone from Denisova Cave belonged to a girl with a Neanderthal mother and a Denisovan father.
+
+### Bonobo and Chimpanzee
+Chimpanzee × bonobo.
+Born in captivity; their genomes show old mixing in the wild.
+
+### Olive baboon and Gelada
+Baboon × gelada.
+Recorded in captivity and in the wild in Ethiopia.
+
+### Olive baboon and Rhesus macaque
+Rheboon.
+Born in research colonies; sterile.
+
+### African elephant and Asian elephant
+Motty.
+A single calf born at Chester Zoo in 1978. He lived 10 days.
+
+### Chicken and Pheasant
+Chicken × pheasant.
+Occurs, and is sterile.
+
+### Chicken and Turkey
+Turkey × chicken (by insemination).
+Very few hatch and they rarely survive.
+
+### Chicken and Guinea fowl
+Guin-hen.
+Sterile, and hatched despite about 47 million years apart.
+
+### Greylag goose and Mute swan
+Swoose.
+Rare, usually sterile.
+
+### Mallard duck and Greylag goose
+Duck × goose.
+Reported a few times; most eggs fail.
+
+### Gyrfalcon and Peregrine falcon
+Gyr-peregrine.
+Fertile, and popular in falconry.
+
+### Carrion crow and Hooded crow
+Carrion × hooded crow.
+They interbreed along a narrow strip across Europe where their ranges meet.
+
+### Canary and Goldfinch
+Goldfinch mule.
+Kept for its song; almost always sterile.
+
+### Blue-and-yellow macaw and Scarlet macaw
+Catalina macaw.
+Fertile.
+
+### Saltwater crocodile and Siamese crocodile
+Saltwater × Siamese crocodile.
+Fertile and widely farmed, which threatens pure Siamese crocodiles.
+
+### Corn snake and Kingsnake
+Jungle corn snake.
+Fertile, although the two look nothing alike and kingsnakes eat other snakes.
+
+### Galápagos land iguana and Marine iguana
+Pink-and-black hybrid iguana.
+Found on South Plaza island. Sterile, it seems, and it has claws that let it climb cacti.
+
+### Green sea turtle and Loggerhead turtle
+Green × loggerhead turtle.
+Found on beaches in Brazil and elsewhere, across a gap of tens of millions of years. Reptile genomes change slowly.
+
+### Axolotl and Tiger salamander
+Axolotl × tiger salamander.
+Fertile. Lab axolotls carry some tiger salamander DNA from a 1960s cross.
+
+### Atlantic salmon and Brown trout
+Salmon × trout.
+Happens in rivers and on farms; mostly sterile.
+
+### Common carp and Goldfish
+Goldfish × carp.
+Common in ponds, usually sterile.
+
+### American paddlefish and Russian sturgeon
+Sturddlefish.
+Made by accident in Hungary in 2020. The parents' lines split about 184 million years ago, probably the widest gap of any known backboned hybrid.
+
+### Australian blacktip shark and Common blacktip shark
+Hybrid blacktip shark.
+Dozens found off Australia in 2012, many generations deep.
+
+---
+
+## Anvil: 2.6 times Earth's gravity
+
+Page: https://personal-biologist.pages.dev/read/worlds/anvil/
+
+2.6 times Earth's gravity. Step off a chair and you break your ankle.
+Rain hits like gravel here. Nothing jumps. Nothing has jumped for twenty million years. Every animal on Anvil descends from the few that learned, in the first hour, to lie down slowly.
+
+### The Kneelers
+What the deer became.
+They walk on their hooves and eat on their knees. Each foreknee carries a pad of horn as thick as your hand, polished flat, and at dusk a whole hillside goes down at once with a sound like a door closing. Calves are born on the ground, to mothers already lying down. A mother who stands to give birth loses the calf. There have been no such mothers for a very long time.
+What is real: Warthogs graze on their knees, on calluses that form before birth. A fall is worse in strong gravity because landing speed grows with it.
+What is a guess: That a whole herd would kneel together. Animals do copy each other's resting times, but nobody has seen this.
+
+### The Slab Cat
+What the cat became.
+It cannot pounce, so it doesn't. It lies under a tilted rock with one arm out, for days, breathing four times a minute. When a kneeler goes down to graze beside it the arm closes. There is no chase and no struggle, only the scrape of something heavy being pulled in under the stone. Look for the smooth rocks. The smooth ones are occupied.
+What is real: Ambush hunters save energy by waiting, and crocodiles do it for weeks. At 2.6 g a one-metre leap would land as hard as a fall from more than two and a half metres.
+What is a guess: Breathing that slow. Cats on Earth do not go torpid, though several mammals close to them do.
+
+### The Low People
+What we became.
+They build nothing taller than their own knees. Their cities are mazes of low walls roofed with hide, and a visitor walks across them for an hour before noticing they are cities. They use one word for dropping something and for killing. A child who climbs is not scolded. Everyone simply stops talking until the child comes down.
+What is real: Standing puts the brain high above the heart. At 2.6 g a standing person would need more than one and a half times our blood pressure just to stay awake, so the body plan that wins is the one that lies low.
+What is a guess: Whether hands could survive as hands once they carry weight. Gorillas manage by walking on their knuckles.
+
+---
+
+## Loft: A third of Earth's gravity, air three times as thick
+
+Page: https://personal-biologist.pages.dev/read/worlds/loft/
+
+A third of Earth's gravity, air three times as thick. Run, jump, flap your arms. You are flying.
+The air is thick enough to lean on. A dropped cup takes its time. Within a few hundred generations almost everything the ship set down here had left the ground, and very little has come back.
+
+### The Unlanded
+What we became.
+They still have hands. Each one is a wing, and the thumb is the only part left free, so everything they own has a hole in it for a thumb. They sleep in the high wet branches, hung in rows with their arms folded over each other. They bury no one. The dead are let go from a height, and because the air is thick it takes a long time, and the family follows them down.
+What is real: On a world with this gravity and air, a person could fly on muscle power alone. The same sum works for Saturn's moon Titan. A bat's wing really is a hand.
+What is a guess: That language survives. Flight pushes for light heads, and ours is the heaviest part of us.
+
+### The Parliament
+What the crows became.
+A crow the weight of a bear has no reason to hurry. They turn in slow wheels a kilometre across, forty or fifty at once, and they are talking. Decisions are made by altitude. To disagree is to climb. An argument can rise for three days, until the losing side is too cold to go on.
+What is real: Crows remember faces, hold grudges and teach their young whom to hate. Weak gravity and dense air raise the size limit for flight more than tenfold.
+What is a guess: Everything about the politics. But crows on Earth already gather around their dead and seem to learn something from it.
+
+### Veil Spiders
+What the spiders became.
+Young spiders on Earth let out a thread and let the wind take them. These never stop. Each one trails sixty metres of silk and drifts with its legs spread, and when two threads touch, they join. By late summer the sky over the eastern forest is one single fabric, slowly breathing. Birds go in. You can see the places where they went in.
+What is real: Ballooning spiders have been caught kilometres up and far out at sea. Dense air carries more oxygen into a spider's book lungs, so its size limit rises too.
+What is a guess: Sharing one web. A few thousand real spider colonies do it, and their webs cover trees.
+
+---
+
+## Ember: One side always day, one side always night
+
+Page: https://personal-biologist.pages.dev/read/worlds/ember/
+
+One side always day, one side always night. The sun has not moved in four billion years.
+Ember keeps one face to a small red sun. One side boils, the other is ice, and between them runs a strip of permanent evening about as wide as France. Everything alive lives in it. The leaves are black, to drink what light there is.
+
+### The Evening People
+What we became.
+They have no word for day, because nothing has ever ended. Time is counted in sleeps, and since everyone sleeps when they like, no two of them agree on the year. Distance they agree on perfectly. Sunward is one direction and also means the past. Iceward is the other, and it is where you go when you are finished.
+What is real: People kept without daylight still sleep and wake on a cycle close to 24 hours, but everyone's slips at its own pace. Twice the eye width gathers four times the light.
+What is a guess: The words. But every human language studied so far borrows from space to talk about time.
+
+### The One That Faces You
+What the cat became.
+Its right eye is small and hard and has the sun in it. Its left is the size of an orange and looks into the dark. It has walked the same strip in the same direction its whole life, as its mother did, and a cat that turned around would be blind on both sides. Travellers cross behind it. They never cross in front, and they never let it see them decide.
+What is real: The cockeyed squid has one large eye for the dim water above and one small eye for the glow of animals below. Different jobs can pull two eyes apart.
+What is a guess: That it could happen in a mammal. A flounder does it by rebuilding its skull while growing up.
+
+### The Black Orchard
+What the ants became.
+The orchards on Ember run in straight lines for two hundred kilometres, and it took the survey a month to understand that nobody human had planted them. Ants had. They turn each leaf to the sun, a few degrees a week, for as long as the tree lives. A leaf that stops turning is a leaf whose colony has died, and from orbit you can watch one go out.
+What is real: Ants have farmed fungus for tens of millions of years, and other ants plant and guard trees. Under a fixed sun, a leaf aimed well stays aimed.
+What is a guess: Turning living leaves on purpose. Weaver ants already pull leaves into place in teams.
+
+---
+
+## Under: An ocean beneath twenty kilometres of ice
+
+Page: https://personal-biologist.pages.dev/read/worlds/under/
+
+An ocean beneath twenty kilometres of ice. There is no sky. Nobody here knows that.
+The ship melted its way in and let go. Below the ice lies a sea with no surface, warmed from beneath and black from end to end. Whatever lives there has never seen a star, and has no way to suspect one.
+
+### The Drowned Choir
+What we became.
+Their eyes closed over nine hundred thousand generations ago. They know their world by singing at it, and each voice carries for days. Their oldest song is a map. Their second oldest describes the ice: endless, solid, in every direction, with one bubble of water in it, and in the bubble, them. It is a beautiful proof. There is nothing wrong with it except that you are standing outside.
+What is real: Eyes shrink away in the dark because they cost so much to run; it has happened in dozens of cave fish. The lowest whale calls carry for hundreds of kilometres.
+What is a guess: Breathing. They would need gills or vent gas, and no mammal has ever gone back to gills. This is the survey's biggest open question.
+
+### The Long Swallow
+What the shark became.
+It is moving. Watch the marker beside it and wait an hour. It takes a year to cross the basin and forty to grow up, and it feeds perhaps twice a decade, on something already sinking. The Choir leave a gap in their map where it is. They redraw the gap every generation or so, slightly to the left.
+What is real: Greenland sharks cruise at about a kilometre an hour, do not breed until they are well over a hundred, and may live four centuries. Cold and a slow body buy time.
+What is a guess: Feeding twice in ten years. Large snakes can fast for over a year, and this stretches the same trick.
+
+### Vent Shepherds
+What the octopus became.
+Around each hot spring lies a ring of white shells, set edge to edge, too even to be natural. Inside it, a single octopus moves its flock of pale crabs from the hot side to the cool side and back, eight arms at a time. She will do it for three years. In the last month she stops eating and does it anyway.
+What is real: Octopuses arrange stones and shells around their dens. Most mothers guard their eggs without feeding and die when they hatch. Crabs at real vents grow bacteria on their arms and eat them.
+What is a guess: Herding. It needs memory, patience and arms, and she has the arms.
+
+---
+
+## Cinder: Air with half as much oxygen again as ours
+
+Page: https://personal-biologist.pages.dev/read/worlds/cinder/
+
+Air with half as much oxygen again as ours. Strike a spark in the rain and it catches.
+At this much oxygen, wet wood burns. The whole continent goes up every eleven years or so, and life has stopped treating it as a disaster. Fire on Cinder is a season.
+
+### The Lamplighters
+What the hawks became.
+One takes a burning branch from the edge of the fire and carries it over the river, where the grass is still full of mice. The rest are waiting there already, in a line. Young birds practise with sticks that are not lit. There is a tree near the south landing where they keep the good ones.
+What is real: In northern Australia, kites and falcons have been seen carrying burning sticks to start new fires and flush out prey. People there have described it for generations.
+What is a guess: Teaching and storing tools. New Caledonian crows do keep favourite tools safe, so the step is not large.
+
+### The Unburnt
+What the pangolin became.
+When the wind changes it digs in, curls up and closes. The front goes over in under a minute. Then the hill stands up, black and smoking, and walks downwind to eat what didn't close in time. The old ones have scales fused at the edges like glass. Put your hand near one the next morning and it is still warm.
+What is real: Echidnas sit out bushfires in hollow logs by dropping into torpor. Keratin chars slowly and swells, and that layer shields what is underneath.
+What is a guess: Eating cooked prey as a way of life. Many birds and lizards already patrol fresh burns.
+
+### The Doorkeeper
+What the spiders became.
+Every burned trunk has one. It makes a door for the hollow from silk and ash, hinged, fitted so well you will lean on it. It has been observed to open the door for a mouse running from the fire. It has been observed to close it.
+What is real: Trapdoor spiders build hinged, camouflaged lids and one lived 43 years in the same burrow. More oxygen lets animals that breathe through the skin and book lungs grow larger; 300 million years ago it gave Earth dragonflies as wide as a pigeon.
+What is a guess: That it waits for fires on purpose. It only has to have been fed by one once.
+
+---
+
+## Blanch: A white sun, and nowhere to hide from it
+
+Page: https://personal-biologist.pages.dev/read/worlds/blanch/
+
+A white sun, and nowhere to hide from it. You would burn in four minutes. Your shadow has a blue edge.
+The sun is small, white and savage with ultraviolet. The ground is salt. On Blanch the thing that everything needs, more than water, is shade, and there is only one kind that walks.
+
+### The Shade
+What the elephant became.
+Forty-one species live in its shadow. They walk when it walks and stop when it stops: small deer nearest the legs, then hares, then a rim of lizards that edge round all day like the hand of a clock. It seems to know. It will stand still in the worst of the noon, for an hour, for no reason that does it any good. When one dies, the whole company sets out across the salt to find another. About a third arrive.
+What is real: Big ears are radiators: an elephant can shed a large share of its heat through them. Large animals already shape the lives of everything around them, down to frogs living in their footprints.
+What is a guess: The kindness. Elephants do help others, sometimes of other species, and nobody agrees on why.
+
+### Glass Runners
+What the lizards became.
+You see the footprints appear and then, if the angle is right, a line of light. Each scale is a stack of clear layers that throws the sun back like a mirror. A runner in love tilts its whole back at once and flashes, and from the ridge at noon the flats look like a city at night.
+What is real: Saharan silver ants stay alive at noon because their hairs reflect sunlight and shed heat. Some lizards sprint on two legs, and many colours in nature are structure, not pigment.
+What is a guess: Signalling with it. Anything that bright gets used for something.
+
+### The Night Shift
+What we became.
+They live eleven metres down and come up when the sun is gone. Salt light has made them pale, and digging has given them hands you would not want to shake. On the surface they are courteous and quick. They will show you their gardens. Around an hour before dawn they begin, politely, to stop answering you, and if you have not gone by then they take you by the arms and carry you below, whether you want to come or not. They have seen what happens.
+What is real: Desert foxes, rodents and scorpions all solve heat the same way: a metre or two down, the temperature barely moves all year. Skin loses its colour where sunlight no longer selects for it.
+What is a guess: That people would stay down. Many thousands have, in the underground cities of Cappadocia.
+
+---
+
+## Hearth: Almost exactly like home
+
+Page: https://personal-biologist.pages.dev/read/worlds/hearth/
+
+Almost exactly like home. Blue sky, soft rain, birdsong. It is not birdsong.
+Hearth is the only world that was already alive when the ship arrived. The ship did not notice. It planted anyway, and the last nine hundred people were set down in the middle of somebody else's story.
+
+### The First Owners
+What was here before us.
+Four legs and two wings, which is wrong for anything from Earth. Its line had six limbs from the first fish. It is warm, it is curious, and it does not breathe fire. It does something worse, which is learn your route. By the third morning there will be one on the rock above the stream, not hiding, head on one side, with something of yours beside it that you had not yet missed.
+What is real: No backboned animal on Earth has six limbs, because our shared fish ancestor had four fins. A line that began with six could spare a pair. At this size it flies only because the air is thick.
+What is a guess: The whole tree of life behind it. We have one example of how life goes, and this is a second.
+
+### The Kept
+What we became.
+They are healthy. They are fed twice a day. They have large eyes and small teeth and very soft voices, and when one of the owners lands in the yard they all come to the fence, pleased. Their brains are a fifth smaller than yours. They have songs without words, and one of the songs, slowed down, is a crew roster. They will want to hold your hand. Let them. Do not ask about the ship.
+What is real: Tame animals change in the same direction again and again: smaller brains, shorter faces, gentler hormones, floppy ears. It took Russian foxes a few dozen generations. Dogs' brains are clearly smaller than wolves'.
+What is a guess: That it would work on us. Some researchers think it already has, and that we did it to ourselves.
+
+### The Brokers
+What the crows became.
+They arrived on the same ship as the Kept, in the next bay. They stopped flying, grew tall and took up trade, and they stand between the two peoples in both senses. A Broker will sell you anything: a flint, a rumour, a cousin. They have kept every contract they ever signed, going back four million years, in a cave that they will show you for a price. The first page is in English.
+What is real: Crows plan, barter and wait for a better offer; in tests they save a tool for tomorrow's reward. Birds have given up flight dozens of times, usually where the living is easy.
+What is a guess: Four million years of records. Nothing we have written has lasted six thousand.
+
+---
+
+## The Long Planting: seven worlds, one story
+
+Page: https://personal-biologist.pages.dev/read/worlds/
+
+The ship had one order: find ground, plant, move on.
+It carried Earth in its holds: cats, crows, spiders, whales, and nine thousand sleeping people. The crew died in the second century of the voyage. The order did not. For millions of years the ship went from star to star, setting down whatever it had left on whatever it could find.
+Nobody went back to look. Now you are going, world by world, as the survey's biologist.
+- Anvil: 2.6 times Earth's gravity
+- Loft: A third of Earth's gravity, air three times as thick
+- Ember: One side always day, one side always night
+- Under: An ocean beneath twenty kilometres of ice
+- Cinder: Air with half as much oxygen again as ours
+- Blanch: A white sun, and nowhere to hide from it
+- Hearth: Almost exactly like home
+The survey found the ship in orbit around Hearth, still transmitting on the old channel.
+PLANTING COMPLETE. 212 OF 213. ONE BAY REMAINING. AWAITING INSTRUCTIONS.
+Nobody has answered it. You could.
