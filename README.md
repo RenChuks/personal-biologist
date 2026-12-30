@@ -1,0 +1,19 @@
+# The Personal Biologist
+
+A speculative evolution lab that runs in your browser. Describe a creature, splice a real animal or bend a world, and see what biology allows, what it costs and where it breaks.
+
+- **Lab:** build a creature in 3D, look at its muscles, skeleton, organs, blood and senses, and change its parts.
+- **Splicing chamber:** start from any of 110 real animals, people included, and try edits that scientists have really made.
+- **Worlds:** seven worlds shaped by one long story.
+- **Learn:** puzzles, limits, experiments, and 38 legends checked against real science.
+- **Play:** challenges for game night or a classroom.
+
+## Run it
+
+Open `index.html` in a browser. There is nothing to install, no account and no tracking. Fonts load from Google Fonts.
+
+## How accurate is it?
+
+Creatures are worked out from published biology rules and measurements. Real animals use measured values where we have them. Invented animals are estimates, not predictions, and the lab says when something is a long shot.
+
+Data sources include [AnimalTraits](https://animaltraits.org/), [PanTHERIA](https://esapubs.org/archive/ecol/E090/184/metadata.htm) and the [Paleobiology Database](https://paleobiodb.org/). More are listed inside the site under Learn.
