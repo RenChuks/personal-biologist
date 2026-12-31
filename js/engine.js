@@ -240,7 +240,10 @@ PB.evolve=function(S0){
  if(plan==="centauroid"&&f.head==="insect"&&c.mind==="sapient")f.head="alien";
  if(PB.DIET[c.diet].tr==="carn"&&!f.ex.includes("fangs")&&!(LIVE&&!f.fg)&&!/^(turtle|frog|salamander)$/.test(S.anc)&&/feline|canine|ursine|reptile|croc|alien|hominid|primate/.test(f.head))f.ex.push("fangs");
  if(c.loco==="flier"&&(a.grp==="Arthropods"||S.anc==="alien6"&&plan==="hexapod"))f.ex.push("wings");
+ const preL={pat:f.pat,base:f.base,acc:f.acc,show:f.show,cov:f.cov};
  [...tr.values()].forEach(t=>{const d=T[t.id];if(d.f&&t.src!=="inherited")d.f(f,c)});
+ /* What a trait you chose did to the colours outranks the real animal's own coat, which is painted on further down. */
+ const chose={};["pat","base","acc","show","cov"].forEach(k=>{if(f[k]!==preL[k])chose[k]=f[k]});
  const env=PB.envOf(c);f.env=env;if(grav)f.grav=grav;
  const tinted=["camo","countershade","depigment","darkpigment","warning","mimicry","brightcolor","photosym"].some(id=>tr.has(id));
  if(!tinted&&a.grp!=="Alien")f.base=mix(f.base,bio.tint,.3);
@@ -249,12 +252,27 @@ PB.evolve=function(S0){
  if(S.look){const lk=S.look;f.base=shift(f.base,lk.h||0,lk.l||0);f.acc=shift(f.acc,(lk.h||0)*1.4,0);if(lk.pat&&!tinted)f.pat=lk.pat;if(lk.k){f.bulk*=lk.k;f.legs*=lk.lg||1;f.neck*=lk.nk||1}}
  /* mammal hair has two pigments: black-brown and red-yellow. Bright red or blue only ever shows on bare skin. */
  /* The coat is decided by where it lives and the traits that touch the skin, nothing else: adding an eye or a gut does not repaint the animal. */
- const SKT=PB.TRAITS,skinK=S.anc+"|"+S.biome+"|"+S.diet+"|"+S.press.join()+"|"+S.time+"|"+(S.traits||[]).filter(t=>SKT[t]&&(SKT[t].c==="Skin"||SKT[t].c==="Display"||t==="glow")).join();
+ const PAINT=new Set(["camo","countershade","warning","mimicry","brightcolor","depigment","darkpigment","polyphenism","glow","chromato","structcolor","sunscreen","eyespots","stripes"]),skinK=S.anc+"|"+S.biome+"|"+S.diet+"|"+S.press.join()+"|"+S.time+"|"+(S.traits||[]).filter(t=>PAINT.has(t)).join();
  if(a.grp==="Mammals"&&!SL){if(has("warning")||has("mimicry"))f.acc="#ece6da";else if(tr.has("brightcolor"))f.acc=af.acc;f.base=PB.melanin(f.base);f.acc=PB.melanin(f.acc);if(f.show&&hash(skinK)%3===0)f.show="#4a6fa8";
   if((f.pat==="none"||f.pat==="plain")&&S.anc!=="human"&&!(S.look&&S.look.pat)){const q=hash(skinK)%8;f.pat=q<4?"countershade":q<6?"mottled":q<7?"bands":"none"}}
  else f.show=null;
  f.pf=.72+(hash(skinK)%70)/100;
  if(SL&&PB.spLook)PB.spLook(f,SL);
+ /* What you chose wins — but fur can only be made of the pigments a mammal can actually make, so it goes through the same filter as any other coat. */
+ Object.assign(f,chose);
+ if(a.grp==="Mammals"){if(chose.acc!=null)f.acc=(has("warning")||has("mimicry"))?"#ece6da":tr.has("brightcolor")?af.acc:PB.melanin(chose.acc);if(chose.base!=null)f.base=PB.melanin(chose.base)}
+ /* Taking a trait away has to take its body part with it, even when the animal was born with that part. */
+ const GONE={bipedal:m=>{if(m.plan==="upright")m.plan="quadruped"},hands:m=>{if(m.hands==="hands")m.hands="claws"},
+  hooves:m=>{if(m.hands==="hooves")m.hands="claws"},flippers:m=>{if(m.hands==="flippers")m.hands="claws"},chelae:m=>{if(m.hands==="pincers")m.hands="claws"},
+  prehtail:m=>{if(m.tail==="prehensile")m.tail="long"},forwardeyes:m=>{m.aim=-1},widefield:m=>{m.aim=0},
+  nighteyes:m=>{if(m.eyeSize==="large")m.eyeSize="small"},eyeloss:m=>{if(m.eyeSize==="tiny")m.eyeSize="small"},
+  bareskin:m=>{if(m.cov==="skin"&&c.endo)m.cov="fur"},thickcoat:m=>{m.thin=1},
+  longneck:m=>{m.neck*=.78},longlegs:m=>{m.legs*=.86},shortlimbs:m=>{m.legs*=1.14},serpentine:m=>{if(m.plan==="serpent")m.plan="quadruped"}};
+ if((S.block||[]).length){const probe=c;(S.block||[]).forEach(id=>{const d=T[id];
+   if(d&&d.f){const pr={ex:[],cov:f.cov,base:f.base,acc:f.acc,pat:f.pat,bulk:1,legs:1,neck:1,eyeSize:f.eyeSize,hands:f.hands,tail:f.tail,plan:f.plan,show:null};
+    try{d.f(pr,probe)}catch(e){}
+    pr.ex.forEach(k=>{const i=f.ex.indexOf(k);if(i>=0)f.ex.splice(i,1)})}
+   if(GONE[id])GONE[id](f)})}
  f.b0=f.bulk;f.l0=f.legs;f.n0=f.neck;f.bulk=clamp(f.bulk*(sh?zz("bulk"):1),.7,1.42);f.legs=clamp(f.legs*(sh?zz("legs"):1),.7,1.35);if(sh){f.sh=sh;f.neck*=clamp(zz("neck"),.6,1.7);if(zz("eyes")>1.35&&f.eyeSize!=="tiny")f.eyeSize="large";if(sh.hue||sh.dark){f.base=shift(f.base,zz("hue"),zz("dark"));f.acc=shift(f.acc,zz("hue")*1.15,zz("dark")*.7)}if(sh.coat!=null&&sh.coat<.12&&f.cov==="fur")f.cov="skin"}f.ex=[...new Set(f.ex)];
  if(f.cov==="fur"&&!c.endo)f.cov="scales";
  if(S.mid){f.lean=+S.mid.lean||0;f.long=+S.mid.long||0;f.rise=+S.mid.rise||0}
@@ -314,6 +332,8 @@ PB.evolve=function(S0){
  ];
  /* ---------- audit ---------- */
  const au=[],A_=(lv,t,d)=>au.push({lv,t,d});
+ removed.forEach(t=>{const d=T[t.id];if(!d)return;A_("ok","Taken away: "+d.n,(t.src==="inherited"?"Its ancestor came with it. ":t.why?"It was there because: "+t.why.charAt(0).toLowerCase()+t.why.slice(1)+". ":"")+"Gone with it: "+d.why.charAt(0).toLowerCase()+d.why.slice(1))});
+ if(has("wings")&&a.vert&&c.loco!=="flier"&&plan!=="flier"&&!(sh&&+sh.limbN>=1))A_("warn","Wings with no arm to build them from",'In the backboned world a wing is a rebuilt arm: birds, bats and pterosaurs all gave up a pair of walking limbs to get one. This body still walks on all of its limbs, so the wing has nowhere to grow. Add six limbs and the spare pair becomes the wing, or set how it moves to flying and the front legs do.');
  CLASH.forEach(([d,k,why])=>{const DN=PB.TRAITS[d],KN=PB.TRAITS[k];if(DN&&KN)A_("warn",`${DN.n} had to go`,`${why} It kept ${KN.n.toLowerCase()}. To have ${DN.n.toLowerCase()} instead, remove ${KN.n.toLowerCase()} first.`)});
  if(a.lost.includes("limbs")&&["upright","quadruped","theropod","centauroid","hexapod","octopod"].includes(plan))A_("fail","Regrowing lost legs",`Snakes lost their limbs over 100 million years ago and the genes have decayed (Dollo's law). Choose the coiled-body plan for a realistic route.`);
  if(a.lost.includes("limbs")&&(has("hands")||has("bipedal")))A_("fail","Hands from nothing","With no limbs to work with, hands or legs would have to evolve from scratch. The tail tip or snout is the realistic manipulator.");

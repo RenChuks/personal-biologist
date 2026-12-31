@@ -60,10 +60,24 @@ const DW={eyeN:(a,b)=>[`${b} eyes instead of ${a}`,b>a?"Each new pair needs its 
  wings:(a,b)=>[b>a?"Longer wings":"Shorter wings",""],
  limbN:(a,b)=>[b>a?`${Math.round(b)} more pairs of limbs`:"Fewer limbs","Adding a limb pair means adding the nerves, muscles and blood to run it."],
  hue:()=>["Its colour is tinted by hand",""],dark:()=>["It is shaded lighter or darker by hand",""]};
+/* everything else the body grows, loses or rebuilds */
+const XW={wings:["A pair of wings spreads from the spare limbs","A backboned wing is a rebuilt limb, so only a body with a pair to spare can grow one and keep walking."],horns:["Horns grow on its head","Horn is cheap keratin over a bony core, but the neck has to carry it."],tusks:["Tusks push out past the lips",""],fangs:["Fangs show at the front of the mouth",""],mane:["A mane grows round the neck and shoulders",""],crest:["A crest rises on its head",""],armor:["Armour plating covers it",""],shell:["It grows a shell",""],sail:["A tall sail runs along its back","Skin stretched over long spines: a radiator, a signal, or both."],spikes:["Spikes line its tail",""],quills:["Quills stand out of the coat",""],glow:["Patches of it glow in the dark",""],patagium:["A sheet of skin stretches between its limbs","Not a wing: a parachute that turns a fall into a glide."],throat:["A throat pouch hangs below the jaw",""],whiskers:["Long whiskers sweep out from the muzzle",""],gills:["Gills open behind the head",""],comb:["A comb stands on its head",""]},
+ HW={hands:"gripping hands",claws:"clawed feet",hooves:"hooves",flippers:"flippers",fins:"fins",none:"no hands at all"},
+ TW2={none:"no tail",long:"a long tail",short:"a short tail",fluke:"a swimming fluke",thick:"a thick tail",fan:"a fan of tail feathers",caudal:"a fish's tail fin"},
+ LW={upright:"standing upright on two legs",quadruped:"walking on all fours",swimmer:"built for swimming",theropod:"balanced on two legs with the tail as a counterweight",flier:"built to fly",serpent:"long and limbless",cephalopod:"built like a squid",octopod:"eight-armed",hexapod:"six-limbed"};
 PB.bodyDiff=(A,B)=>{const a=A.form||{},b=B.form||{},out=[];
+ const xa=new Set(a.ex||[]),xb=new Set(b.ex||[]);
+ Object.keys(XW).forEach(k=>{if(xb.has(k)&&!xa.has(k))out.push({t:XW[k][0],d:XW[k][1]});else if(xa.has(k)&&!xb.has(k))out.push({t:"It loses its "+k.replace(/s$/,"")+(/s$/.test(k)?"s":""),d:""})});
+ if(a.plan!==b.plan&&LW[a.plan]&&LW[b.plan])out.push({t:`Its whole body plan changes: ${LW[b.plan]} instead of ${LW[a.plan]}`,d:"This is the biggest change a body can make, and the slowest."});
+ if(a.hands!==b.hands&&HW[a.hands]&&HW[b.hands])out.push({t:`Its front feet become ${HW[b.hands]}, not ${HW[a.hands]}`,d:""});
+ if(a.tail!==b.tail&&TW2[a.tail]&&TW2[b.tail])out.push({t:`It has ${TW2[b.tail]} now, not ${TW2[a.tail]}`,d:""});
+ const g=(x,y,up,dn,why)=>{if(!x||!y)return;const r=y/x;if(Math.abs(Math.log(r))<.06)return;out.push({t:(r>1?up:dn)+" (about "+Math.round(Math.abs(r-1)*100)+"%)",d:why||""})};
+ g(a.bulk,b.bulk,"Heavier through the body","Leaner through the body","");
+ g(a.legs,b.legs,"Longer legs","Shorter legs","Leg length sets stride, and stride sets the cost of covering ground.");
+ g(a.neck,b.neck,"A longer neck","A shorter neck","");
  const sa=(A.S&&A.S.sh)||{},sb=(B.S&&B.S.sh)||{};
  /* traits whose whole point is something you can see */
- const TW={eyeshine:"The eyes throw light back at night, the way a cat's do in headlights",slitpupil:"The pupils narrow to slits",horizpupil:"The pupils become level bars",glow:"Patches of it glow in the dark",transparency:"Its body turns glassy",structcolor:"Its colours catch the light and shift with the angle",osteoderms:"Bony plates set into the skin",quills:"Quills stand out of the coat",mane:"A mane around the neck and shoulders",crest:"A crest rises on its head"},
+ const TW={eyeshine:"The eyes throw light back at night, the way a cat's do in headlights",slitpupil:"The pupils narrow to slits",horizpupil:"The pupils become level bars",glow:"Patches of it glow in the dark",transparency:"Its body turns glassy",structcolor:"Its colours catch the light and shift with the angle",osteoderms:"Bony plates set into the skin",quills:"Quills stand out of the coat",mane:"A mane around the neck and shoulders",crest:"A crest rises on its head",prehtail:"The tail becomes a gripping fifth limb",tailclub:"A heavy club of bone grows on the tail tip",webbing:"Webs stretch between the toes",snowshoes:"The feet spread wide, like snowshoes",chromato:"Colour cells spread through its skin, and the pattern they make shifts",bigchest:"A deeper chest, for bigger lungs and heart",sunscreen:"The skin darkens against the sun",browridge:"A heavy ridge of bone over the eyes",fanfingers:"The fingers spread into a fan",chelae:"The front limbs end in pincers",mucus:"A wet film of mucus covers the skin"},
  ta=new Set((A.traits||[]).map(t=>t.id)),tb=new Set((B.traits||[]).map(t=>t.id));
  Object.keys(TW).forEach(k=>{if(tb.has(k)&&!ta.has(k))out.push({t:TW[k],d:""});else if(ta.has(k)&&!tb.has(k))out.push({t:"It loses what "+(PB.TRAITS[k]?PB.TRAITS[k].n.toLowerCase():k)+" gave it",d:""})});
  if((a.aim||0)!==(b.aim||0))out.push({t:b.aim>0?"The eyes swing round to face forward":b.aim<0?"The eyes move out to the sides of the head":"The eyes return to where they sat",d:b.aim>0?"Both eyes now see the same patch of world, which is what lets it judge distance.":b.aim<0?"It can watch almost all the way round, but has little overlap to judge distance with.":""});
@@ -81,7 +95,8 @@ PB.bodyDiff=(A,B)=>{const a=A.form||{},b=B.form||{},out=[];
 PB.clashH=(A,B)=>{const old=new Set(((A&&A.audit)||[]).map(x=>x.t)),now=((B&&B.audit)||[]).filter(x=>/had to go$/.test(x.t)&&!old.has(x.t));
  if(!now.length)return"";const esc=PB.esc;
  return`<div class="clsh">${now.map(x=>`<p><b>${esc(x.t)}.</b> ${esc(x.d)}</p>`).join("")}</div>`};
-PB.bodyH=(A,B)=>{const D=PB.bodyDiff(A,B);if(!D.length)return"";const esc=PB.esc;
+PB.bodyH=(A,B)=>{const D=PB.bodyDiff(A,B);const esc=PB.esc;
+ if(!D.length)return'<div class="bdy"><h4>What you can see</h4><p class="q">Nothing on the outside changes. This one works out of sight: inside the body, in what it can sense, or in what it does.</p></div>';
  return`<div class="bdy"><h4>What you can see</h4><ul>${D.map(x=>`<li><b>${esc(x.t)}.</b>${x.d?" "+esc(x.d):""}</li>`).join("")}</ul></div>`};
 PB.chainH=(A,B,what)=>{const C=PB.chain(A,B);if(C.length<2)return"";if(C.length>9)C.length=9;const esc=PB.esc,cf=PB.cf;
  return`<div class="cha"><h4>What that caused</h4><p class="small muted">Each step is worked out from the one above it. Hover or tap a label to see what it means.</p>

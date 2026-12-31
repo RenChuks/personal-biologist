@@ -10,7 +10,13 @@ const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-
 PB.traitStatus=function(sp,id){const d=T[id];if(!d)return null;const t=sp.traits.find(x=>x.id===id),c=Object.assign({},sp.c,{trait:id});
  let env=null;try{env=d.env?d.env(sp.c):null}catch(e){}let warn=null;try{warn=d.v?d.v(sp.c):null}catch(e){}
  const ok=PB.okTrait?PB.okTrait(id,c):true,blocked=(sp.S.block||[]).includes(id),chosen=(sp.S.traits||[]).includes(id);
- return{id,d,has:!!t,src:t&&t.src,why:t&&t.why,env,warn,ok,blocked,chosen}};
+ /* A lion's mane and a deer's antlers are part of the animal it was built from, not entries in its trait list. The panel should still show them as something it has, and let you take them away. */
+ let born=false;if(!t&&d.f&&!blocked){const pr={ex:[],cov:sp.form.cov,base:sp.form.base,acc:sp.form.acc,pat:sp.form.pat,bulk:1,legs:1,neck:1,eyeSize:sp.form.eyeSize,hands:sp.form.hands,tail:sp.form.tail,plan:sp.form.plan,show:null};
+  try{d.f(pr,c)}catch(e){}
+  if(pr.ex.length&&pr.ex.every(k=>(sp.form.ex||[]).includes(k)))born=true;
+  else if(pr.hands!==sp.form.hands&&pr.hands===sp.form.hands)born=true;
+  else if(pr.tail!=="long"&&pr.tail===sp.form.tail&&sp.form.tail!=="long")born=true}
+ return{id,d,has:!!t||born,born,src:t?t.src:born?"born":null,why:t?t.why:born?"Its ancestor is built this way":null,env,warn,ok,blocked,chosen}};
 
 /* ---------- what drives the mind ---------- */
 function manip(sp){const f=sp.form,has=id=>sp.traits.some(t=>t.id===id);
