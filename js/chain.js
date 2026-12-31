@@ -42,6 +42,38 @@ PB.chain=(A,B)=>{const out=[],seen={};
  const LA=lim(A),LB=lim(B);Object.keys(LB).forEach(id=>{const g=LB[id],p=LA[id];if(!p||Math.abs(g.r-p.r)<.04)return;out.push({id:"lim"+id,n:g.n,a:Math.round(p.r*100)+"% of the limit",b:Math.round(g.r*100)+"% of the limit",k:g.r/p.r,x:X(g.r/p.r),r:g.why||"",c:"guess",lim:1,bad:g.r>1})});
  const SA=(A.shape&&A.shape.rows)||[],SB=(B.shape&&B.shape.rows)||[];SB.forEach(r=>{const p=SA.find(z=>z.id===r.id);if(r.v==null||!p||p.v==null||Math.abs(Math.log(Math.max(1e-9,r.v)/Math.max(1e-9,p.v)))<.05)return;if(seen[r.id])return;out.push({id:"sh"+r.id,n:PB.DIAL[r.id]?PB.DIAL[r.id].n:r.id,a:sig(p.v),b:sig(r.v),k:r.v/p.v,x:X(r.v/p.v),r:r.t,c:"guess",bad:r.lv>1})});
  return out};
+/* What you can actually see change on the animal, in plain words. */
+const EW={tiny:"all but gone",small:"ordinary",large:"large"},PW={none:"plain",plain:"plain",stripes:"striped",spots:"spotted",bands:"banded",rosettes:"rosetted",countershade:"dark above and pale below",warning:"warning colours",mottled:"mottled"},
+ CW={fur:"fur",skin:"bare skin",scales:"scales",feathers:"feathers",shell:"a shell",chitin:"a hard shell",slime:"wet skin"},
+ hex=c=>{const m=/^#?([0-9a-f]{6})$/i.exec(String(c||""));if(!m)return null;const v=parseInt(m[1],16);return[v>>16&255,v>>8&255,v&255]},
+ lum=c=>{const r=hex(c);return r?(r[0]*.299+r[1]*.587+r[2]*.114)/255:null},
+ far=(a,b)=>{const x=hex(a),y=hex(b);return x&&y?Math.abs(x[0]-y[0])+Math.abs(x[1]-y[1])+Math.abs(x[2]-y[2]):0};
+/* dials you can see on the body but that move no number */
+const DW={eyeN:(a,b)=>[`${b} eyes instead of ${a}`,b>a?"Each new pair needs its own nerve and its own share of the brain.":"Fewer eyes to feed and wire."],
+ asym:(a,b)=>[b>a?"One eye grows much larger than the other":"The eyes even up",b>a?"Flatfish and some squid do this: one eye watches the dark, the other the light.":""],
+ teeth:(a,b)=>[b>a?"Longer fangs":"Shorter teeth",b>a?"Long teeth need a deeper jaw and a wider gape to clear them.":""],
+ horns:(a,b)=>[b>a?"Bigger horns":"Smaller horns",b>a?"Horn is cheap keratin over bone, but the neck must carry it.":""],
+ ears:(a,b)=>[b>a?"Bigger ears":"Smaller ears",b>a?"More surface catches more sound and sheds more heat.":"Less surface to lose heat through."],
+ claws:(a,b)=>[b>a?"Longer claws":"Shorter claws",""],
+ tail:(a,b)=>[b>a?"A longer tail":"A shorter tail",""],
+ coat:(a,b)=>[b>a?"A thicker coat":"A thinner coat",""],
+ wings:(a,b)=>[b>a?"Longer wings":"Shorter wings",""],
+ limbN:(a,b)=>[b>a?`${Math.round(b)} more pairs of limbs`:"Fewer limbs","Adding a limb pair means adding the nerves, muscles and blood to run it."],
+ hue:()=>["Its colour is tinted by hand",""],dark:()=>["It is shaded lighter or darker by hand",""]};
+PB.bodyDiff=(A,B)=>{const a=A.form||{},b=B.form||{},out=[];
+ const sa=(A.S&&A.S.sh)||{},sb=(B.S&&B.S.sh)||{};
+ Object.keys(DW).forEach(k=>{const x=PB.dialVal(sa,k),y=PB.dialVal(sb,k);if(x===y||!isFinite(x)||!isFinite(y))return;if(Math.abs(y-x)<(k==="eyeN"||k==="limbN"?.5:.06))return;const[t,d]=DW[k](x,y);out.push({t,d})});
+ if((a.eyes||2)!==(b.eyes||2))out.push({t:`${b.eyes} eyes instead of ${a.eyes}`,d:b.eyes>a.eyes?"Each new pair needs its own nerve and its own share of the brain, so they rarely pay for themselves on a face that already sees well.":"Fewer eyes to feed and wire."});
+ if(a.eyeSize!==b.eyeSize&&EW[a.eyeSize]&&EW[b.eyeSize])out.push({t:`The eyes go from ${EW[a.eyeSize]} to ${EW[b.eyeSize]}`,d:b.eyeSize==="large"?"A wider opening gathers more light, at the cost of a heavier head and a more fragile eye.":b.eyeSize==="tiny"?"An eye that is never used is expensive to keep, and the first thing selection lets go.":""});
+ if(a.pat!==b.pat&&PW[a.pat]&&PW[b.pat])out.push({t:`The coat turns from ${PW[a.pat]} to ${PW[b.pat]}`,d:"Pattern follows what hides it best where it lives, and what it needs to show others."});
+ if(a.cov!==b.cov&&CW[a.cov]&&CW[b.cov])out.push({t:`Covered in ${CW[b.cov]} instead of ${CW[a.cov]}`,d:""});
+ if(a.head!==b.head)out.push({t:`The head is rebuilt on a ${b.head} plan`,d:""});
+ const dl=lum(a.base),dl2=lum(b.base);
+ if(far(a.base,b.base)>40)out.push({t:dl!=null&&dl2!=null&&Math.abs(dl2-dl)>.08?`Its main colour grows ${dl2>dl?"paler":"darker"}`:"Its main colour shifts",d:""});
+ else if(far(a.acc,b.acc)>60)out.push({t:"Its markings change colour",d:""});
+ return out};
+PB.bodyH=(A,B)=>{const D=PB.bodyDiff(A,B);if(!D.length)return"";const esc=PB.esc;
+ return`<div class="bdy"><h4>What you can see</h4><ul>${D.map(x=>`<li><b>${esc(x.t)}.</b>${x.d?" "+esc(x.d):""}</li>`).join("")}</ul></div>`};
 PB.chainH=(A,B,what)=>{const C=PB.chain(A,B);if(C.length<2)return"";if(C.length>9)C.length=9;const esc=PB.esc,cf=PB.cf;
  return`<div class="cha"><h4>What that caused</h4><p class="small muted">Each step is worked out from the one above it. Hover or tap a label to see what it means.</p>
  <ol class="chl">${(what?[{head:1,n:what}]:[]).concat(C).map((s,i)=>s.head?`<li class="h"><div class="chb"><b>${esc(s.n)}</b><span class="small muted">your change</span></div></li>`:

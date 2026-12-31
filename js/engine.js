@@ -246,10 +246,12 @@ PB.evolve=function(S0){
  if(has("giant"))f.bulk*=1.18;if(has("dwarf"))f.bulk*=.85;if(m>2000&&plan==="quadruped")f.bulk*=1.15;
  if(S.look){const lk=S.look;f.base=shift(f.base,lk.h||0,lk.l||0);f.acc=shift(f.acc,(lk.h||0)*1.4,0);if(lk.pat&&!tinted)f.pat=lk.pat;if(lk.k){f.bulk*=lk.k;f.legs*=lk.lg||1;f.neck*=lk.nk||1}}
  /* mammal hair has two pigments: black-brown and red-yellow. Bright red or blue only ever shows on bare skin. */
- if(a.grp==="Mammals"&&!SL){if(has("warning")||has("mimicry"))f.acc="#ece6da";else if(tr.has("brightcolor"))f.acc=af.acc;f.base=PB.melanin(f.base);f.acc=PB.melanin(f.acc);if(f.show&&hash(JSON.stringify(S))%3===0)f.show="#4a6fa8";
-  if((f.pat==="none"||f.pat==="plain")&&S.anc!=="human"&&!(S.look&&S.look.pat)){const q=hash(S.anc+S.biome+S.diet+S.press.join()+S.traits.join()+S.time)%8;f.pat=q<4?"countershade":q<6?"mottled":q<7?"bands":"none"}}
+ /* The coat is decided by where it lives and the traits that touch the skin, nothing else: adding an eye or a gut does not repaint the animal. */
+ const SKT=PB.TRAITS,skinK=S.anc+"|"+S.biome+"|"+S.diet+"|"+S.press.join()+"|"+S.time+"|"+(S.traits||[]).filter(t=>SKT[t]&&(SKT[t].c==="Skin"||SKT[t].c==="Display"||t==="glow")).join();
+ if(a.grp==="Mammals"&&!SL){if(has("warning")||has("mimicry"))f.acc="#ece6da";else if(tr.has("brightcolor"))f.acc=af.acc;f.base=PB.melanin(f.base);f.acc=PB.melanin(f.acc);if(f.show&&hash(skinK)%3===0)f.show="#4a6fa8";
+  if((f.pat==="none"||f.pat==="plain")&&S.anc!=="human"&&!(S.look&&S.look.pat)){const q=hash(skinK)%8;f.pat=q<4?"countershade":q<6?"mottled":q<7?"bands":"none"}}
  else f.show=null;
- f.pf=.72+(hash(S.anc+S.biome+S.time+S.traits.join())%70)/100;
+ f.pf=.72+(hash(skinK)%70)/100;
  if(SL&&PB.spLook)PB.spLook(f,SL);
  f.b0=f.bulk;f.l0=f.legs;f.n0=f.neck;f.bulk=clamp(f.bulk*(sh?zz("bulk"):1),.7,1.42);f.legs=clamp(f.legs*(sh?zz("legs"):1),.7,1.35);if(sh){f.sh=sh;f.neck*=clamp(zz("neck"),.6,1.7);if(zz("eyes")>1.35&&f.eyeSize!=="tiny")f.eyeSize="large";if(sh.hue||sh.dark){f.base=shift(f.base,zz("hue"),zz("dark"));f.acc=shift(f.acc,zz("hue")*1.15,zz("dark")*.7)}if(sh.coat!=null&&sh.coat<.12&&f.cov==="fur")f.cov="skin"}f.ex=[...new Set(f.ex)];
  if(f.cov==="fur"&&!c.endo)f.cov="scales";

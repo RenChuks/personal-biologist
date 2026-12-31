@@ -89,7 +89,21 @@ PB.rig=function(sp){
   const tz=z("teeth"),jaw=bone(L(-.2,-.4,0),bn,{k:"jaw",open:Math.max(0,tz-1)*.2}),jc=(p,q2,a,b,k=.03,m=0)=>cone(L(...p),L(...q2),a*h,b*h,jaw,k,m);
   const eyeR=(type==="hominid"&&f.eyeSize==="large"?1.25:f.eyeSize==="large"?1.4:f.eyeSize==="tiny"?.42:1)*E.eye,n=f.eyes,milk=f.eyeSize==="tiny";
   let ey=null,ear=null,top=[-.1,.8,0],mouth=[1.2,-.4,0],nose=null,jawT=null;
-  const eye=(x,y,z,r,look,o={})=>{if(!n)return;r*=A.eyek||1;if(o.lid&&!milk&&!(Z.asym>0)){const r0=r*Math.min(1.7,eyeR);both(s=>{const d=norm([look[0]*c+look[1]*s0,-look[0]*s0+look[1]*c,look[2]*s]),sd2=norm(cross([0,1,0],d)),up=cross(d,sd2),p=L(x,y,z*s);ell(p,[r0*1.17*h,r0*1.14*h,r0*1.17*h],bn,.07*h);ell(add(p,add(mul(up,r0*.92*h),mul(d,r0*.12*h))),[r0*1.15*h,r0*.36*h,r0*1.25*h],bn,.05*h,0,[d,up,sd2]);P.push({t:1,c:add(p,add(mul(d,r0*1.02*h),mul(up,-r0*.02*h))),r:[r0*.74*h,r0*(o.open||.58)*h,r0*.98*h],bn,k:.01,m:0,sub:1,sk:.02*h,rot:[d,up,sd2]});EY.push({p,r:r0*h,d,bn,seat:1,pupil:o.pupil||(has('slitpupil')?1:has('horizpupil')?2:0),milk})});ey=[x,y,z];const xt=clamp(Math.round((Z.eyeN||2)/2),1,4);for(let e2=1;e2<xt;e2++)both(s=>EY.push({p:L(x-.3*e2,y+.24*e2+.04,z*(1-.08*e2)*s),r:Math.max(.008,r0*(1-.16*e2)*h),d:norm([(look[0]*.6)*c+.55*s0,-look[0]*.6*s0+.55*c,(look[2]+.2)*s]),bn,pupil:o.pupil||0,milk}));return}const as=Z.asym||0,xt=clamp(Math.round((Z.eyeN||2)/2),1,4);for(let e2=1;e2<xt;e2++){const X2=x-.3*e2,Y2=y+.24*e2+.04,ZZ=z*(1-.08*e2),rr=r*(1-.16*e2);both(s=>EY.push({p:L(X2,Y2,ZZ*s),r:Math.max(.008,rr*h*eyeR),d:norm([(look[0]*.6)*c+.55*s0,-look[0]*.6*s0+.55*c,(look[2]+.2)*s]),bn,pupil:o.pupil||(has("slitpupil")?1:0),milk}))}both(s=>{const kr=s>0?1+as*.62:1-as*.45,dy=s>0?as*.13:-as*.05;EY.push({p:L(x,y+dy,z*s),r:Math.max(.008,r*h*eyeR*kr),d:norm([look[0]*c+look[1]*s0,-look[0]*s0+look[1]*c,look[2]*s]),bn,sink:o.sink,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk});if(o.brow!==0&&!milk)ell(L(x-.03,y+r*1.05*eyeR,z*s*.96),[r*1.5*h*eyeR,r*.5*h*eyeR,r*1.1*h*eyeR],bn,.02,0,rot)});ey=[x,y,z]};
+  /* One pair of eyes, drawn whole: socket, lid, eyeball. Extra pairs get the same treatment and step up the brow, the way a jumping spider's rows do. */
+  const eyePair=(x,y,z,r,look,o,lv)=>{const lid=o.lid&&!milk,op=Math.min(.92,(o.open||.58)+.17*lv),as0=lv?0:(Z.asym||0);
+   both(s=>{const d=norm([look[0]*c+look[1]*s0,-look[0]*s0+look[1]*c,look[2]*s]),kr0=s>0?1+as0*.62:1-as0*.45,r0=r*kr0*Math.min(1.7,eyeR),p=L(x,y+(s>0?as0*.13:-as0*.05),z*s);
+    if(lid){const sd2=norm(cross([0,1,0],d)),up=cross(d,sd2);
+     ell(p,[r0*1.17*h,r0*1.14*h,r0*1.17*h],bn,.07*h);
+     ell(add(p,add(mul(up,r0*.92*h),mul(d,r0*.12*h))),[r0*1.15*h,r0*.36*h,r0*1.25*h],bn,.05*h,0,[d,up,sd2]);
+     P.push({t:1,c:add(p,add(mul(d,r0*1.02*h),mul(up,-r0*.02*h))),r:[r0*.74*h,r0*op*h,r0*.98*h],bn,k:.01,m:0,sub:1,sk:.02*h,rot:[d,up,sd2]});
+     EY.push({p,r:r0*h,d,bn,seat:1,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk});
+    }else{const kr=kr0;
+     EY.push({p,r:Math.max(.008,r*h*eyeR*kr),d,bn,sink:o.sink,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk});
+     if(o.brow!==0&&!milk)ell(L(x-.03,y+r*1.05*eyeR,z*s*.96),[r*1.5*h*eyeR,r*.5*h*eyeR,r*1.1*h*eyeR],bn,.02,0,rot)}})};
+  const eye=(x,y,z,r,look,o={})=>{if(!n)return;r*=A.eyek||1;const prs=clamp(Math.round((Z.eyeN||2)/2),1,4);
+   for(let e2=0;e2<prs;e2++){const k=Math.pow(.86,e2),dir=e2?norm([look[0]*(1-.1*e2),look[1]+.16*e2,look[2]*(1+.3*e2)]):look;
+    eyePair(x-.05*e2,y+.15*e2,z*(1+Math.min(.84,.34*e2)),r*k,dir,o,e2)}
+   ey=[x,y,z]};
   switch(type){
   case"feline":{const ek=clamp(Math.pow(Math.max(.05,sp.mass)/150,-.12),.92,1.75);e(-.08,.04,0,.88,.8,.76);both(s=>e(.18,-.2,.34*s,.5,.42,.34,.1));co([.3,.22,0],[.98,-.08,0],.36,.19,.1);both(s=>e(.92,-.31,.16*s,.25,.18,.19,.035));e(.7,-.3,0,.34,.24,.34,.08);jc([.05,-.52,0],[.88,-.58,0],.25,.13);e(1.12,-.13,0,.075,.07,.125,.015,2);both(s=>{dent(L(1.17,-.17,.055*s),[.035*h,.022*h,.03*h],bn,.015*h,rot);dent(L(.98,-.475,.17*s),[.26*h,.017*h,.21*h],bn,.03*h,rot)});dent(L(1.17,-.33,0),[.06*h,.13*h,.013*h],bn,.03*h,rot);eye(.58,.14,.385,.135*ek,[.9,.04,.42],{lid:1});ear=[-.18,.62,.5];mouth=[1.05,-.44,.12];jawT=[.95,-.42,.16];break}
   case"canine":e(-.05,0,0,.86,.76,.74);co([.4,-.12,0],[1.62,-.36,0],.46,.23,.07);jc([.1,-.5,0],[1.45,-.62,0],.24,.13);e(1.82,-.27,0,.13,.11,.14,.02,2);both(s=>dent(L(1.93,-.27,.06*s),[.04*h,.035*h,.03*h],bn,.015*h,rot));eye(.5,.16,.385,.125,[.8,.08,.55],{lid:1});ear=[-.25,.55,.46];mouth=[1.7,-.52,.1];jawT=[1.45,-.5,.15];break;
