@@ -85,7 +85,7 @@ PB.rig=function(sp){
  const HORN={bison:[{p:[[-.25,.5,.36],[-.3,.72,.72],[-.28,1.05,.86],[-.32,1.34,.72]],r:[.16,.14,.1,.012]}],cow:[{p:[[-.2,.58,.3],[-.2,.7,.7],[-.02,.94,.98],[.02,1.25,.96]],r:[.12,.1,.07,.012]}],yak:[{p:[[-.2,.55,.34],[-.2,.66,.86],[-.14,1.06,1.3],[-.36,1.62,1.2]],r:[.14,.12,.09,.012]}],goat:[{p:[[-.12,.6,.16],[-.32,1.12,.24],[-.82,1.5,.36],[-1.4,1.46,.46]],r:[.15,.12,.08,.012]}],sheep:[{p:[[-.12,.56,.24],[-.42,.86,.46],[-.86,.6,.68],[-.8,.12,.76],[-.36,-.08,.84],[-.08,.2,.94]],r:[.2,.18,.15,.11,.07,.015]}],giraffe:[{p:[[-.3,.58,.2],[-.36,.95,.22],[-.4,1.22,.24],[-.41,1.3,.24]],r:[.1,.09,.1,.03],m:0}],
   reddeer:[{p:[[-.2,.58,.2],[-.55,1.25,.66],[-.72,2.1,.98],[-.35,2.9,.8]],r:[.1,.085,.07,.012]},{p:[[-.24,.68,.27],[.2,.92,.38],[.5,1.34,.38]],r:[.07,.055,.01]},{p:[[-.3,.82,.36],[.12,1.16,.58],[.36,1.6,.6]],r:[.065,.05,.01]},{p:[[-.62,1.5,.78],[-.16,1.72,1],[.06,2.12,1.02]],r:[.065,.05,.01]},{p:[[-.7,2.15,.98],[-1,2.55,1.04],[-1.05,2.95,.96]],r:[.06,.045,.01]},{p:[[-.66,2.3,.97],[-.55,2.66,1.24],[-.5,3,1.26]],r:[.055,.04,.01]}],
   sika:[{p:[[-.2,.58,.2],[-.5,1.15,.56],[-.62,1.85,.8],[-.36,2.45,.68]],r:[.09,.075,.055,.012]},{p:[[-.24,.7,.27],[.14,.92,.36],[.38,1.26,.36]],r:[.06,.045,.01]},{p:[[-.58,1.45,.68],[-.2,1.62,.86],[0,1.94,.88]],r:[.055,.04,.01]},{p:[[-.6,1.95,.8],[-.84,2.24,.9],[-.86,2.5,.86]],r:[.05,.035,.01]}]};
- const head=(at,pitch,h,bn,type)=>{const c=Math.cos(pitch),s0=Math.sin(pitch),hw=A.hw||1,L=(x,y,z)=>[at[0]+(x*c+y*s0)*h,at[1]+(-x*s0+y*c)*h,at[2]+z*h*hw],rot=[[c,-s0,0],[s0,c,0],[0,0,1]],e=(x,y,z,a,b,d,k=.05,m=0)=>ell(L(x,y,z),[a*h,b*h,d*h*hw],bn,k,m,rot),co=(p,q2,a,b,k=.05,m=0)=>cone(L(...p),L(...q2),a*h,b*h,bn,k,m),tb=(p,r,m=1)=>tube(p.map(z=>L(...z)),r.map(x=>x*h),bn,m);
+ const head=(at,pitch,h,bn,type)=>{const c=Math.cos(pitch),s0=Math.sin(pitch),hw=A.hw||1,L=(x,y,z)=>[at[0]+(x*c+y*s0)*h,at[1]+(-x*s0+y*c)*h,at[2]+z*h*hw],rot=[[c,-s0,0],[s0,c,0],[0,0,1]],e=(x,y,z,a,b,d,k=.05,m=0)=>{if(m===2&&x>.4&&(!nose||x>nose[0]))nose=[x,y,z,Math.max(a,b)];return ell(L(x,y,z),[a*h,b*h,d*h*hw],bn,k,m,rot)},co=(p,q2,a,b,k=.05,m=0)=>cone(L(...p),L(...q2),a*h,b*h,bn,k,m),tb=(p,r,m=1)=>tube(p.map(z=>L(...z)),r.map(x=>x*h),bn,m);
   const tz=z("teeth"),jaw=bone(L(-.2,-.4,0),bn,{k:"jaw",open:Math.max(0,tz-1)*.2}),jc=(p,q2,a,b,k=.03,m=0)=>cone(L(...p),L(...q2),a*h,b*h,jaw,k,m);
   const eyeR=(type==="hominid"&&f.eyeSize==="large"?1.25:f.eyeSize==="large"?1.4:f.eyeSize==="tiny"?.42:1)*E.eye,n=f.eyes,milk=f.eyeSize==="tiny";
   let ey=null,ear=null,top=[-.1,.8,0],mouth=[1.2,-.4,0],nose=null,jawT=null;
@@ -100,7 +100,7 @@ PB.rig=function(sp){
     }else{const kr=kr0;
      EY.push({p,r:Math.max(.008,r*h*eyeR*kr),d,bn,sink:o.sink,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk,shine:SHN});
      if(o.brow!==0&&!milk)ell(L(x-.03,y+r*1.05*eyeR,z*s*.96),[r*1.5*h*eyeR,r*.5*h*eyeR,r*1.1*h*eyeR],bn,.02,0,rot)}})};
-  const SHN=has("eyeshine")?1:0,aim=f.aim||0,eye=(x,y,z,r,look0,o={})=>{if(!n)return;r*=A.eyek||1;
+  const SHN=has("eyeshine")?1:0,aim=f.aim!=null?f.aim:(has("forwardeyes")?1:has("widefield")?-1:0),eye=(x,y,z,r,look0,o={})=>{if(!n)return;r*=A.eyek||1;
    const look=aim?norm([look0[0]+.42*aim,look0[1],look0[2]*(aim>0?.42:1.5)]):look0;z*=1+(aim>0?-.22:aim<0?.24:0);x+=aim>0?.05:aim<0?-.06:0;const prs=clamp(Math.round((Z.eyeN||2)/2),1,4);
    for(let e2=0;e2<prs;e2++){const k=Math.pow(.86,e2),dir=e2?norm([look[0]*(1-.1*e2),look[1]+.16*e2,look[2]*(1+.3*e2)]):look;
     eyePair(x-.05*e2,y+.15*e2,z*(1+Math.min(.84,.34*e2)),r*k,dir,o,e2)}
@@ -138,7 +138,23 @@ PB.rig=function(sp){
   case"proboscid":{e(0,.05,0,.82,1,.75);e(.25,-.3,0,.6,.6,.55);jc([.1,-.75,0],[.6,-.95,0],.3,.16);const y0=at[1]/h,tp=[];for(let i=0;i<=8;i++){const t=i/8;tp.push([.62+.5*Math.sin(t*2.2)+t*.1,-.2-t*Math.min(3.4,y0*.82),.12*Math.sin(t*3)])}tp[8]=[tp[7][0]+.4,tp[7][1]-.1,tp[7][2]];const b1=bone(L(...tp[0]),bn,{k:"trunk",ph:0}),b2=bone(L(...tp[3]),b1,{k:"trunk",ph:.8}),b3=bone(L(...tp[6]),b2,{k:"trunk",ph:1.6});tp.slice(0,-1).forEach((p,i)=>cone(L(...p),L(...tp[i+1]),h*(.36-.026*i),h*(.334-.026*i),i<3?b1:i<6?b2:b3,.05));eye(.55,.2,.52,.08,[.5,0,.85]);ear=[-.3,.35,.72];mouth=[.75,-.8,.1];break}
   case"cetacean":e(0,0,0,.95,.8,.8);e(.55,.22,0,.55,.45,.5,.1);co([.5,-.25,0],[1.7,-.42,0],.36,.14,.07);jc([.4,-.5,0],[1.6,-.56,0],.2,.1);eye(.5,-.1,.66,.1,[.2,0,1],{brow:0});mouth=[1.6,-.5,.05];jawT=[1.4,-.46,.1];break;
   case"snout":e(0,0,0,.82,.7,.68);co([.4,-.06,0],[2.1,-.5,0],.42,.12,.08);eye(.48,.18,.44,.11,[.4,.15,.9],{brow:0});ear=[-.3,.45,.5];e(2.2,-.5,0,.09,.09,.1,.02,2);mouth=[2.15,-.58,.02];break;
-  case"avian":case"raptor":{e(0,0,0,.8,.76,.68);const rp=type==="raptor";if(rp){tube([[.55,.12,0],[.95,.1,0],[1.25,-.12,0],[1.28,-.42,0]].map(p=>L(...p)),[.3,.27,.17,.015].map(x=>x*h),bn,1,{fl:.8});tube([[.5,-.28,0],[.95,-.28,0],[1.08,-.3,0]].map(p=>L(...p)),[.2,.13,.03].map(x=>x*h),jaw,1);both(s=>e(.42,.3,.4*s,.26,.1,.18,.03))}else{tube([[.5,.06,0],[1.1,.05,0],[1.75,-.12,0]].map(p=>L(...p)),[.27,.2,.02].map(x=>x*h),bn,1);tube([[.5,-.2,0],[1.1,-.2,0],[1.62,-.18,0]].map(p=>L(...p)),[.2,.13,.02].map(x=>x*h),jaw,1)}eye(.34,.12,.55,.2,[.4,.05,.92],{brow:rp?1:0});mouth=[1.2,-.2,.1];break}
+  case"avian":case"raptor":{e(0,0,0,.8,.76,.68);const rp=type==="raptor";if(rp){e(.6,.06,0,.3,.26,.24,.04,2);tube([[.66,.1,0],[1.0,.04,0],[1.22,-.16,0],[1.24,-.44,0]].map(p=>L(...p)),[.23,.19,.1,.012].map(x=>x*h),bn,1,{fl:.8});
+    tube([[.62,-.24,0],[.98,-.28,0],[1.14,-.3,0]].map(p=>L(...p)),[.16,.105,.02].map(x=>x*h),jaw,1);
+    both(s=>dent(L(.74,.08,.1*s),[.05*h,.04*h,.035*h],bn,.02*h,rot));both(s=>e(.42,.3,.4*s,.26,.1,.18,.03))}
+   else{e(.56,.0,0,.28,.24,.24,.05,2);tube([[.62,.04,0],[1.12,.02,0],[1.68,-.1,0]].map(p=>L(...p)),[.21,.16,.016].map(x=>x*h),bn,1);
+    tube([[.6,-.18,0],[1.1,-.16,0],[1.6,-.13,0]].map(p=>L(...p)),[.165,.12,.016].map(x=>x*h),jaw,1);
+    both(s=>dent(L(.72,.02,.09*s),[.045*h,.035*h,.03*h],bn,.02*h,rot))}if(f.cov==="feathers"){
+    const sk=[[.26,.76,.034],[-.06,.88,.05],[-.38,.84,.066],[-.68,.66,.075]];
+    sk.forEach(([x0,rad,ln],r)=>{for(let i=0;i<=11;i++){const a=(i/11-.5)*Math.PI*1.12,cy=Math.cos(a),sz=Math.sin(a),
+      p=[x0,cy*rad*.74,sz*rad*.74],d=norm([-1+.3*cy,.22*cy,sz*.45]);
+      leaf(L(...p),L(...add(p,mul(d,ln))),rot[0],h*(.062-.004*r),{prof:"blade",m:6,bn,th:i+r*12,cup:.14,tone:.05*r})}});
+    if(has("nighteyes")&&(has("forwardeyes")||aim>0))both(s=>{const E0=[.34,.12,.55*s],F0=norm([.62,.06,.5*s]),U0=[0,1,0],R0b=norm(cross(F0,U0));
+     for(let i=0;i<11;i++){const a=i/11*Math.PI*2,dr=norm([U0[0]*Math.sin(a)+R0b[0]*Math.cos(a),U0[1]*Math.sin(a)+R0b[1]*Math.cos(a),U0[2]*Math.sin(a)+R0b[2]*Math.cos(a)]),
+      p=add(add(E0,mul(dr,.3)),mul(F0,.06)),d=norm(add(mul(dr,.9),mul(F0,.34)));
+      leaf(L(...p),L(...add(p,mul(d,.34))),rot[0],h*.055,{prof:"blade",m:6,bn,th:i+40,cup:.16,tone:.1})}});}
+   both(s=>{PT.push({ch:"f",v:0,soft:.02*h,bn:0,t:1,c:L(.34,.12,.55*s),r:[.3*h,.3*h,.3*h*hw],rot});
+    ell(L(.3,.12,.5*s),[.3*h,.29*h,.3*h*hw],bn,.03*h,2,rot)});
+   eye(.34,.12,.55,.2,[.4,.05,.92],{brow:rp?1:0});mouth=[1.2,-.2,.1];break}
   case"reptile":e(-.05,0,0,.88,.56,.72);co([.3,-.02,0],[1.25,-.16,0],.5,.24,.07);e(1.3,-.12,0,.24,.2,.26,.05);jc([-.1,-.4,0],[1.25,-.46,0],.26,.15,.018);both(s=>e(.35,.3,.4*s,.34,.13,.2,.05));eye(.46,.2,.52,.18,[.45,.1,.9]);ear=[-.4,.3,.6];mouth=[1.36,-.34,.12];jawT=[1.2,-.32,.2];top=[-.1,.52,0];
    if(A.casque){co([-.2,.3,0],[-.75,1.15,0],.42,.1,.12);co([.5,.25,0],[-.7,1.1,0],.12,.07,.05)}
    if(A.turret)both(s=>e(.46,.2,.5*s,.3,.3,.2,.04));
@@ -153,10 +169,25 @@ PB.rig=function(sp){
   case"alien":e(-.35,.12,0,1.15,.6,.56,.1);co([.2,.02,0],[1.35,-.24,0],.46,.22,.08);jc([0,-.32,0],[1.3,-.5,0],.22,.12,.02);both(s=>{e(.3,.3,.36*s,.4,.12,.16,.05);e(1.38,-.1,.12*s,.1,.09,.08,.03)});eye(.5,.14,.46,.19,[.55,.05,.84],{pupil:1});ear=[-.55,.32,.5];mouth=[1.45,-.38,.1];jawT=[1.25,-.36,.16];top=[-.6,.6,0];break;
   default:e(0,0,0,.6,.6,.6)}
   /* teeth, horns, ears and other head gear */
-  if(X.has("fangs")&&jawT&&type!=="hominid"&&tz>(type==="primate"?1.15:.05)){const z0=jawT[2],l=(type==="croc"?.3:.36)*tz,z=z0;both(s=>{tb([[jawT[0],jawT[1]+.1,z*s],[jawT[0]+.03,jawT[1]-l*.5,z*s*1.05],[jawT[0]-.02,jawT[1]-l,z*s*1.02]],[.07,.055,.006],7);for(let i=1;i<(type==="croc"?7:4);i++)tb([[jawT[0]-.17*i,jawT[1]+.08,z*s*(1+.12*i)],[jawT[0]-.17*i,jawT[1]-.02-.08*tz,z*s*(1+.12*i)]],[.045,.005],7)})}
+  if(X.has("fangs")&&jawT&&type!=="hominid"&&tz>(type==="primate"?1.15:.05)){const z0=jawT[2],l=(type==="croc"?.3:.2+.16*Math.max(0,tz-1))*tz,z=z0;both(s=>{tb([[jawT[0],jawT[1]+.1,z*s],[jawT[0]+.03,jawT[1]-l*.5,z*s*1.05],[jawT[0]-.02,jawT[1]-l,z*s*1.02]],[.07,.055,.006],7);for(let i=1;i<(type==="croc"?7:4);i++){const cr=type==="croc";tb([[jawT[0]-.17*i,jawT[1]+(cr?.08:.0),z*s*(1+.12*i)],[jawT[0]-.17*i,jawT[1]+(cr?.08-(.1+.08*tz):-.06),z*s*(1+.12*i)]],[.045*(cr?1:.7),.005],7)}})}
   if(X.has("tusks")&&!skinny&&tz>.05){if(type==="proboscid")both(s=>tb([[.55,-.55,.34*s],[1.2,-1.15,.44*s],[1.95,-1.1,.4*s],[2.35,-.68,.28*s]],[.14,.13,.09,.012],7));else both(s=>tb([[mouth[0]-.25,mouth[1]-.05,.24*s],[mouth[0]-.1,mouth[1]+.3,.36*s],[mouth[0]-.22,mouth[1]+.62,.38*s]],[.1,.08,.012],7))}
   if(X.has("horns")){const y=type==="reptile"||type==="croc"?.42:.6,hz=z("horns"),tb0=tb,ht=(p,r)=>tb0(p.map(q3=>p[0].map((v,i)=>v+(q3[i]-v)*hz)),r.map(v=>v*Math.sqrt(hz)));const HK=HORN[sp.S.sl];if(HK&&anc==="ungulate"){const o=HK[0].p[0];both(s=>HK.forEach(q=>tb0(q.p.map(v=>[o[0]+(v[0]-o[0])*hz,o[1]+(v[1]-o[1])*hz,(o[2]+(v[2]-o[2])*hz)*s]),q.r.map(v=>v*Math.sqrt(hz)),q.m)))}else if(anc==="ungulate")both(s=>ht([[-.2,y,.24*s],[-.35,y+.75,.36*s],[-.8,y+1.45,.5*s],[-.95,y+2.15,.36*s]],[.15,.13,.09,.012]));else if(type==="insect")ht([[.5,.4,0],[1.1,.95,0],[1.8,1.1,0]],[.2,.13,.02]);else both(s=>ht([[-.15,y-.08,.36*s],[-.6,y+.35,.56*s],[-1.25,y+.5,.62*s],[-1.75,y+.95,.5*s]],[.2,.17,.11,.012]))}
   if(A.rost)e(1.75,.02,0,1.15,.09,.3,.12);
+  /* A mammal's face is not a ball of fur: the hair shortens over the muzzle, stops at the bare nose pad and the lips, and thins to a ring round each eye. The muzzle is wherever this head's own nose ended up, so every snout gets it, long or short. */
+  if(f.cov==="fur"&&nose&&type!=="hominid"){const P2=(x,y,z2,a,b,d2)=>({t:1,c:L(x,y,z2),r:[a*h,b*h,d2*h*hw],rot}),pf=(v,q2,s2)=>PT.push({ch:"f",v,soft:s2,bn:0,t:1,c:q2.c,r:q2.r,rot}),
+   nx=nose[0],ny=nose[1],nr=Math.max(.06,nose[3]||.1),mx=mouth[0],mid=(nx+Math.min(mx,nx+.5))*.5,
+   lx0=Math.min(nx,mx)-.06,lx1=Math.max(nx,mx)+.02,lcx=(lx0+lx1)*.5,lhw=(lx1-lx0)*.5+.05;
+   pf(.12,P2(mid*.72+.12,(ny+.02)*.7,0,Math.max(.26,(nx-.1)*.56),.36,.44),.08*h);
+   pf(.04,P2(nx-nr*1.1,ny+.02,0,nr*2.8,nr*2.4,nr*2.6),.04*h);
+   pf(0,P2(nx,ny,0,nr*1.7,nr*1.5,nr*1.7),.015*h);
+   pf(.02,P2((nx+mx)*.5,Math.min(ny,mouth[1])-.02,0,Math.max(.1,(mx-nx)*.7+.1),.09,.26),.03*h);
+   if(ey)both(s=>pf(.3,P2(ey[0]+.03,ey[1]-.02,ey[2]*s,.12,.1,.12),.045*h));
+   /* a cat's markings run fine over its face and coarse over its flank: mark the face so the coat pattern tightens there */
+   PT.push({ch:"h",v:1,soft:.09*h,bn:0,t:1,c:L(Math.min(nx,1.1)*.62,(ny+.1)*.5,0),r:[Math.max(.5,nx*.72)*h,.72*h,.8*h*hw],rot});
+   PT.push({ch:"l",v:1,soft:.014*h,bn:0,t:1,c:L(lcx,mouth[1]+.03,0),r:[lhw*h,.026*h,.24*h*hw],rot});
+   /* the bare nose pad sits proud of the muzzle, as a dog's or a cat's does, with the nostrils cut into it */
+   ell(L(nx+nr*.12,ny-nr*.05,0),[nr*.92*h,nr*.82*h,nr*1.08*h*hw],bn,.02*h,2,rot);
+   both(s=>dent(L(nx+nr*.4,ny-nr*.2,nr*.55*s),[nr*.38*h,nr*.32*h,nr*.24*h*hw],bn,nr*.25*h,rot));}
   if(A.ntusk&&tz>.05){const l=3.6*tz,q=[];for(let i=0;i<=10;i++)q.push([mouth[0]-.1+l*i/10,mouth[1]+.12-.02*i,-.1+.03*Math.sin(i*1.6)]);tb(q,q.map((_,i)=>.085*(1-i/10.6)),7)}
   if(A.nhorn)A.nhorn.forEach(([x,y,l])=>tb([[x,y,0],[x+.1*l,y+.55*l,0],[x-.08*l,y+l,0]],[.2*l**.5,.13*l**.5,.012],1));
   if(X.has("crest"))leaf(L(-.15,top[1]*.75,0),L(-1.05,top[1]+.85,0),rot[0],h*.5,{prof:"round",bn,m:5,cup:0});
@@ -183,9 +214,9 @@ PB.rig=function(sp){
  /* ---- membranes for big wings ---- */
  const wing=(S,s,L,par,o)=>{/* o.up: how raised, o.back: swept */const up=o.up,bk=o.back,sh=bone(S,par,{k:"wing",s,mid:add(S,[-.1*L-bk*.1,L*.3*up,s*L*.3])}),el=B[sh].mid,wr=add(el,[.2*L,L*.26*up+.02,s*L*.26]),bh=bone(wr,sh,{k:"wingtip",s});
   if(o.feath){chain([S,el,wr],[o.r*1.5,o.r,o.r*.75],[sh,sh],.06);const tip=add(wr,[-.06*L,L*.05*up,s*L*.16]);cone(wr,tip,o.r*.75,o.r*.4,bh,.04);dg(bh,[wr,tip]);
-   const N=10;for(let i=0;i<N;i++){const t=i/(N-1),a0=lerp(tip,wr,t),d=norm([-.28-.8*t-bk*.4,.1*up-.06*t,s*(1.05-.72*t)]);leaf(a0,add(a0,mul(d,L*(.62-.2*t))),cross(d,[0,1,0]),L*.074,{prof:"blade",m:6,bn:bh,th:i,cup:.05,tone:.0})}
-   for(let i=0;i<11;i++){const t=i/10,a0=t<.5?lerp(wr,el,t*2):lerp(el,S,t*2-1),d=norm([-1,-.05,s*(.24-.2*t)]);leaf(a0,add(a0,mul(d,L*(.43-.05*t))),cross(d,[0,1,0]),L*.066,{prof:"blade",m:6,bn:sh,th:i+20,cup:.05})}
-   for(let r=0;r<2;r++)for(let i=0;i<15;i++){const t=i/14,a0=t<.25?lerp(tip,wr,t*4):t<.62?lerp(wr,el,(t-.25)/.37):lerp(el,S,(t-.62)/.38),d=norm([-1,-.02,s*(.75-.7*Math.min(1,t*1.3))]);leaf(add(a0,[.015,.014+.012*r,0]),add(add(a0,[0,.012*r,0]),mul(d,L*(.23-.09*r))),cross(d,[0,1,0]),L*.042,{prof:"blade",m:6,bn:t<.25?bh:sh,th:i+40+r*20,cup:.05,tone:.12+.1*r})}
+   const N=13;for(let i=0;i<N;i++){const t=i/(N-1),a0=lerp(tip,wr,t),d=norm([-.28-.8*t-bk*.4,.1*up-.06*t,s*(1.05-.72*t)]);leaf(a0,add(a0,mul(d,L*(.62-.2*t))),cross(d,[0,1,0]),L*.125,{prof:"blade",m:6,bn:bh,th:i,cup:.05,tone:.0})}
+   for(let i=0;i<14;i++){const t=i/13,a0=t<.5?lerp(wr,el,t*2):lerp(el,S,t*2-1),d=norm([-1,-.05,s*(.24-.2*t)]);leaf(a0,add(a0,mul(d,L*(.43-.05*t))),cross(d,[0,1,0]),L*.115,{prof:"blade",m:6,bn:sh,th:i+20,cup:.05})}
+   for(let r=0;r<2;r++)for(let i=0;i<15;i++){const t=i/14,a0=t<.25?lerp(tip,wr,t*4):t<.62?lerp(wr,el,(t-.25)/.37):lerp(el,S,(t-.62)/.38),d=norm([-1,-.02,s*(.75-.7*Math.min(1,t*1.3))]);leaf(add(a0,[.015,.014+.012*r,0]),add(add(a0,[0,.012*r,0]),mul(d,L*(.23-.09*r))),cross(d,[0,1,0]),L*.072,{prof:"blade",m:6,bn:t<.25?bh:sh,th:i+40+r*20,cup:.05,tone:.12+.1*r})}
   }else{chain([S,el],[o.r*1.7,o.r],sh,.06);cone(el,wr,o.r,o.r*.72,sh,.05);const F=[];const n=4;for(let i=0;i<n;i++){const t=i/(n-1),d=norm([-.12-1.25*t-bk*.35,.24*up*(1-t)-.16*t,s*(1.1-.85*t)]);const tip=add(wr,mul(d,L*(.86-.24*t)));tip[1]+=.02;const mid=add(lerp(wr,tip,.5),[0,.05*L,0]);F.push([wr,mid,tip]);dg(bh,[wr,mid,tip]);tube([wr,mid,tip],[o.r*.5,o.r*.34,.008],bh,0)}
    tube([wr,add(wr,[.1*L*.6,.05*L,s*.02]),add(wr,[.17*L*.6,.03*L,s*.04])],[o.r*.4,o.r*.3,.005],bh,1);
    const cur=(q3,t)=>{const a=lerp(q3[0],q3[1],t),b=lerp(q3[1],q3[2],t);return lerp(a,b,t)};
