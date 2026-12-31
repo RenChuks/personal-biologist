@@ -26,6 +26,7 @@ PB.Stage=class{
   R.addEventListener("pointermove",()=>{this.hot=performance.now()},{passive:true});
   this.pins.addEventListener("click",e=>{const li=e.target.closest("[data-li]");if(li){this.o.lab&&this.o.lab(+li.dataset.li);return}if(e.detail===0){const b=e.target.closest("[data-pk]");if(b)this.o.pick(b.dataset.pk)}})}
  keys(cv){cv.addEventListener("keydown",e=>{const k={ArrowLeft:[-.16,0],ArrowRight:[.16,0],ArrowUp:[0,.1],ArrowDown:[0,-.1]}[e.key];if(k){e.preventDefault();this.v.yaw+=k[0];this.v.pitch=clamp(this.v.pitch+k[1],-.05,1.15);this.kick()}else if(e.key==="+"||e.key==="=")this.zoom(1.15);else if(e.key==="-")this.zoom(.87)});}
+ walk(on){this.walkOn=on;const v=this.v;if(this.sp&&this.sp.plan==="naga"&&this.ok){v.walk=on?.02:0;this.set(this.sp)}this.kick()}
  zoom(f){this.hot=performance.now();this.v.zoom=clamp(this.v.zoom*f,.6,5);this.kick()}
  look(view,mode){this.v.view=view;this.mode=mode||"names";const inn=view!=="specimen";this.root.classList.toggle("in",inn);if(inn!==this.inn){this.inn=inn;this.mk=null}}
  set(sp,o={}){this.sp=sp;this.cv.setAttribute("aria-label","3D model of "+sp.common+". Arrow keys turn it.");if(!this.ok)return;this.v.load(sp,Object.assign({ease:true},o));this.marks();this.kick()}

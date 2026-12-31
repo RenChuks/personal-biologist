@@ -23,7 +23,7 @@ if(ww)Object.assign(ww,{
   {t:"A cold-country hunting hominid",d:"A Neanderthal-like body pushed further by cold: heavy bones, a thick coat, a better nose and pack hunting. This is the closest a human line gets to a wolf-man.",
    S:from("neanderthal",{biome:"taiga",diet:"carnivore",mind:"sapient",social:"group",time:6,sh:{coat:2.6,arms:1.35,bulk:1.3,teeth:2.2,claws:2.4,ears:1.6,head:1.1,dark:-.2},traits:["thickcoat","robust","keensmell","packhunt"]})},
   {t:"A moon-timed wolf people",d:"Thinking canids whose hunting and breeding follow the moon, with a seasonal change of coat.",
-   S:S({anc:"canid",biome:"taiga",mind:"sapient",social:"group",time:22,sh:{ears:1.5,teeth:2.2,claws:2.2,arms:1.2,bulk:1.2,head:1.35,coat:1.8,dark:-.12},traits:["lunar","polyphenism","nocturnal","eyeshine"]})},
+   S:S({anc:"canid",biome:"taiga",mind:"sapient",plan:"upright",social:"group",time:22,sh:{ears:1.5,teeth:2.2,claws:2.2,arms:1.2,bulk:1.2,head:1.35,coat:1.8,dark:-.12},traits:["lunar","polyphenism","nocturnal","eyeshine"]})},
   {t:"Seasonal were-humans",d:"A human descendant that grows a heavy coat and turns to meat each winter. The change takes weeks, and the ability took ten million years.",
    S:S({anc:"human",biome:"taiga",diet:"carnivore",mind:"sapient",time:10,sh:{coat:3,dark:-.28,teeth:1.6,claws:1.8},traits:["polyphenism","thickcoat","lunar"]})}],
  verdict:"Changing shape in a night is impossible. A heavy, meat-eating human of the cold is not: Neanderthals came close. The thick fur is the lab's addition.",

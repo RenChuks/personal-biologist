@@ -21,6 +21,7 @@ function manip(sp){const f=sp.form,has=id=>sp.traits.some(t=>t.id===id);
  if(has("fanfingers"))return["fan-fingers","fan-fingered flippers",2];
  if(has("beakhand"))return["beak and foot","a beak and a grasping foot",2];
  if(has("liptendrils"))return["lips","prehensile lips",2];
+ if(has("mouthhand"))return["mouth","a careful mouth that works like a hand",2];
  if(has("prehtail"))return["tail","a gripping tail",2];
  if(has("tongueorgan"))return["tongue","a grasping tongue",1];
  if(sp.c.social==="eusocial")return["many jaws","the jaws of many workers",1];

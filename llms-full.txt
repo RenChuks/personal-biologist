@@ -1,6 +1,6 @@
 # The Personal Biologist
 
-> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 110 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
+> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 117 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
 
 Answers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.
 
@@ -2608,6 +2608,12 @@ A long, muscular tongue that wraps around food or objects.
 How: The tongue lengthens and its muscles gain fine control.
 Seen in: Giraffes and okapis, Chameleons (projectile), Woodpeckers.
 
+#### Mouth used as a hand
+Lips, tongue and jaws hold, carry and turn things while the feet stay on the ground.
+How: Lips and tongue gain finer control, and the front teeth or jaw tips meet precisely.
+Seen in: Dolphins carrying sponges over their snouts, Tuskfish cracking clams on an anvil, Weaver ants handling silk-spinning larvae.
+The price: It can't eat or call while it works.
+
 #### Beak-and-foot handling
 One foot holds while the beak works, like a pair of hands.
 How: Toes gain independent control and the beak sharpens into a precision tool.
@@ -3317,7 +3323,7 @@ What was really done: Kittens were born carrying the jellyfish's green fluoresce
 
 ---
 
-## The 110 real animals in the lab
+## The 117 real animals in the lab
 
 Page: https://personal-biologist.pages.dev/read/animals/
 
@@ -3416,6 +3422,13 @@ Weights are typical adult values; real animals vary a lot, and males and females
 | Marine iguana | 3 kg | 36 | Galápagos iguana | 4.5 million years |
 | Galápagos land iguana | 8 kg | 36 | Galápagos iguana | 4.5 million years |
 | Gecko | 50 g | 38 | Iguana and gecko | 190 million years |
+| Komodo dragon | 70 kg | 40 | Monitor lizard and slow worm | 130 million years |
+| Green anole | 4 g | 36 | Iguana and anole | 76 million years |
+| Bearded dragon | 400 g | 32 | Chameleon and dragon lizard | 96 million years |
+| Veiled chameleon | 120 g | 24 | Chameleon and dragon lizard | 96 million years |
+| Blue-tongued skink | 490 g | 32 | Squamata | 200 million years |
+| Slow worm | 20 g | 44 | Monitor lizard and slow worm | 130 million years |
+| Tuatara | 500 g | 36 | Lizard and tuatara | 242 million years |
 | Green sea turtle | 160 kg | 56 | Sea turtle | 60 million years |
 | Loggerhead turtle | 120 kg | 56 | Sea turtle | 60 million years |
 | Axolotl | 150 g | 28 | Mole salamander | 5 million years |
@@ -3437,7 +3450,7 @@ Weights are typical adult values; real animals vary a lot, and males and females
 
 ---
 
-## Venom, silk, scales, fur: what 110 real animals carry
+## Venom, silk, scales, fur: what 117 real animals carry
 
 Page: https://personal-biologist.pages.dev/read/animal-bodies/
 
@@ -3997,6 +4010,51 @@ Moves by: Walking and climbing. Covered in: Small, soft scales. Fine, beady skin
 - Tail that comes off: It snaps at a ready-made weak point, keeps twitching, and grows back.
 Nerve cells: About 8.9 million. That count is from the tokay gecko, a relative. Counts come from only a few animals each, so treat them as rough.
 
+### Komodo dragon
+Moves by: Walking. Covered in: Scales with bone beneath. Most scales have a small bone inside them, like chain mail. Young ones have less of it than old ones.
+- Forked tongue: It flicks out to pick up scent, and two pits in the roof of the mouth compare left with right. It can find a carcass kilometres away.
+- Venom glands, argued over: Glands along the lower jaw make proteins that lower blood pressure. How much they matter to a kill, next to the wounds, is still debated.
+Nerve cells: We have no whole-brain count for this species.
+
+### Green anole
+Moves by: Climbing. Covered in: Scales. The scales are folds of thickened skin, not separate plates like a fish's. They keep water in, which is what let reptiles leave wet places. The old skin peels off in pieces.
+- Throat fan: A coloured flap of skin, pushed out by a rod of gristle, to signal mates and rivals.
+- Sticky toe pads: Ridges covered in microscopic hairs, much like a gecko's. The two groups evolved them separately.
+- Tail that comes off: It snaps at a ready-made weak point, keeps twitching, and grows back.
+Nerve cells: We have no whole-brain count for this species.
+
+### Bearded dragon
+Moves by: Walking. Covered in: Scales. The scales are folds of thickened skin, not separate plates like a fish's. They keep water in, which is what let reptiles leave wet places. The old skin peels off in pieces.
+- Spiny beard: The throat puffs out and can turn almost black, to warn others off.
+Nerve cells: We have no whole-brain count for this species.
+
+### Veiled chameleon
+Moves by: Climbing. Covered in: Scales. The scales are folds of thickened skin, not separate plates like a fish's. They keep water in, which is what let reptiles leave wet places. The old skin peels off in pieces.
+- Ballistic tongue: A bone at the back of the tongue launches it. Elastic fibres store the energy first, so it works even in the cold.
+- Eyes that turn separately: Each one looks its own way until prey is found. Then both lock on.
+- Gripping feet and tail: The toes are bundled into two groups that close like tongs.
+- Colour by crystals: Under the skin sit tiny crystals. Moving them closer together or further apart changes the colour they reflect.
+Nerve cells: We have no whole-brain count for this species.
+
+### Blue-tongued skink
+Moves by: Walking. Covered in: Scales. The scales are folds of thickened skin, not separate plates like a fish's. They keep water in, which is what let reptiles leave wet places. The old skin peels off in pieces.
+- Blue tongue: Shown suddenly to startle an attacker.
+- Live young: The mother keeps them inside until they can fend for themselves.
+Nerve cells: We have no whole-brain count for this species.
+
+### Slow worm
+Moves by: Slithering. Covered in: Smooth scales over bone. Small bony plates under the scales make it feel much stiffer than a snake.
+- Eyelids: It can blink. No snake can.
+- Tail that comes off: That is where the word fragilis in its Latin name comes from.
+- Hidden hips and shoulders: Small remains of both are still inside the body, though the legs are gone.
+Nerve cells: We have no whole-brain count for this species.
+
+### Tuatara
+Moves by: Walking. Covered in: Scales. The scales are folds of thickened skin, not separate plates like a fish's. They keep water in, which is what let reptiles leave wet places. The old skin peels off in pieces.
+- Two rows of upper teeth: The lower teeth slide into the groove between them. No other living reptile bites like this.
+- Third eye: Under the skin on top of the head, with a lens and a retina. It senses light and shade.
+Nerve cells: We have no whole-brain count for this species.
+
 ### Green sea turtle
 Moves by: Swimming with flippers. Covered in: Shell and scales. The shell is ribs and backbone fused with bone in the skin, covered by plates of keratin. It cannot climb out of it.
 - Salt glands behind the eyes: They drain extra sea salt as thick tears.
@@ -4115,6 +4173,856 @@ Moves by: Walking. Covered in: Hard, waxy shell. Chitin fibres set in hardened p
 - Germ-killing gland: Most ants carry a gland, found in no other animal, that oozes antibiotics over the body.
 - Trail glands: Scent laid on the ground tells the others where the food is.
 Nerve cells: About 250,000.  Counts come from only a few animals each, so treat them as rough.
+
+---
+
+## 547 animal families
+
+Page: https://personal-biologist.pages.dev/read/families/
+
+Family lines follow NCBI Taxonomy. Other experts split or join a few. Fish and animals without backbones are not in this list yet.
+
+### Mammals
+- Aardvark (Orycteropodidae): Tubulidentata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9816
+- African mole-rats (Bathyergidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Bathyergidae/
+- African palm civet (Nandiniidae): Carnivora, Feliformia https://animaldiversity.org/accounts/Nandiniidae/
+- Agoutis and acouchis (Dasyproctidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Dasyproctidae/
+- Amazon river dolphins (Iniidae): Artiodactyla, Cetacea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=197540
+- American spiny rats (Echimyidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Echimyidae/
+- Anomalures or scaly-tailed flying squirrels (Anomaluridae): Rodentia, Anomaluromorpha https://animaldiversity.org/accounts/Anomaluridae/
+- Anteaters (Myrmecophagidae): Pilosa, Vermilingua https://animaldiversity.org/accounts/Myrmecophagidae/
+- Aye-ayes (Daubentoniidae): Primates, Chiromyiformes https://animaldiversity.org/accounts/Daubentoniidae/
+- Baiji, the Yangtze river dolphin (Lipotidae): Artiodactyla, Cetacea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=119500
+- Bandicoots (Peramelidae): Peramelemorphia https://animaldiversity.org/accounts/Peramelidae/
+- Beaked whales (Ziphiidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Ziphiidae/
+- Bears (Ursidae): Carnivora, Caniformia https://animaldiversity.org/accounts/Ursidae/
+- Beavers (Castoridae): Rodentia, Castorimorpha https://animaldiversity.org/accounts/Castoridae/
+- Bent-winged or long-winged bats (Miniopteridae): Chiroptera, Yangochiroptera https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=981671
+- Blind mole-rats, bamboo rats and zokors (Spalacidae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Spalacidae/
+- Brushtail possums and cuscuses (Phalangeridae): Diprotodontia https://animaldiversity.org/accounts/Phalangeridae/
+- Bulldog bats (Noctilionidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Noctilionidae/
+- Camels (Camelidae): Artiodactyla, Tylopoda https://animaldiversity.org/accounts/Camelidae/
+- Cane rats (Thryonomyidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Thryonomyidae/
+- Capuchins, squirrel monkeys and marmosets (Cebidae): Primates, Simiiformes https://animaldiversity.org/accounts/Cebidae/
+- Capybaras (Hydrochaeridae): Rodentia, Hystricomorpha https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=10147
+- Caribbean island-shrews (Nesophontidae): Eulipotyphla. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2778086
+- Cats (Felidae): Carnivora, Feliformia https://animaldiversity.org/accounts/Felidae/
+- Cattle, antelopes, sheep and goats (Bovidae): Artiodactyla, Pecora https://animaldiversity.org/accounts/Bovidae/
+- Cavies (Caviidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Caviidae/
+- Chevrotains (Tragulidae): Artiodactyla, Tragulina https://animaldiversity.org/accounts/Tragulidae/
+- Chinchilla rats (Abrocomidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Abrocomidae/
+- Chinchillas (Chinchillidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Chinchillidae/
+- Civets and genets (Viverridae): Carnivora, Feliformia https://animaldiversity.org/accounts/Viverridae/
+- Colugos, or flying lemurs (Cynocephalidae): Dermoptera https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30657
+- Coypu, or nutria (Myocastoridae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Myocastoridae/
+- Dassie rat (Petromuridae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Petromuridae/
+- Deer (Cervidae): Artiodactyla, Pecora https://animaldiversity.org/accounts/Cervidae/
+- Degus and their relatives (Octodontidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Octodontidae/
+- Disk-winged bats (Thyropteridae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Thyropteridae/
+- Dogs, wolves and foxes (Canidae): Carnivora, Caniformia https://animaldiversity.org/accounts/Canidae/
+- Dormice (Gliridae): Rodentia, Sciuromorpha https://animaldiversity.org/accounts/Gliridae/
+- Dugong and Steller's sea cow (Dugongidae): Sirenia https://animaldiversity.org/accounts/Dugongidae/
+- Dwarf and mouse lemurs (Cheirogaleidae): Primates, Lemuriformes https://animaldiversity.org/accounts/Cheirogaleidae/
+- Echidnas (Tachyglossidae): Monotremata https://animaldiversity.org/accounts/Tachyglossidae/
+- Elephant shrews, or sengis (Macroscelididae): Macroscelidea https://animaldiversity.org/accounts/Macroscelididae/
+- Elephants (Elephantidae): Proboscidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9780
+- Fairy, giant and three-banded armadillos (Chlamyphoridae): Cingulata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1811493
+- False vampire bats (Megadermatidae): Chiroptera, Rhinolophoidea https://animaldiversity.org/accounts/Megadermatidae/
+- Feather-tailed possums (Acrobatidae): Diprotodontia https://animaldiversity.org/accounts/Acrobatidae/
+- Fossa and other Malagasy carnivores (Eupleridae): Carnivora, Feliformia https://animaldiversity.org/accounts/Eupleridae/
+- Free-tailed bats (Molossidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Molossidae/
+- Fruit bats and flying foxes (Pteropodidae): Chiroptera, Pteropodoidea https://animaldiversity.org/accounts/Pteropodidae/
+- Funnel-eared bats (Natalidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Natalidae/
+- Fur seals and sea lions (Otariidae): Carnivora, Caniformia https://animaldiversity.org/accounts/Otariidae/
+- Galagos (Galagidae): Primates, Lorisiformes https://animaldiversity.org/accounts/Galagidae/
+- Ghost-faced bats (Mormoopidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Mormoopidae/
+- Giant ground sloths (Megatheriidae): Pilosa, Folivora. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=136417
+- Giant hutias (Heptaxodontidae): Rodentia, Hystricomorpha. Died out https://animaldiversity.org/accounts/Heptaxodontidae/
+- Gibbons (Hylobatidae): Primates, Hominoidea https://animaldiversity.org/accounts/Hylobatidae/
+- Giraffes and okapi (Giraffidae): Artiodactyla, Pecora https://animaldiversity.org/accounts/Giraffidae/
+- Gliding and striped possums (Petauridae): Diprotodontia https://animaldiversity.org/accounts/Petauridae/
+- Golden moles (Chrysochloridae): Afrosoricida https://animaldiversity.org/accounts/Chrysochloridae/
+- Gomphotheres, early relatives of elephants (Gomphotheriidae): Proboscidea. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2885230
+- Great apes and humans (Hominidae): Primates, Hominoidea https://animaldiversity.org/accounts/Hominidae/
+- Grey whale (Eschrichtiidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Eschrichtiidae/
+- Gundis (Ctenodactylidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Ctenodactylidae/
+- Hedgehogs (Erinaceidae): Eulipotyphla https://animaldiversity.org/accounts/Erinaceidae/
+- Hippopotamuses (Hippopotamidae): Artiodactyla, Ancodonta https://animaldiversity.org/accounts/Hippopotamidae/
+- Hog-nosed bats (Craseonycteridae): Chiroptera, Rhinolophoidea https://animaldiversity.org/accounts/Craseonycteridae/
+- Hollow-faced bats (Nycteridae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Nycteridae/
+- Honey possums (Tarsipedidae): Diprotodontia https://animaldiversity.org/accounts/Tarsipedidae/
+- Horses, donkeys and zebras (Equidae): Perissodactyla https://animaldiversity.org/accounts/Equidae/
+- Horseshoe bats (Rhinolophidae): Chiroptera, Rhinolophoidea https://animaldiversity.org/accounts/Rhinolophidae/
+- Howler, spider and woolly monkeys (Atelidae): Primates, Simiiformes https://animaldiversity.org/accounts/Atelidae/
+- Hutias (Capromyidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Capromyidae/
+- Hyaenas (Hyaenidae): Carnivora, Feliformia https://animaldiversity.org/accounts/Hyaenidae/
+- Hyraxes (Procaviidae): Hyracoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9811
+- Indri, sifakas and woolly lemurs (Indriidae): Primates, Lemuriformes https://animaldiversity.org/accounts/Indriidae/
+- Jerboas (Dipodidae): Rodentia, Dipodoidea https://animaldiversity.org/accounts/Dipodidae/
+- Kangaroo rats and pocket mice (Heteromyidae): Rodentia, Castorimorpha https://animaldiversity.org/accounts/Heteromyidae/
+- Kangaroos and wallabies (Macropodidae): Diprotodontia https://animaldiversity.org/accounts/Macropodidae/
+- Kha-nyou, the Laotian rock rat (Laonastidae): Rodentia, Hystricomorpha https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=340178
+- Koalas (Phascolarctidae): Diprotodontia https://animaldiversity.org/accounts/Phascolarctidae/
+- La Plata dolphin (Pontoporiidae): Artiodactyla, Cetacea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=197539
+- Leaf-nosed bats (Phyllostomidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Phyllostomidae/
+- Lemurs (Lemuridae): Primates, Lemuriformes https://animaldiversity.org/accounts/Lemuridae/
+- Long-nosed armadillos (Dasypodidae): Cingulata https://animaldiversity.org/accounts/Dasypodidae/
+- Lorises (Lorisidae): Primates, Lorisiformes https://animaldiversity.org/accounts/Lorisidae/
+- Macrauchenias, long-necked hoofed mammals (Macraucheniidae): Litopterna. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1563125
+- Malagasy and pouched rats (Nesomyidae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Nesomyidae/
+- Manatees (Trichechidae): Sirenia https://animaldiversity.org/accounts/Trichechidae/
+- Marsupial moles (Notoryctidae): Notoryctemorphia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30662
+- Mastodons (Mammutidae): Proboscidea. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3478730
+- Moles and desmans (Talpidae): Eulipotyphla https://animaldiversity.org/accounts/Talpidae/
+- Mongooses (Herpestidae): Carnivora, Feliformia https://animaldiversity.org/accounts/Herpestidae/
+- Monito del monte (Microbiotheriidae): Microbiotheria https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30660
+- Mountain beaver (Aplodontiidae): Rodentia, Sciuromorpha https://animaldiversity.org/accounts/Aplodontiidae/
+- Mouse-like hamsters (Calomyscidae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Calomyscidae/
+- Mouse-tailed bats (Rhinopomatidae): Chiroptera, Rhinolophoidea https://animaldiversity.org/accounts/Rhinopomatidae/
+- Musk deer (Moschidae): Artiodactyla, Pecora https://animaldiversity.org/accounts/Moschidae/
+- Mylodont ground sloths (Mylodontidae): Pilosa, Folivora. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48781
+- Narwhal and beluga (Monodontidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Monodontidae/
+- New Guinean bandicoots (Peroryctidae): Peramelemorphia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38627
+- New World porcupines (Erethizontidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Erethizontidae/
+- New Zealand short-tailed bats (Mystacinidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Mystacinidae/
+- Night monkeys (Aotidae): Primates, Simiiformes https://animaldiversity.org/accounts/Aotidae/
+- Numbat (Myrmecobiidae): Dasyuromorphia https://animaldiversity.org/accounts/Myrmecobiidae/
+- Ocean dolphins, orcas and pilot whales (Delphinidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Delphinidae/
+- Old World leaf-nosed bats (Hipposideridae): Chiroptera, Rhinolophoidea https://animaldiversity.org/accounts/Hipposideridae/
+- Old World monkeys (Cercopithecidae): Primates, Cercopithecoidea https://animaldiversity.org/accounts/Cercopithecidae/
+- Old World porcupines (Hystricidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Hystricidae/
+- Old World rats, mice and gerbils (Muridae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Muridae/
+- Opossums (Didelphidae): Didelphimorphia https://animaldiversity.org/accounts/Didelphidae/
+- Pacarana (Dinomyidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Dinomyidae/
+- Pacas (Cuniculidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Cuniculidae/
+- Pangolins (Manidae): Pholidota https://animaldiversity.org/accounts/Manidae/
+- Peccaries (Tayassuidae): Artiodactyla, Suina https://animaldiversity.org/accounts/Tayassuidae/
+- Pigs (Suidae): Artiodactyla, Suina https://animaldiversity.org/accounts/Suidae/
+- Pikas (Ochotonidae): Lagomorpha https://animaldiversity.org/accounts/Ochotonidae/
+- Platypus (Ornithorhynchidae): Monotremata https://animaldiversity.org/accounts/Ornithorhynchidae/
+- Pocket gophers (Geomyidae): Rodentia, Castorimorpha https://animaldiversity.org/accounts/Geomyidae/
+- Porpoises (Phocoenidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Phocoenidae/
+- Pronghorn (Antilocapridae): Artiodactyla, Pecora https://animaldiversity.org/accounts/Antilocapridae/
+- Pygmy possums (Burramyidae): Diprotodontia https://animaldiversity.org/accounts/Burramyidae/
+- Pygmy right whale (Neobalaenidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Neobalaenidae/
+- Quolls, dunnarts and Tasmanian devil (Dasyuridae): Dasyuromorphia https://animaldiversity.org/accounts/Dasyuridae/
+- Rabbits and hares (Leporidae): Lagomorpha https://animaldiversity.org/accounts/Leporidae/
+- Raccoons, coatis and kinkajous (Procyonidae): Carnivora, Musteloidea https://animaldiversity.org/accounts/Procyonidae/
+- Rat-kangaroos (Potoroidae): Diprotodontia https://animaldiversity.org/accounts/Potoroidae/
+- Red panda (Ailuridae): Carnivora, Musteloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=379582
+- Rhinoceroses (Rhinocerotidae): Perissodactyla https://animaldiversity.org/accounts/Rhinocerotidae/
+- Right whales (Balaenidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Balaenidae/
+- Ring-tailed possums (Pseudocheiridae): Diprotodontia https://animaldiversity.org/accounts/Pseudocheiridae/
+- Rorquals (Balaenopteridae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Balaenopteridae/
+- Sac-winged, sheath-tailed, and ghost bats (Emballonuridae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Emballonuridae/
+- Shrew opossums (Caenolestidae): Paucituberculata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30659
+- Shrews (Soricidae): Eulipotyphla https://animaldiversity.org/accounts/Soricidae/
+- Silky anteaters (Cyclopedidae): Pilosa, Vermilingua https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=948954
+- Skunks (Mephitidae): Carnivora, Musteloidea https://animaldiversity.org/accounts/Mephitidae/
+- Sloth lemurs (Palaeopropithecidae): Primates, Lemuriformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1513476
+- Smoky bats (Furipteridae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Furipteridae/
+- Solenodons (Solenodontidae): Eulipotyphla https://animaldiversity.org/accounts/Solenodontidae/
+- South Asian river dolphins (Platanistidae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Platanistidae/
+- Sperm whales (Physeteridae): Artiodactyla, Cetacea https://animaldiversity.org/accounts/Physeteridae/
+- Spiny and pygmy dormice (Platacanthomyidae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Platacanthomyidae/
+- Sportive lemurs (Lepilemuridae): Primates, Lemuriformes https://animaldiversity.org/accounts/Lepilemuridae/
+- Springhares (Pedetidae): Rodentia, Anomaluromorpha https://animaldiversity.org/accounts/Pedetidae/
+- Squirrels, chipmunks and marmots (Sciuridae): Rodentia, Sciuromorpha https://animaldiversity.org/accounts/Sciuridae/
+- Sucker-footed bats (Myzopodidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Myzopodidae/
+- Tapirs (Tapiridae): Perissodactyla https://animaldiversity.org/accounts/Tapiridae/
+- Tarsiers (Tarsiidae): Primates, Tarsiiformes https://animaldiversity.org/accounts/Tarsiidae/
+- Tenrecs (Tenrecidae): Afrosoricida https://animaldiversity.org/accounts/Tenrecidae/
+- Three-fingered sloths (Bradypodidae): Pilosa, Folivora https://animaldiversity.org/accounts/Bradypodidae/
+- Thylacine, or Tasmanian tiger (Thylacinidae): Dasyuromorphia. Died out https://animaldiversity.org/accounts/Thylacinidae/
+- Titis, sakis and uakaris (Pitheciidae): Primates, Simiiformes https://animaldiversity.org/accounts/Pitheciidae/
+- Toxodonts, heavy hoofed mammals (Toxodontidae): Notoungulata. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1563123
+- Tree shrews (Tupaiidae): Scandentia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9393
+- Trident bats (Rhinonycteridae): Chiroptera, Rhinolophoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1677019
+- True seals (Phocidae): Carnivora, Caniformia https://animaldiversity.org/accounts/Phocidae/
+- Tuco-tucos (Ctenomyidae): Rodentia, Hystricomorpha https://animaldiversity.org/accounts/Ctenomyidae/
+- Two-toed sloths (Megalonychidae): Pilosa, Folivora https://animaldiversity.org/accounts/Megalonychidae/
+- Vesper bats (Vespertilionidae): Chiroptera, Yangochiroptera https://animaldiversity.org/accounts/Vespertilionidae/
+- Voles, lemmings, hamsters and New World rats (Cricetidae): Rodentia, Myomorpha https://animaldiversity.org/accounts/Cricetidae/
+- Walruses (Odobenidae): Carnivora, Caniformia https://animaldiversity.org/accounts/Odobenidae/
+- Weasels, badgers, otters and martens (Mustelidae): Carnivora, Musteloidea https://animaldiversity.org/accounts/Mustelidae/
+- Wing-gland bats (Cistugidae): Chiroptera, Yangochiroptera https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3136025
+- Wombats (Vombatidae): Diprotodontia https://animaldiversity.org/accounts/Vombatidae/
+
+### Birds
+- Accentors (Prunellidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3042242
+- Adzebills (Aptornithidae): Gruiformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54364
+- African and New World parrots (Psittacidae): Psittaciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9224
+- African barbets (Lybiidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=91768
+- Albatrosses (Diomedeidae): Procellariiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37067
+- American cuckoos (Coccyzidae): Cuculiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33599
+- Anhingas (Anhingidae): Suliformes https://animaldiversity.org/accounts/Anhingidae/
+- Anis (Crotophagidae): Cuculiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33596
+- Antbirds (Thamnophilidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=81887
+- Antpittas (Grallariidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3151082
+- Antthrushes (Formicariidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=81882
+- Asian barbets (Megalaimidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=91771
+- Asian frogmouths (Batrachostomatidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48280
+- Asities (Philepittidae): Passeriformes https://animaldiversity.org/accounts/Philepittidae/
+- Auks, puffins and guillemots (Alcidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=28683
+- Australasian robins (Petroicidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38563
+- Australasian treecreepers (Climacteridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=47693
+- Australian choughs (Corcoracidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9143
+- Australo-Papuan babblers (Pomatostomidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2821479
+- Avocets and stilts (Recurvirostridae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=425629
+- Babblers (Timaliidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9173
+- Barn owls (Tytonidae): Strigiformes https://animaldiversity.org/accounts/Tytonidae/
+- Bee-eaters (Meropidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57386
+- Berrypeckers and longbills (Melanocharitidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=175122
+- Birds-of-paradise (Paradisaeidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9149
+- Bowerbirds (Ptilonorhynchidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9164
+- Bristlebirds (Dasyornithidae): Passeriformes, Meliphagoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1931078
+- Broadbills (Eurylaimidae): Passeriformes https://animaldiversity.org/accounts/Eurylaimidae/
+- Bulbuls (Pycnonotidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36294
+- Bush warblers (Cettiidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1592216
+- Bushshrikes (Malaconotidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=85067
+- Bustards (Otididae): Otidiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54375
+- Buttonquails (Turnicidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9246
+- Cardinals and grosbeaks (Cardinalidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2969676
+- Cassowaries (Casuariidae): Casuariiformes https://animaldiversity.org/accounts/Casuariidae/
+- Cisticolas (Cisticolidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=81890
+- Cockatoos (Cacatuidae): Psittaciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=35549
+- Cormorants and shags (Phalacrocoracidae): Suliformes https://animaldiversity.org/accounts/Phalacrocoracidae/
+- Cotingas (Cotingidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9127
+- Coucals (Centropidae): Cuculiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57382
+- Crab-plover (Dromadidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=458188
+- Cranes (Gruidae): Gruiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9109
+- Crombecs and African warblers (Macrosphenidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3151083
+- Crows, ravens, jays and magpies (Corvidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=28725
+- Cuckoo-roller (Leptosomidae): Leptosomiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=188342
+- Cuckoos (Cuculidae): Cuculiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8941
+- Cuckooshrikes (Campephagidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=880551
+- Curassows, guans and chachalacas (Cracidae): Galliformes https://animaldiversity.org/accounts/Cracidae/
+- Dippers (Cinclidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=127873
+- Dodo and solitaire (Raphidae): Columbiformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=187131
+- Drongos (Dicruridae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=175027
+- Ducks, geese and swans (Anatidae): Anseriformes https://animaldiversity.org/accounts/Anatidae/
+- Eared nightjars (Eurostopodidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48158
+- Elephant birds (Aepyornithidae): Struthioniformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=147492
+- Emus (Dromaiidae): Casuariiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8788
+- Fairy flycatchers (Stenostiridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=528170
+- Fairy-bluebirds (Irenidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=175115
+- Fairywrens (Maluridae): Passeriformes, Meliphagoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=55805
+- Falcons and caracaras (Falconidae): Falconiformes https://animaldiversity.org/accounts/Falconidae/
+- Fantails (Rhipiduridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1730093
+- Finches (Fringillidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9133
+- Flamingos (Phoenicopteridae): Phoenicopteriformes https://animaldiversity.org/accounts/Phoenicopteridae/
+- Flowerpeckers (Dicaeidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=667167
+- Frigatebirds (Fregatidae): Suliformes https://animaldiversity.org/accounts/Fregatidae/
+- Frogmouths (Podargidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8903
+- Gannets and boobies (Sulidae): Suliformes https://animaldiversity.org/accounts/Sulidae/
+- Giant moas (Dinornithidae): Dinornithiformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8816
+- Gnateaters (Conopophagidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=123372
+- Grassbirds and grasshopper warblers (Locustellidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2116660
+- Grebes (Podicipedidae): Podicipediformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30448
+- Ground Babblers (Pellorneidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1743389
+- Ground cuckoos and roadrunners (Neomorphidae): Cuculiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=78204
+- Ground hornbills (Bucorvidae): Bucerotiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=153640
+- Ground rollers (Brachypteraciidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=135163
+- Guineafowl (Numididae): Galliformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8990
+- Gulls and terns (Laridae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8910
+- Hamerkop (Scopidae): Pelecaniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33579
+- Hawaiian honeyeaters (Mohoidae): Passeriformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=600333
+- Hawks, eagles and Old World vultures (Accipitridae): Accipitriformes https://animaldiversity.org/accounts/Accipitridae/
+- Helmetshrikes (Prionopidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=461254
+- Herons, egrets and bitterns (Ardeidae): Pelecaniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8899
+- Hoatzins (Opisthocomidae): Opisthocomiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30417
+- Honeyeaters (Meliphagidae): Passeriformes, Meliphagoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9146
+- Honeyguides (Indicatoridae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=189527
+- Hoopoes (Upupidae): Bucerotiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57390
+- Hornbills (Bucerotidae): Bucerotiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57380
+- Hummingbirds (Trochilidae): Apodiformes https://animaldiversity.org/accounts/Trochilidae/
+- Hyliotas (Hyliotidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2696573
+- Hypocolius (Hypocolidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=583364
+- Ibises and spoonbills (Threskiornithidae): Pelecaniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33574
+- Indigobirds and whydahs (Viduidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3502743
+- Ioras (Aegithinidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1763887
+- Jacamars (Galbulidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=118185
+- Jacanas (Jacanidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54504
+- Kagu (Rhynochetidae): Eurypygiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54384
+- Kingfishers (Alcedinidae): Coraciiformes https://animaldiversity.org/accounts/Alcedinidae/
+- Kinglets and goldcrests (Regulidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2927774
+- Kiwis (Apterygidae): Apterygiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8820
+- Larks (Alaudidae): Passeriformes, Sylvioidea https://animaldiversity.org/accounts/Alaudidae/
+- Laughingthrushes (Leiothrichidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1673678
+- Leaf warblers (Phylloscopidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1607688
+- Lesser moas (Emeidae): Dinornithiformes. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8809
+- Limpkins (Aramidae): Gruiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54354
+- Logrunners (Orthonychidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38395
+- Long-tailed Tits, Bushtits (Aegithalidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=73325
+- Longspurs and snow buntings (Calcariidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3151081
+- Loons (Gaviidae): Gaviiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30412
+- Lyrebirds (Menuridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=47690
+- Magpie goose (Anseranatidae): Anseriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=45650
+- Malagasy warblers (Bernieridae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1743362
+- Manakins (Pipridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=114313
+- Megapodes, or mound-builders (Megapodiidae): Galliformes https://animaldiversity.org/accounts/Megapodiidae/
+- Melampittas (Melampittidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3151084
+- Mesites (Mesitornithidae): Mesitornithiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54372
+- Mockingbirds and thrashers (Mimidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=55417
+- Monarch flycatchers (Monarchidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=461250
+- Motmots (Momotidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57387
+- Mousebirds (Coliidae): Coliiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57385
+- New World blackbirds, orioles and allies (Icteridae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=164646
+- New World quails (Odontophoridae): Galliformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=224313
+- New World sparrows (Passerellidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1729112
+- New World vultures (Cathartidae): Accipitriformes https://animaldiversity.org/accounts/Cathartidae/
+- New World warblers (Parulidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=400782
+- New Zealand wattlebirds (Callaeidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=192205
+- New Zealand wrens (Acanthisittidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=38633
+- Nightjars (Caprimulgidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48283
+- Nuthatches (Sittidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=50247
+- Oilbird (Steatornithidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48433
+- Old World flycatchers (Muscicapidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36291
+- Old World parrots (Psittaculidae): Psittaciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1545690
+- Old World warblers (Sylviidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36270
+- Ospreys (Pandionidae): Accipitriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56260
+- Ostriches (Struthionidae): Struthioniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8799
+- Ovenbirds (Furnariidae): Passeriformes https://animaldiversity.org/accounts/Furnariidae/
+- Owlet-nightjars (Aegothelidae): Caprimulgiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48275
+- Oystercatchers (Haematopodidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37576
+- Painted berrypeckers (Paramythiidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=254572
+- Painted-snipes (Rostratulidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=118791
+- Pardalotes (Pardalotidae): Passeriformes, Meliphagoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=27580
+- Pelicans (Pelecanidae): Pelecaniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30444
+- Penguins (Spheniscidae): Sphenisciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9231
+- Pheasants, partridges, chickens and turkeys (Phasianidae): Galliformes https://animaldiversity.org/accounts/Phasianidae/
+- Pigeons and doves (Columbidae): Columbiformes https://animaldiversity.org/accounts/Columbidae/
+- Pittas (Pittidae): Passeriformes https://animaldiversity.org/accounts/Pittidae/
+- Plains-wanderer (Pedionomidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227190
+- Plovers and lapwings (Charadriidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8907
+- Potoos (Nyctibiidae): Nyctibiiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=48423
+- Pratincoles and coursers (Glareolidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43314
+- Puffbirds (Bucconidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=135166
+- Quail-thrushes and jewel-babblers (Cinclosomatidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=254655
+- Rails, coots and moorhens (Rallidae): Gruiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9119
+- Reed warblers (Acrocephalidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2821132
+- Rhabdornises (Rhabdornithidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=237436
+- Rheas (Rheidae): Rheiformes https://animaldiversity.org/accounts/Rheidae/
+- Rockfowl (Picathartidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=175129
+- Rollers (Coraciidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56290
+- Sandgrouse (Pteroclidae): Pterocliformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56295
+- Sandpipers and snipes (Scolopacidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8917
+- Scimitarbills (Rhinopomastidae): Bucerotiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=113113
+- Screamers (Anhimidae): Anseriformes https://animaldiversity.org/accounts/Anhimidae/
+- Secretarybird (Sagittariidae): Accipitriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56256
+- Seedsnipes (Thinocoridae): Ciconiiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=161740
+- Seriemas (Cariamidae): Cariamiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54378
+- Shearwaters and petrels (Procellariidae): Procellariiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30451
+- Sheathbills (Chionidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227180
+- Shoebill (Balaenicipitidae): Pelecaniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=33582
+- Shrikes (Laniidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9193
+- Silky-flycatchers (Ptiliogonatidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3151085
+- Skuas (Stercorariidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54049
+- Sparrows (Passeridae): Passeriformes, Passeroidea https://animaldiversity.org/accounts/Passeridae/
+- Spotted elachura (Elachuridae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2821308
+- Starlings (Sturnidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9170
+- Stitchbird, or hihi (Notiomystidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2905228
+- Storks (Ciconiidae): Ciconiiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8926
+- Streaked scrub warbler (Scotocercidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2614682
+- Sunbirds (Nectariniidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=135425
+- Sunbitterns (Eurypygidae): Eurypygiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54381
+- Sungrebes (Heliornithidae): Gruiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54367
+- Swallows (Hirundinidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43148
+- Swifts (Apodidae): Apodiformes https://animaldiversity.org/accounts/Apodidae/
+- Tanagers (Thraupidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=400783
+- Tapaculos (Rhinocryptidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9167
+- Thick-knees (Burhinidae): Charadriiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=85103
+- Thornbills and gerygones (Acanthizidae): Passeriformes, Meliphagoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=626425
+- Thrushes (Turdidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9183
+- Tinamous (Tinamidae): Tinamiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8803
+- Titmice (Paridae): Passeriformes https://animaldiversity.org/accounts/Paridae/
+- Todies (Todidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57388
+- Toucans (Ramphastidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57381
+- Treecreepers (Certhiidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=66704
+- Trogons and quetzals (Trogonidae): Trogoniformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56309
+- Tropicbirds (Phaethontidae): Phaethontiformes https://animaldiversity.org/accounts/Phaethontidae/
+- True owls (Strigidae): Strigiformes https://animaldiversity.org/accounts/Strigidae/
+- Trumpeters (Psophiidae): Gruiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=54357
+- Turacos (Musophagidae): Musophagiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=56302
+- Tyrant flycatchers (Tyrannidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=28728
+- Vangas (Vangidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=461249
+- Vireos (Vireonidae): Passeriformes, Corvoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=28731
+- Wagtails, pipits and longclaws (Motacillidae): Passeriformes, Passeroidea https://animaldiversity.org/accounts/Motacillidae/
+- Water kingfishers (Cerylidae): Coraciiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=57383
+- Waxbills and estrildid finches (Estrildidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=37611
+- Waxwings (Bombycillidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=125295
+- Weavers (Ploceidae): Passeriformes, Passeroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1002748
+- White-eyes (Zosteropidae): Passeriformes, Sylvioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=36297
+- Wood hoopoes (Phoeniculidae): Bucerotiformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=113098
+- Woodcreepers (Dendrocolaptidae): Passeriformes https://animaldiversity.org/accounts/Dendrocolaptidae/
+- Woodpeckers (Picidae): Piciformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=9220
+- Woodswallows and butcherbirds (Artamidae): Passeriformes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2169681
+
+### Lizards, snakes and the tuatara
+- African house snakes and relatives (Lamprophiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1419188
+- African water snakes (Grayiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1419189
+- Agamas and dragon lizards (Agamidae): Squamata, Iguania https://animaldiversity.org/accounts/Agamidae/
+- American legless lizards (Anniellidae): Squamata, Anguimorpha https://animaldiversity.org/accounts/Anniellidae/
+- American pipe snake (Aniliidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=51842
+- Anoles (Anolidae): Squamata, Iguania https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843548
+- Asian Pipe Snakes (Cylindrophiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=305692
+- Australasian geckos, such as the crested gecko (Diplodactylidae): Squamata, Pygopoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=311552
+- Australian leaf-tailed and knob-tailed geckos (Carphodactylidae): Squamata, Pygopoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329928
+- Basilisks and casquehead lizards (Corytophanidae): Squamata, Iguania https://animaldiversity.org/accounts/Corytophanidae/
+- Blind skinks (Dibamidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=261508
+- Blind snakes (Typhlopidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34978
+- Burrowing asps (Atractaspididae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8598
+- Bush anoles (Polychrotidae): Squamata, Iguania https://animaldiversity.org/accounts/Polychrotidae/
+- Calabar burrowing boa (Calabariidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843543
+- Chameleons (Chamaeleonidae): Squamata, Iguania https://animaldiversity.org/accounts/Chamaeleonidae/
+- Chinese crocodile lizard (Shinisauridae): Squamata, Anguimorpha https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=102263
+- Cobras, mambas, coral snakes and sea snakes (Elapidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8602
+- Collared and leopard lizards (Crotaphytidae): Squamata, Iguania https://animaldiversity.org/accounts/Crotaphytidae/
+- Colubrid snakes (Colubridae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8578
+- Cuban worm lizards (Cadeidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329973
+- Curly-tailed lizards (Leiocephalidae): Squamata, Iguania https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3839230
+- Dipsadine snakes, such as hognoses (Dipsadidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1390229
+- Dwarf Boas (Tropidophiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39698
+- Dwarf boas of Central America (Ungaliophiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843547
+- Dwarf pipe snakes (Anomochilidae): Squamata, Snakes https://animaldiversity.org/accounts/Anomochilidae/
+- Earless Monitor Lizard (Lanthanotidae): Squamata, Varanoidea https://animaldiversity.org/accounts/Lanthanotidae/
+- Eyelid geckos, such as the leopard gecko (Eublepharidae): Squamata, Gekkota https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329930
+- False cobras (Pseudoxenodontidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=186564
+- File snakes (Acrochordidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=42164
+- Flap-footed lizards (Pygopodidae): Squamata, Pygopoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52170
+- Florida worm lizard (Rhineuridae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329913
+- Galliwasps (Diploglossidae): Squamata, Anguimorpha https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2024737
+- Geckos (Gekkonidae): Squamata, Gekkota https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8561
+- Gila monster and beaded lizards (Helodermatidae): Squamata, Anguimorpha https://animaldiversity.org/accounts/Helodermatidae/
+- Girdled lizards (Cordylidae): Squamata, Cordyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52173
+- Horned and spiny lizards (Phrynosomatidae): Squamata, Iguania https://animaldiversity.org/accounts/Phrynosomatidae/
+- Iguanas (Iguanidae): Squamata, Iguania https://animaldiversity.org/accounts/Iguanidae/
+- Indo-Malayan blind snakes (Gerrhopilidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1543338
+- Knob-scaled lizards (Xenosauridae): Squamata, Anguimorpha https://animaldiversity.org/accounts/Xenosauridae/
+- Lava lizards and Neotropical ground lizards (Tropiduridae): Squamata, Iguania https://animaldiversity.org/accounts/Tropiduridae/
+- Leaf-toed geckos (Phyllodactylidae): Squamata, Gekkota https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=660274
+- Leiosaurid lizards (Leiosauridae): Squamata, Iguania https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2024744
+- Malagasy boas (Sanziniidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843546
+- Many-toothed snakes (Sibynophiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1331680
+- Mediterranean worm lizards (Blanidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329974
+- Mexican Burrowing Python (Loxocemidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39076
+- Micrelapid snakes (Micrelapidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843550
+- Mock vipers (Psammodynastidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843551
+- Mole snakes (Pseudaspididae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3839233
+- Monitor lizards (Varanidae): Squamata, Varanoidea https://animaldiversity.org/accounts/Varanidae/
+- Mud snakes (Homalopsidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=184169
+- Night lizards (Xantusiidae): Squamata, Scinciformata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8536
+- Odd-scaled snakes (Xenodermidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=186592
+- Pacific boas (Candoiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843544
+- Philippine ground snakes (Cyclocoridae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=2811533
+- Plated lizards (Gerrhosauridae): Squamata, Cordyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=126620
+- Primitive Blind Snakes (Anomalepididae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=42186
+- Reed snakes (Calamariidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=186544
+- Round Island boas (Bolyeriidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1542756
+- Rubber and rosy boas (Charinaidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843545
+- Sand boas (Erycidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=196245
+- Shade lizards (Alopoglossidae): Squamata, Teiioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3843549
+- Shield-tailed snakes (Uropeltidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=39699
+- Shorthead Worm Lizards (Trogonophidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=94418
+- Shovel-snout snakes (Prosymnidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3839232
+- Skinks (Scincidae): Squamata, Scinciformata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=66056
+- Slender blind snakes (Leptotyphlopidae): Squamata, Snakes https://animaldiversity.org/accounts/Leptotyphlopidae/
+- Slow worms, glass and alligator lizards (Anguidae): Squamata, Anguimorpha https://animaldiversity.org/accounts/Anguidae/
+- Slug Snakes (Pareidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=173536
+- Spectacled lizards (Gymnophthalmidae): Squamata, Teiioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=88861
+- Sphaero geckos (Sphaerodactylidae): Squamata, Gekkota https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1329929
+- Spine-jawed snakes (Xenophidiidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3839231
+- Sunbeam Snakes (Xenopeltidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=196251
+- True boas (Boidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8572
+- True pythons (Pythonidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34984
+- Tuatara (Sphenodontidae): Sphenodontia https://animaldiversity.org/accounts/Sphenodontidae/
+- Two-legged Worm Lizards (Bipedidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=52186
+- Vipers and rattlesnakes (Viperidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8689
+- Wall lizards (Lacertidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8522
+- Water, grass and garter snakes (Natricidae): Squamata, Snakes https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=169862
+- Whiptails and tegus (Teiidae): Squamata, Teiioidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8530
+- Wood lizards and clubtails (Hoplocercidae): Squamata, Iguania https://animaldiversity.org/accounts/Hoplocercidae/
+- Worm lizards (Amphisbaenidae): Squamata https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=227089
+
+### Turtles
+- African side-necked turtles (Pelomedusidae): Testudines, Pleurodira https://animaldiversity.org/accounts/Pelomedusidae/
+- American mud and musk turtles (Kinosternidae): Testudines, Chelydroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=34912
+- Asian river, leaf and box turtles (Geoemydidae): Testudines, Testudinoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=328320
+- Big-headed turtle (Platysternidae): Testudines https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1579279
+- Central American river turtle (Dermatemydidae): Testudines, Chelydroidea https://animaldiversity.org/accounts/Dermatemydidae/
+- Leatherback turtle (Dermochelyidae): Testudines, Chelonioidea https://animaldiversity.org/accounts/Dermochelyidae/
+- Pig-nosed turtle (Carettochelyidae): Testudines, Trionychia https://animaldiversity.org/accounts/Carettochelyidae/
+- Pond turtles, box turtles and sliders (Emydidae): Testudines, Testudinoidea https://animaldiversity.org/accounts/Emydidae/
+- Sea turtles (Cheloniidae): Testudines, Chelonioidea https://animaldiversity.org/accounts/Cheloniidae/
+- Snake-necked turtles (Chelidae): Testudines, Pleurodira https://animaldiversity.org/accounts/Chelidae/
+- Snapping turtles (Chelydridae): Testudines, Chelydroidea https://animaldiversity.org/accounts/Chelydridae/
+- Soft-shelled turtles (Trionychidae): Testudines, Trionychia https://animaldiversity.org/accounts/Trionychidae/
+- South American and Malagasy river turtles (Podocnemididae): Testudines, Pleurodira https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=329146
+- Tortoises (Testudinidae): Testudines, Testudinoidea https://animaldiversity.org/accounts/Testudinidae/
+
+### Crocodiles and alligators
+- Alligators and caimans (Alligatoridae): Crocodylia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1294636
+- Crocodiles (Crocodylidae): Crocodylia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8493
+- Gharials (Gavialidae): Crocodylia https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1294635
+
+### Frogs, salamanders and caecilians
+- African bullfrogs and river frogs (Pyxicephalidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685130
+- African caecilians (Herpelidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1277736
+- African caecilians (Scolecomorphidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30378
+- African rain frogs (Brevicipitidae): Anura, Microhyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=165821
+- African reed frogs (Hyperoliidae): Anura, Microhyloidea https://animaldiversity.org/accounts/Hyperoliidae/
+- African water frogs (Petropedetidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=110124
+- Amphiumas (Amphiumidae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Amphiumidae/
+- Andean and Amazonian land frogs (Strabomantidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=611790
+- Aquatic caecilians (Typhlonectidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8454
+- Asian horned toads and litter frogs (Megophryidae): Anura, Pelobatoidea https://animaldiversity.org/accounts/Megophryidae/
+- Asian salamanders (Hynobiidae): Caudata, Cryptobranchoidea https://animaldiversity.org/accounts/Hynobiidae/
+- Asiatic tailed caecilians (Ichthyophiidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8451
+- Australian ground frogs (Limnodynastidae): Anura, Myobatrachoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=218469
+- Australian toadlets (Myobatrachidae): Anura, Myobatrachoidea https://animaldiversity.org/accounts/Myobatrachidae/
+- Australian tree frogs (Pelodryadidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=192733
+- Clawed frogs and Surinam toads (Pipidae): Anura, Pipoidea https://animaldiversity.org/accounts/Pipidae/
+- Cryptic poison frogs and rocket frogs (Aromobatidae): Anura https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3402667
+- Cycloramphid frogs (Cycloramphidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613061
+- Darwin's frogs (Rhinodermatidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1302426
+- Dermophiid caecilians (Dermophiidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=264006
+- Ditch and foam-nest frogs (Leptodactylidae): Anura, Hyloidea https://animaldiversity.org/accounts/Leptodactylidae/
+- European spadefoot toads (Pelobatidae): Anura, Pelobatoidea https://animaldiversity.org/accounts/Pelobatidae/
+- Fire-bellied toads (Bombinatoridae): Anura https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30312
+- Fleshbelly and robber frogs (Craugastoridae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613037
+- Fork-tongued frogs (Dicroglossidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685122
+- Gastric-brooding frogs (Rheobatrachidae): Anura, Hyloidea. Died out https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=326983
+- Ghost frogs (Heleophrynidae): Anura, Hyloidea https://animaldiversity.org/accounts/Heleophrynidae/
+- Giant salamanders and hellbender (Cryptobranchidae): Caudata, Cryptobranchoidea https://animaldiversity.org/accounts/Cryptobranchidae/
+- Glass frogs (Centrolenidae): Anura, Hyloidea https://animaldiversity.org/accounts/Centrolenidae/
+- Grass and ridged frogs (Ptychadenidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685128
+- Ground and wrinkled frogs (Ceratobatrachidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685120
+- Helmeted water toad and relatives (Calyptocephalellidae): Anura, Myobatrachoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613086
+- Horned frogs (Ceratophryidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613053
+- Indian burrowing caecilians (Chikilidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1277729
+- Indian dancing frogs (Micrixalidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685124
+- Indian Frogs (Ranixalidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685171
+- Indo-African caecilians (Indotyphlidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1277735
+- Lungless salamanders (Plethodontidae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Plethodontidae/
+- Mantellas and Malagasy frogs (Mantellidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43512
+- Marsupial frogs (Hemiphractidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=192735
+- Mexican burrowing toad (Rhinophrynidae): Anura, Pipoidea https://animaldiversity.org/accounts/Rhinophrynidae/
+- Midwife and painted frogs (Alytidae): Anura https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8343
+- Mole salamanders and axolotl (Ambystomatidae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Ambystomatidae/
+- Mudpuppies and olm (Proteidae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Proteidae/
+- Narrow-mouthed frogs (Microhylidae): Anura, Microhyloidea https://animaldiversity.org/accounts/Microhylidae/
+- Neblina frog (Neblinaphrynidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=3149202
+- Neotropical tailed caecilians (Rhinatrematidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30380
+- New Zealand frogs (Leiopelmatidae): Anura https://animaldiversity.org/accounts/Leiopelmatidae/
+- Newts and true salamanders (Salamandridae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Salamandridae/
+- Night frogs (Nyctibatrachidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685125
+- Old World tree frogs (Rhacophoridae): Anura, Ranoidea https://animaldiversity.org/accounts/Rhacophoridae/
+- Olympic salamanders (Rhyacotritonidae): Caudata, Salamandroidea https://animaldiversity.org/accounts/Rhyacotritonidae/
+- Pacific giant salamanders (Dicamptodontidae): Caudata, Salamandroidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=43475
+- Parsley frogs (Pelodytidae): Anura, Pelobatoidea https://animaldiversity.org/accounts/Pelodytidae/
+- Poison dart frogs (Dendrobatidae): Anura, Hyloidea https://animaldiversity.org/accounts/Dendrobatidae/
+- Puddle frogs (Phrynobatrachidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=685134
+- Purple Frog (Nasikabatrachidae): Anura, Sooglossoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=251752
+- Rain and coqui frogs (Eleutherodactylidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613034
+- Saddleback toads (Brachycephalidae): Anura, Hyloidea https://animaldiversity.org/accounts/Brachycephalidae/
+- Seychelles frogs (Sooglossidae): Anura, Sooglossoidea https://animaldiversity.org/accounts/Sooglossidae/
+- Shovelnose Frogs (Hemisotidae): Anura, Microhyloidea https://animaldiversity.org/accounts/Hemisotidae/
+- Sirens (Sirenidae): Caudata, Sirenoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8339
+- South American caecilians (Siphonopidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1277737
+- South American torrent frogs (Hylodidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613072
+- Spiny-chest frogs (Alsodidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613062
+- Squeakers and hairy frog (Arthroleptidae): Anura, Microhyloidea https://animaldiversity.org/accounts/Arthroleptidae/
+- Tailed frogs (Ascaphidae): Anura https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=30311
+- Torrent frogs of West Africa (Odontobatrachidae): Anura, Ranoidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=1481140
+- Tree frogs (Hylidae): Anura, Hyloidea https://animaldiversity.org/accounts/Hylidae/
+- True caecilians (Caeciliidae): Gymnophiona https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=8446
+- True frogs (Ranidae): Anura, Ranoidea https://animaldiversity.org/accounts/Ranidae/
+- True toads (Bufonidae): Anura, Hyloidea https://animaldiversity.org/accounts/Bufonidae/
+- Tukeit Hill frogs (Allophrynidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=159188
+- Wood frogs of Patagonia (Batrachylidae): Anura, Hyloidea https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=613056
+
+---
+
+## What a behaviour changes
+
+Page: https://personal-biologist.pages.dev/read/behaviours/
+
+Behaviour leaves few marks on a body. These notes say what would change in daily life, and what it could lead to.
+
+### Active teaching
+Adults change what they do when a pupil is near: they slow down, bring half-dead prey, or wait until the young one has caught up.
+- Gains: Young learn dangerous skills without dying of them
+- Gains: Hard foods open up, because the trick no longer has to be found again by each animal
+- Costs: The teacher eats less while it teaches
+- Costs: Pays only if the young stay with adults long enough
+What it needs: Adults and young that spend time together, and a skill that is hard to pick up alone.
+- Meerkats give small pups dead scorpions, then live ones with the sting removed, then whole ones.
+- Rock ants lead a nestmate to food and wait at every turn until it has caught up.
+- Pied babblers teach chicks that one call means food.
+- Thornton and McAuliffe 2006 https://pubmed.ncbi.nlm.nih.gov/16840701/
+
+### Culture and teaching
+Groups of the same species do things differently, because each copies its own elders.
+- Gains: A good idea spreads in weeks, not in thousands of years
+- Gains: The group can live through conditions no single member has seen
+- Costs: Bad habits spread as well
+- Costs: If the old ones die, the knowledge goes with them
+What it needs: Long lives, overlapping generations and close attention to what others do.
+- Some orca families hunt seals by making waves together. Others eat only fish.
+- Chimpanzee groups differ in which tools they use, even where the same materials lie around.
+
+### Complex language
+It can speak about things that are not there: yesterday, a far valley, a plan.
+- Gains: Groups agree on a plan before they act
+- Gains: What one learns, all can know
+- Costs: Needs a big brain, a long childhood and fine control of breath or gesture
+- Costs: Lies become possible
+What it needs: A group worth talking to, and years to learn in.
+- Only people are known to have the whole thing.
+- Songbirds, parrots, whales, bats and elephants learn sounds from each other, which is one of its parts.
+
+### Tool use
+Part of each day goes into finding, shaping and carrying objects.
+- Gains: Food behind shells, bark and thorns comes within reach
+- Gains: The body can stay general while the tool does the special job
+- Costs: Slow to learn: young chimpanzees need years to crack nuts well
+- Costs: Hands, beak or mouth are busy
+What it needs: Something that can grip, and food that is worth the trouble.
+- New Caledonian crows cut hooks from twigs and leaves.
+- Sea otters break shells on stones.
+- Veined octopuses carry coconut shells to hide in.
+
+### Pack hunting
+They hunt together: some chase, some cut off the escape, and all of them eat.
+- Gains: Prey much bigger than any one hunter
+- Gains: Kills are easier to hold against thieves
+- Costs: Food is shared, so each one may get less
+- Costs: Disease passes quickly through a pack
+What it needs: Animals that already live together and can read each other.
+- Wolves bring down elk and bison.
+- Harris's hawks take turns to flush rabbits.
+- African wild dogs share even with those that stayed at the den.
+
+### Alarm calls
+Whoever sees danger first calls, and the rest run, freeze or look up.
+- Gains: Everyone can feed with their head down for longer
+- Gains: Different calls can name different dangers
+- Costs: The caller draws attention to itself
+- Costs: False alarms cost feeding time
+What it needs: Neighbours who listen, usually relatives.
+- Vervet monkeys use different calls for leopards, eagles and snakes.
+- Prairie dogs and meerkats post lookouts.
+
+### Cooperative breeding
+Grown animals stay at home and help raise young that are not their own.
+- Gains: Someone is always guarding and feeding the young
+- Gains: The breeding pair can start the next litter sooner
+- Costs: Helpers give up breeding, for a while or for good
+- Costs: Works best when helpers are related to the young
+What it needs: Family groups, and few free places to move out to.
+- Meerkats, wolves, long-tailed tits and naked mole-rats all do it.
+
+### Long childhood
+The young stay small and learn for years before they fend for themselves.
+- Gains: Time to learn skills that instinct can't supply
+- Gains: The brain goes on growing and wiring after birth
+- Costs: Each mother raises far fewer young, so losses are made up slowly
+- Costs: Orphans usually die
+What it needs: Safe adults that live long, and something worth learning.
+- Orangutan mothers keep a young one for six to eight years.
+- Young New Caledonian crows need about a year to master their tools.
+
+### Large brain
+It solves more problems by thinking and fewer by instinct.
+- Gains: Can handle food, places and rivals it has never met
+- Costs: Brain tissue is among the most expensive in the body
+- Costs: Slower growth and fewer young
+What it needs: Rich food and a reason to be clever.
+- In people the brain is about 2% of the weight and uses about 20% of the resting energy.
+
+### Tactical deception
+It hides food where rivals can't see, or acts as if there is nothing to find.
+- Gains: Keeps more of what it finds
+- Costs: Being caught out can cost friends
+What it needs: Rivals that watch each other.
+- Ravens and scrub jays move their stores when another bird has been watching.
+
+### Group decisions
+The group moves or settles only once enough members agree.
+- Gains: Many poor guesses add up to one good one
+- Gains: One mistaken animal can't lead all of them off a cliff
+- Costs: Slower than one leader deciding
+What it needs: A group that moves together.
+- Honeybee scouts vote on a new nest by dancing.
+- African wild dogs sneeze before a hunt, and more sneezes make them more likely to go.
+
+### Colony with castes
+A few breed, and the rest work, guard or feed.
+- Gains: The colony works like one large animal with thousands of mouths and hands
+- Costs: Most never have young of their own
+- Costs: Lose the queen and the colony may end
+What it needs: Close relatives and a home worth defending.
+- Ants, termites and honeybees.
+- Naked mole-rats are the clearest case among mammals.
+
+### Grooming
+An hour here and there goes into picking through each other's coat.
+- Gains: Removes ticks and lice
+- Gains: Builds the friendships that count in a fight or a famine
+- Costs: Close contact also passes disease and gut worms
+What it needs: Regular company.
+- Female baboons with strong friendships raise more young.
+- Vampire bats groom the partners they later share blood with.
+
+### Food caching
+It stores food when there is plenty and lives off the stores later.
+- Gains: Bridges a winter or a drought
+- Gains: Needs less body fat
+- Costs: Stores rot and get stolen
+- Costs: Needs a very good memory for places
+What it needs: Seasons, and food that keeps.
+- Clark's nutcrackers bury tens of thousands of pine seeds and find most of them months later.
+- Moles keep live worms with their heads bitten.
+
+### Long migrations
+It lives in one place for part of the year and in another for the rest.
+- Gains: Follows the good season instead of enduring the bad one
+- Costs: The journey is dangerous and burns stored fat
+- Costs: Losing one stop on the route can be enough to finish it
+What it needs: Cheap travel, by wing, fin or long legs, and a way to find the route.
+- Arctic terns fly from pole to pole and back each year.
+- Wildebeest follow the rain.
+
+### Food-processing culture
+It lets microbes or time treat its food before eating it.
+- Gains: Makes tough or poisonous food safe
+- Costs: Food waits in the open, where others can take it
+What it needs: Somewhere to keep food, and habits passed on.
+- Leafcutter ants feed on fungus grown on leaves they can't digest.
+- People ferment cassava to remove its poison.
+
+### Farming
+It grows its food and guards it.
+- Gains: Far more food from the same ground
+- Gains: Lets a very large colony stay in one place
+- Costs: One crop, one disease: a sick garden can end the colony
+- Costs: It is tied to the garden
+What it needs: A crop that gains from being tended, and many hands.
+- Ants began to farm fungus about 66 million years ago, and termites and ambrosia beetles do it too.
+- Damselfish weed a patch of algae and chase others off.
+
+### Partnership with another species
+It lives alongside another species and each does the other a service.
+- Gains: Gets protection, cleaning or food it could not manage alone
+- Costs: If the partner goes, it is in trouble
+What it needs: Two species that meet often.
+- Clownfish and anemones.
+- Honeyguide birds lead people to bees' nests and eat the wax.
+
+### Behaviour-altering symbiont
+A tiny passenger nudges what it does.
+- Gains: Sometimes helps both sides
+- Costs: More often the passenger gains and the host pays
+What it needs: A parasite or microbe that gains from a change of habit.
+- Rats infected with Toxoplasma lose some of their fear of cats.
+- One fungus makes ants climb and bite a leaf before they die.
+
+### Tameness syndrome
+It is calmer, keeps playing as an adult and puts up with strangers.
+- Gains: Can live beside people and eat what they leave
+- Costs: Less wary of danger
+- Costs: A smaller brain for its size than its wild relatives
+What it needs: Generations in which only the calm ones breed.
+- Foxes bred only for tameness in Siberia became doglike within a few dozen generations.
+
+### City adaptations
+It eats leftovers, sleeps on buildings and moves when the streets are quiet.
+- Gains: Food all year and few hunters
+- Costs: Traffic, poison and disease
+What it needs: A broad diet and not much fear.
+- City blackbirds sing at a higher pitch, above the traffic.
+
+### Night activity
+It sleeps by day and feeds at night.
+- Gains: Cooler, damper air and fewer day hunters
+- Costs: Needs better eyes, ears or nose
+- Costs: Owls and cats are up too
+What it needs: Senses that work in the dark.
+- Many mammals shift toward the night where people are about.
+
+### Burrow dwelling
+It digs a home and spends the worst hours in it.
+- Gains: Steady temperature, damp air and a door
+- Costs: Bad air, floods and snakes
+What it needs: Soil that holds, and something to dig with.
+- Prairie dog towns have separate rooms and two entrances of different height, so the wind airs them.
+
+### Built shelters
+It builds a shelter for its young or for itself.
+- Gains: Warmth and safety for young that can't yet move
+- Costs: Work, and a fixed place that hunters can find
+What it needs: Materials, and something to handle them with.
+- Weaverbirds tie knots with their beaks.
+- Beavers build a lodge with an underwater door.
+
+### Playing dead
+When it is caught it goes limp.
+- Gains: Many hunters let go of what seems dead
+- Costs: Useless against scavengers
+What it needs: Hunters that react to movement.
+- Opossums, hognose snakes and many beetles.
+
+### Many small young
+It has many young and does little for each.
+- Gains: Numbers bounce back fast after a disaster
+- Costs: Nearly all of them die young
+What it needs: Cheap, small young.
+- An ocean sunfish can carry hundreds of millions of eggs.
+
+### Brood pouch
+It carries its eggs or young on its body.
+- Gains: The young are safe wherever the parent goes
+- Costs: The parent is slower and can carry only a few
+What it needs: A pouch, a mouth or a back to carry them on.
+- Male seahorses carry the eggs in a pouch.
+- Midwife toads carry strings of eggs on their back legs.
+
+### Breeding once, then dying
+It breeds once with everything it has, and dies.
+- Gains: All its strength goes into one huge effort
+- Costs: One bad year at the wrong moment and nothing is left
+What it needs: A life in which a second chance is unlikely anyway.
+- Pacific salmon, most octopuses, and male antechinuses, which are small marsupials.
+
+### Moon-timed breeding
+All of them breed on the same few nights, set by the moon.
+- Gains: So many young at once that hunters can't eat them all
+- Costs: A storm on the wrong night ruins the year
+What it needs: A clear view of the moon, or tides to feel.
+- Many corals spawn a few nights after a full moon.
+- Grunion fish ride the highest tides up the beach to lay.
+
+### Cloning
+It can have young without a mate.
+- Gains: One animal can found a whole population
+- Costs: All are alike, so one disease can take every one
+What it needs: Usually a small, simple or cold-blooded body.
+- Aphids, some whiptail lizards and mourning geckos.
+
+### Phase change (polyphenism)
+The same genes build a different animal, depending on season or crowding.
+- Gains: Fits two very different worlds with one set of genes
+- Costs: The switch can be thrown at the wrong time
+What it needs: A signal that tells it which form will be needed.
+- Desert locusts change from shy and green to swarming and yellow when crowded.
+- Snowshoe hares turn white in winter.
+
+### Live birth
+It carries its young inside until they are ready to move.
+- Gains: No nest to raid, and the young stay warm
+- Costs: A pregnant mother is heavy, slow and can carry few
+What it needs: Eggs held longer and longer inside the mother.
+- It has evolved more than 100 separate times in lizards and snakes.
 
 ---
 
@@ -5371,7 +6279,7 @@ That is why elephants have legs like pillars and deer have legs like twigs.
 - Person: Physics says no. A person 10 times longer would weigh 65 t. Its legs would snap as it stood up.
 - Cow: Physics says no. A cow 10 times longer would weigh 700 t. Its legs would snap as it stood up.
 - African elephant: Physics says no. An African elephant 10 times longer would weigh 3,800 t. Its legs would snap as it stood up.
-- Blue whale: Physics says no. A blue whale 10 times longer would weigh 150,000 t. Its legs would snap as it stood up.
+- Blue whale: It would kill the animal. A blue whale 10 times longer would weigh 150,000 t. Water would carry that, but it would burn 4.7 MW just resting, 180 times what it needs now.
 
 ### The working, for a person of 65 kg
 - Length: 17 m
@@ -5634,14 +6542,14 @@ The rubber is real. The problem is everything inside: a brain doesn't like being
 Tiny animals bounce for free, because they fall slowly and weigh nothing.
 
 ### The same sum for eight animals
-- Ant: It would work. Dropped from 10 m, a rubbery ant would bounce back up 68 cm, taking 1,600 g each time. Air slows such a light body, so extra height adds nothing.
-- Mouse: It would kill the animal. Dropped from 10 m, a rubbery mouse would bounce back up 9.2 m, taking 1,500 g each time.
-- Gecko: It would kill the animal. Dropped from 10 m, a rubbery gecko would bounce back up 9.2 m, taking 1,400 g each time.
-- Cat: It would kill the animal. Dropped from 10 m, a rubbery cat would bounce back up 9.2 m, taking 240 g each time.
-- Person: It works, badly. Dropped from 10 m, a rubbery person would bounce back up 9.2 m, taking 110 g each time.
-- Cow: It works, badly. Dropped from 10 m, a rubbery cow would bounce back up 9.2 m, taking 41 g each time.
-- African elephant: It works, badly. Dropped from 10 m, a rubbery African elephant would bounce back up 9.2 m, taking 20 g each time.
-- Blue whale: It works, badly. Dropped from 10 m, a rubbery blue whale would bounce back up 9.2 m, taking 8.9 g each time.
+- Ant: It would work. Dropped from 10 m, a rubbery ant would bounce back up 68 cm, squashed by 1,600 times its own weight each time. Air slows such a light body, so extra height adds nothing.
+- Mouse: It would kill the animal. Dropped from 10 m, a rubbery mouse would bounce back up 9.2 m, squashed by 1,500 times its own weight each time.
+- Gecko: It would kill the animal. Dropped from 10 m, a rubbery gecko would bounce back up 9.2 m, squashed by 1,400 times its own weight each time.
+- Cat: It would kill the animal. Dropped from 10 m, a rubbery cat would bounce back up 9.2 m, squashed by 240 times its own weight each time.
+- Person: It works, badly. Dropped from 10 m, a rubbery person would bounce back up 9.2 m, squashed by 110 times its own weight each time.
+- Cow: It works, badly. Dropped from 10 m, a rubbery cow would bounce back up 9.2 m, squashed by 41 times its own weight each time.
+- African elephant: It works, badly. Dropped from 10 m, a rubbery African elephant would bounce back up 9.2 m, squashed by 20 times its own weight each time.
+- Blue whale: It works, badly. Dropped from 10 m, a rubbery blue whale would bounce back up 9.2 m, squashed by 8.9 times its own weight each time.
 
 ### The working, for a person of 65 kg
 - First bounce: 9.2 m (insect rubber gives back over 90% of the energy)
@@ -6326,7 +7234,7 @@ Each answer uses the animal's own weight, length and energy use. The verdict is 
 - Is invisible: A person is about 22 cm thick. Light would be knocked off course 2,200 times on the way through.
 - Glows like a lamp: A person could shine at 800 lumens, about one household bulb.
 - Is made of something silly: A person made of glass would weigh 160 kg and break the first time it ran.
-- Bounces like a ball: Dropped from 10 m, a rubbery person would bounce back up 9.2 m, taking 110 g each time.
+- Bounces like a ball: Dropped from 10 m, a rubbery person would bounce back up 9.2 m, squashed by 110 times its own weight each time.
 - Splits into two when cut: Cut into 2, each person would weigh 33 kg and have to regrow the rest.
 - Regrows lost limbs: Regrowing 3.3 kg would cost a person 46 MJ: all its resting energy for 6.8 days.
 - Shapeshifts: A person could change its colour in a second and its outline in a minute. Its skeleton would take weeks.

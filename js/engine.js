@@ -19,7 +19,7 @@ PB.fmtMy=m=>m===0?"The start":m<.001?`After ${sig(m*1e6)} years`:m<1?`After ${si
 
 /* ---------- compatibility of a trait with a body ---------- */
 function ok(id,c){const a=c.a,t=c.trait;switch(id){
- case"hands":case"patagium":case"webbing":case"snowshoes":case"digiclaws":case"longlegs":case"hooves":case"lowstance":case"robust":case"gracile":return a.limbs>0&&c.plan!=="swimmer";
+ case"hands":case"patagium":case"webbing":case"snowshoes":case"digiclaws":case"longlegs":case"hooves":case"lowstance":case"robust":case"gracile":return a.limbs>0&&!/swimmer|serpent|cephalopod|sessile/.test(c.plan)&&!(c.plan==="naga"&&/snowshoes|longlegs|hooves|lowstance/.test(id));
  case"flippers":return a.limbs>0&&!/flippers|fins/.test(a.form.hands);
  case"hooves2":return a.grp==="Mammals";
  case"thickcoat":case"bareskin":return!!c.endo&&c.a.vert;
@@ -42,6 +42,9 @@ function ok(id,c){const a=c.a,t=c.trait;switch(id){
  case"venom":return a.grp!=="Mammals"||a.mass<1;
  default:return T[id]&&T[id].ok?!!T[id].ok(c):true}}
 PB.okTrait=ok;
+/* what a thinking member of each family would most likely work with */
+PB.GRIPS=["hands","trunk","prehtail","beakhand","liptendrils","tongueorgan","mouthhand","chelae","fanfingers"];
+PB.MANIP={};[["primate rodent marsupial","hands","It already holds food in its front paws, so those become its hands"],["ursid mustelid","hands","It already turns food over in its paws, as bears and otters do"],["monotreme lizard frog theropod","hands","Its front feet have free fingers to work with"],["corvid parrot raptor ratite","beakhand","The beak does the fine work while a foot holds on, as in crows and parrots"],["ungulate","liptendrils","Hoofs can't hold things, so the lips learn to"],["proboscid","trunk","The trunk already does this"],["snake","prehtail","With no limbs, the tail and the coils do the holding"],["canid felid","mouthhand","Paws built for running or stabbing can't grip well, so the mouth does the careful work"],["cetacean pinniped fish shark croc turtle hippo pangolin salamander bat","mouthhand","Its mouth is the best tool it has"],["beetle ant spider","mouthhand","Jaws and front legs together already cut, carry and build"],["crab stomatopod","chelae","Its claws already hold and crack things"]].forEach(([ks,t,w])=>ks.split(" ").forEach(k=>PB.MANIP[k]=[t,w]));
 
 /* ---------- the evolve function ---------- */
 PB.evolve=function(S0){
@@ -66,7 +69,7 @@ PB.evolve=function(S0){
   if(a.plan==="flier"&&c.loco!=="flier")plan=a.metab==="bird"?"theropod":"quadruped";
   if(a.plan==="swimmer"&&c.loco!=="swimmer")plan="quadruped";
   if(c.loco==="sessile")plan="sessile";
-  if((c.mind==="sapient"||S.traits.includes("bipedal"))&&!["swimmer","flier","cephalopod","sessile"].includes(plan)){
+  if(S.traits.includes("bipedal")&&!["swimmer","flier","cephalopod","sessile"].includes(plan)){
    if(a.limbs===4&&a.vert)plan=a.plan==="theropod"?"theropod":"upright";
    else if(a.limbs===0)plan="naga";
    else if(a.limbs===6&&a.vert)plan="centauroid"}
@@ -87,12 +90,14 @@ PB.evolve=function(S0){
  const chg=plan!==a.plan;
  if(plan==="upright"){add("bipedal","Standing up frees the forelimbs and lifts the head above cover","plan");if(c.mind!=="animal"||a.form.hands==="hands")add("hands","Free forelimbs become manipulating hands","plan")}
  if(plan==="theropod"&&a.plan!=="theropod")add("bipedal","A level two-legged stance, balanced by the tail, frees the arms","plan");
- if(plan==="theropod"&&c.mind==="sapient")add("hands","Free forelimbs become manipulating hands","plan");
+ if(plan==="theropod"&&c.mind==="sapient"&&a.grp!=="Birds")add("hands","Free forelimbs become manipulating hands","plan");
  if(plan==="centauroid"){add("sixlimbs","The front limb pair lifts off the ground to become arms","plan");add("hands","The raised front limbs become hands","plan")}
  if(plan==="naga"){add("reared","Raising the front body frees it to work and to see","plan");if(a.limbs===0&&c.mind!=="animal")add("prehtail","With no limbs, the tail tip becomes its hand","plan")}
  if(plan==="serpent"&&a.limbs>0)add("serpentine","A long, limbless body slides through burrows and crevices","plan");
  if(plan==="swimmer"&&chg){add("streamline","Open water punishes drag","plan");add("flippers","Limbs become paddles and steering fins","plan")}
  if(plan==="flier"&&chg){add("wings","Gliding leaps become powered flight","plan");if(a.vert){add("hollowbones","Lighter bones make flight cheaper","plan");add("keel","Flight muscles need a deep anchor","plan")}}
+ // a thinking species keeps its own body and works with whatever grips best
+ if(c.mind==="sapient"&&!["upright","centauroid","naga","sessile"].includes(plan)&&!tr.has("hands")&&!tr.has("trunk")&&!S.traits.some(id=>PB.GRIPS.includes(id))){const M=PB.MANIP[S.anc];if(M&&!tr.has(M[0])){if(ok(M[0],Object.assign({},c,{trait:M[0]})))add(M[0],M[1],"mind");else if(plan!=="cephalopod")add("mouthhand","Its mouth is the best tool it has","mind")}}
  // locomotion
  if(!sameLoco||c.loco!==a.loco){const L=c.loco;
   if(L==="cursorial"){add("longlegs","Open ground rewards speed","loco");if(/herb|grazer|browser/.test(c.diet)&&a.grp==="Mammals")add("hooves","Hard ground and long chases reward running on toe tips","loco")}
@@ -127,7 +132,7 @@ PB.evolve=function(S0){
   else{add(c.aquatic?"glow":"nighteyes","Light is almost absent","climate");add("echolocation","Sound replaces sight in darkness","climate");add("whiskers","It finds its way by touch","climate")}}
  if(S.star==="M"&&!c.aquatic){add("irvision","Its star shines mostly in red and near-infrared","planet");add("darkpigment","Red dwarfs flare often, bathing the surface in radiation","planet");if(c.light<.5)add("nighteyes","Daylight is dim","planet")}
  if(S.star==="F"&&!c.aquatic){add("uvvision","Its star is rich in ultraviolet, and many surfaces show UV patterns","planet");add("darkpigment","Strong ultraviolet damages DNA","planet")}
- if(c.g>=1.6&&!c.aquatic&&a.limbs>0){add("robust",`Gravity of ${c.g} g multiplies the load on every bone`,"planet");if(plan!=="upright")add("lowstance","A fall hurts far more in strong gravity","planet")}
+ if(c.g>=1.6&&!c.aquatic&&a.limbs>0&&!/serpent|naga|cephalopod|sessile/.test(plan)){add("robust",`Gravity of ${c.g} g multiplies the load on every bone`,"planet");if(plan!=="upright")add("lowstance","A fall hurts far more in strong gravity","planet")}
  if(c.g<=.6&&!c.aquatic&&a.limbs>0)add("gracile",`Gravity of only ${c.g} g lets bones be light and long`,"planet");
  if(c.po2<.16&&!c.aquatic&&a.vert){add("bigchest","Thin oxygen needs more lung surface","planet");add("highhemo","Blood must grab oxygen more tightly","planet")}
  // habitat: every place leaves its own mark
@@ -227,6 +232,7 @@ PB.evolve=function(S0){
  if(SL&&PB.spLook)PB.spLook(f,SL);
  f.b0=f.bulk;f.l0=f.legs;f.n0=f.neck;f.bulk=clamp(f.bulk*(sh?zz("bulk"):1),.7,1.42);f.legs=clamp(f.legs*(sh?zz("legs"):1),.7,1.35);if(sh){f.sh=sh;f.neck*=clamp(zz("neck"),.6,1.7);if(zz("eyes")>1.35&&f.eyeSize!=="tiny")f.eyeSize="large";if(sh.hue||sh.dark){f.base=shift(f.base,zz("hue"),zz("dark"));f.acc=shift(f.acc,zz("hue")*1.15,zz("dark")*.7)}if(sh.coat!=null&&sh.coat<.12&&f.cov==="fur")f.cov="skin"}f.ex=[...new Set(f.ex)];
  if(f.cov==="fur"&&!c.endo)f.cov="scales";
+ if(S.mid){f.lean=+S.mid.lean||0;f.long=+S.mid.long||0;f.rise=+S.mid.rise||0}
  /* ---------- numbers ---------- */
  const groundBat=S.anc==="bat"&&!/flier|glider/.test(c.loco);
  const M=m,Dg=PB.DIET[c.diet],endo=c.endo,bird=a.metab==="bird";
@@ -244,7 +250,7 @@ PB.evolve=function(S0){
  let young=a.vert?8*Math.pow(M,-.33):null;if(young!=null){if(c.mind==="sapient")young*=.12;if(has("longchild"))young*=.5;if(a.metab==="fish")young*=500;if(a.metab==="amphibian")young*=60;if(a.metab==="reptile")young*=2.5;if(bird)young=clamp(young,1,12);young=Math.max(.15,young)}
  if(AG&&AG[2])gest=AG[2];if(AG&&AG[3])young=AG[3];
  const L=c.loco,hirt=25.5*Math.pow(M,.26)*(1-Math.exp(-22*Math.pow(M,-.6)))*(S.anc==="croc"?.3:S.anc==="turtle"?.05:1);
- const sf=(L==="cursorial"?1.25:L==="climber"?.8:L==="burrower"?.5:L==="swimmer"?.1:1)*(plan==="serpent"||plan==="naga"?.3:1)*(has("lowstance")?.75:1)*(has("gracile")?1.1:1)*(has("robust")?.85:1)*(has("slowmetab")?.6:1)*(!a.vert?.6:1)*(/^(platypus|duck|goose|swan)$/.test(SL)?.4:1)*(plan==="upright"&&a.grp==="Mammals"?.7:1)*Math.pow(.95,XL)*(sh&&L!=="swimmer"&&!/serpent|sessile|flier/.test(plan)&&a.vert&&!XL&&(sh.limbF===0&&!/upright|theropod|centauroid/.test(plan)||sh.limbH===0)?.15:1);
+ const sf=(L==="cursorial"?1.25:L==="climber"?.8:L==="burrower"?.5:L==="swimmer"?.1:1)*(plan==="serpent"||plan==="naga"?.3:1)*(has("lowstance")?.75:1)*(tr.has("flippers")&&L!=="swimmer"&&a.limbs>0?.3:1)*(has("gracile")?1.1:1)*(has("robust")?.85:1)*(has("slowmetab")?.6:1)*(!a.vert?.6:1)*(/^(platypus|duck|goose|swan)$/.test(SL)?.4:1)*(plan==="upright"&&a.grp==="Mammals"?.7:1)*Math.pow(.95,XL)*(sh&&L!=="swimmer"&&!/serpent|sessile|flier/.test(plan)&&a.vert&&!XL&&(sh.limbF===0&&!/upright|theropod|centauroid/.test(plan)||sh.limbH===0)?.15:1);
  const top=L==="sessile"?null:L==="swimmer"&&!["walker","cursorial"].includes(a.loco)?null:hirt*sf*Math.pow(CAL.top,fade);
  const swim0=(L==="swimmer"||L==="amphibious"||c.aquatic)&&!(!a.vert&&L==="amphibious"&&/insect|arachnid|crustacean/.test(a.metab))?11*Math.pow(M,.15)*(has("streamline")||a.loco==="swimmer"?1.6:.6)*(1-Math.exp(-71*Math.pow(M,-.45))):null,swim=swim0?Math.min(swim0*Math.pow(CAL.swim,fade),a.vert&&!endo?36*(dim.l||dim.m):1e9):null;/* small cold-blooded swimmers top out near ten body lengths a second */
  const fly=L==="flier"?(SL==="bee"?2.48:1)*(bird?57.2*Math.pow(M,.13):45*Math.pow(M,1/6))/Math.sqrt(c.atm):null;
@@ -274,9 +280,9 @@ PB.evolve=function(S0){
   ...(!c.aquatic&&a.limbs>0&&L!=="sessile"?[{k:"Comfortable walking pace",v:sig(walk,2)+" km/h",n:`Froude number 0.25 at ${c.g} g: stronger gravity allows faster walking.`}]:[]),
   {k:"Population density",v:sig(dens,2)+" per km²",n:"Damuth's law, adjusted for diet: meat-eaters live far more thinly."},
   {k:"Home range",v:PB.fmtArea(range),n:"Rough scaling; predators need far more ground."},
-  ...(a.vert&&!c.aquatic?[{k:"Leg-bone thickness",v:`${sig(Math.sqrt(c.g),2)} × an Earth animal's`,n:"Bone strength must scale with load."}]:[]),
+  ...(a.vert&&!c.aquatic&&a.limbs>0&&!/serpent|cephalopod|sessile|swimmer/.test(plan)?[{k:"Leg-bone thickness",v:`${sig(Math.sqrt(c.g),2)} × an Earth animal's`,n:"Bone strength must scale with load."}]:[]),
   {k:"Blood",v:cap1(a.blood),n:"Inherited respiratory pigment."},
-  {k:"Eyes tuned to",v:star.peak,n:`The peak light of ${PB.an(star.n.toLowerCase())} star.`},
+  {k:"Eyes tuned to",v:star.peak,n:"Where the light of its sun is strongest."},
   {k:"Largest land animal possible here",v:PB.fmtMass(landMax),n:"Square-cube law: about 80 t on Earth (sauropods), falling with gravity cubed."},
   ...(L==="flier"?[{k:"Largest flier possible here",v:PB.fmtMass(flyMax),n:"Pterosaurs reached about 250 kg on Earth; denser air helps, gravity hurts."}]:[]),
   ...(!a.vert&&!c.aquatic&&!soft?[{k:"Largest arthropod possible here",v:PB.fmtMass(arthMax),n:"Breathing through tracheae limits size; more oxygen raises the cap."}]:[])
@@ -290,17 +296,21 @@ PB.evolve=function(S0){
  if(a.lost.includes("teeth")&&(has("carnassials")||has("needleteeth")||has("hypsodont")))A_("warn","Teeth from a toothless lineage","Its ancestors lost their teeth. Bony tooth-like spikes are possible (the extinct pelagornithid birds had them), but not true teeth.");
  if(a.lost.includes("hindlimbs")&&plan!=="swimmer")A_("fail","Whales back on land","Whales have lost their hind limbs and their bodies are built around water. A return to land would most likely be a seal-like crawl on flippers.");
  if(plan==="centauroid"&&a.vert&&a.limbs===4)A_("fail","A third pair of limbs","Backboned animals have had exactly four limbs for about 370 million years. Centaurs need a six-limbed ancestor.");
+ if(tr.has("flippers")&&!c.aquatic&&!/swimmer|amphibious/.test(c.loco)&&a.limbs>0&&plan!=="theropod")A_("warn","Flippers on dry land","Paddles are superb in water and slow on land. Seals haul themselves along, and a sea turtle crawls. Give it water, or webbed feet, which do both.");
+ const RT=!S.made&&PB.CHG&&PB.CHG(S,a,plan,c);if(RT)A_(RT.lv,RT.t,RT.d);
+ if(a.vert&&plan==="cephalopod"&&!c.aquatic)A_("fail","Nothing stiff to stand on","Out of water an octopus body slumps. With no bones to hold it up, a land animal this shape could hardly lift itself, let alone walk.");
  if(plan==="hexapod"&&a.vert&&a.limbs===4)A_("fail","Six legs on a vertebrate","Vertebrates are locked to two limb pairs.");
  if(has("gills")&&a.vert&&!/gill/.test(a.resp))A_("fail","Re-evolving gills","Air-breathing vertebrates have never regained gills; even whales breathe air. Keeping larval gills (like an axolotl) needs an amphibian ancestor.");
  if(c.mind==="sapient"){
-  if(!endo)A_("warn","A cold-blooded mind",`A big brain needs steady fuel and temperature. Reptiles get by on about a seventh of a mammal's energy, so a sapient one would probably need to become partly warm-blooded.`);
+  if(S.anc!=="human")A_("warn","A mind like ours has evolved once",`Of all the animals that have ever lived, one group is known to have language and technology. ${/^(primate|corvid|parrot|cetacean|proboscid)$/.test(S.anc)?"This family is one of the cleverest, so it starts closer than most.":"Cleverness has evolved many times, in crows, parrots, dolphins, elephants and octopuses, and stopped short of that."}`);
+ if(!endo)A_("warn","A cold-blooded mind",`A big brain needs steady fuel and temperature. Reptiles get by on about a seventh of a mammal's energy, so a sapient one would probably need to become partly warm-blooded.`);
   if(M<10&&a.vert)A_("warn","A very small sapient",`At ${PB.fmtMass(M)}, the brain can only be about ${PB.fmtMass(brain/1000)}. Crows show small brains can be clever by packing neurons densely, but language and technology are a stretch.`);
   if(/grazer|browser|herbivore/.test(c.diet))A_("warn","Low-quality diet",`Grass and leaves give little energy per hour of feeding. Big brains have so far evolved with rich foods (meat, fruit, fish) that leave time and energy to spare.`);
   if(c.aquatic||c.loco==="swimmer")A_("warn","No fire underwater","A water-dwelling civilisation cannot smelt metal or cook with fire, which would shape its technology deeply.");
   if(c.loco==="flier")A_("warn","Flying and thinking","Flight puts strict limits on weight, including brain weight.");
   if(c.po2<.16&&!c.aquatic)A_("warn","Fire needs oxygen","Below about 16% oxygen, open fires struggle to burn; metallurgy would be difficult.");
-  if(!(f.hands==="hands"||f.hands==="tentacles"||f.hands==="pincers"||has("prehtail")||plan==="cephalopod"))A_("warn","Nothing to build with","Technology needs something that can grip and shape objects.");
-  else A_("ok","It can handle tools",f.hands==="hands"?"Free, grasping hands.":"It has a gripping organ that can shape objects.")}
+  if(!(f.hands==="hands"||f.hands==="tentacles"||f.hands==="pincers"||PB.GRIPS.some(g=>tr.has(g))||plan==="cephalopod"))A_("warn","Nothing to build with","Technology needs something that can grip and shape objects.");
+  else A_("ok","It can handle tools",f.hands==="hands"?(/upright|theropod|centauroid|naga/.test(plan)?"Free, grasping hands.":"Grasping front paws, free whenever it sits down."):"It has a gripping organ that can shape objects.")}
  if(!c.aquatic&&M>landMax)A_("fail","Too heavy for this gravity",`At ${c.g} g, the square-cube law caps land animals near ${PB.fmtMass(landMax)}.`);
  else if(!c.aquatic&&M>landMax*.4)A_("warn","Near the size limit",`It is close to the ${PB.fmtMass(landMax)} ceiling for land animals here.`);
  else A_("ok","Body size fits the gravity",`Well under the ${PB.fmtMass(landMax)} limit for land animals at ${c.g} g.`);
@@ -318,7 +328,7 @@ PB.evolve=function(S0){
  if(plan==="upright"&&M>500&&c.g>=1.5)A_("warn","A heavy biped in strong gravity","Two legs carrying this much weight in strong gravity risk crippling falls.");
  if(S.star==="M")A_("ok","Red dwarf life",`Tidal locking and flares are real challenges, but the twilight zone of such planets is considered a plausible home for life.`);
  const derived=[...tr.values()].filter(t=>t.src!=="inherited");
- const need=derived.reduce((s,t)=>s+T[t.id].my,0)*.55;
+ const need=derived.reduce((s,t)=>s+T[t.id].my,0)*.55+(RT?RT.my*.6:0);
  if(S.made){A_("ok","Made, not evolved","This body was put together in one generation in the chamber, so the clock that governs evolution does not apply to it. What still applies is everything below: the weight, the blood, the bones and the heat.");if(derived.length>3)A_("warn","Nothing like the whole set has been done",`Each change here is judged on its own. ${derived.length} of them in one animal is far past anything any laboratory has built.`)}
  else if(LIVE&&!derived.length)A_("ok","A real species",`This animal ${/^(neanderthal|mammoth|trex)$/.test(SL)?"lived":"exists"}, so there is nothing to evolve. Its numbers are worked out from its weight and body plan.`);
  else if(need>S.time*2.5)A_("fail","Too much, too fast",`These changes would need about ${sig(need,2)} million years, more than double the ${S.time} available.`);
@@ -350,7 +360,7 @@ PB.evolve=function(S0){
  const ord=derived.slice().sort((x,y)=>T[x.id].my-T[y.id].my);
  const groups=[];const per=Math.max(1,Math.ceil(ord.length/5));for(let i=0;i<ord.length;i+=per)groups.push(ord.slice(i,i+per));
  const st0=S.sl&&PB.stockOf&&PB.stockOf(S.sl),stk=st0&&st0.look.a===S.anc?st0:null,gone=stk&&/^(trex|mammoth|neanderthal)$/.test(stk.k),path=[stk?{my:0,title:cap1(stk.n)+(gone?", as it lived":", as it lives today"),text:`The real species, about ${PB.fmtMass(stk.kg)}.`}:{my:0,title:"The ancestor",text:`${cap1(PB.an(a.desc))} living in the ${bio.n.toLowerCase()}${S.star!=="G"?`, under ${PB.an(star.n.toLowerCase())} star`:""}${c.g!==1?`, at ${c.g} g`:""}.`}];
- groups.forEach((g,i)=>{const tt=S.time*.88*(i+1)/groups.length;path.push({my:tt,title:g.map(t=>T[t.id].n).join(", "),text:g.map(t=>`${cap1(t.why)}: ${lc(T[t.id].how)}`).join(" ")})});
+ groups.forEach((g,i)=>{const tt=S.time*.88*(i+1)/groups.length;path.push({my:tt,title:g.map(t=>T[t.id].n).join(", "),text:g.map(t=>`${cap1(t.why)}. ${cap1(T[t.id].how)}`).join(" ")})});
  if(!(stk&&PB.untouched&&PB.untouched(S)))path.push({my:S.time,title:"Now",text:`${common}, ${PB.fmtMass(M)} and ${PB.fmtLen(dim.m)} ${dim.t}.`});
  /* ---------- ecology ---------- */
  const noct=tr.has("nocturnal")||tr.has("eyeloss")||c.light<.1,cre=!noct&&(S.anc==="felid"||tr.has("nighteyes"));
@@ -612,7 +622,7 @@ PB.parse=function(text){const q=" "+String(text||"").toLowerCase().replace(/[’
  const P=new Set();for(const[re,id]of PW){if(id==="wildfire"&&P.has("nofire"))continue;if(id==="fruit"&&/fruit fl/.test(q))continue;if(id==="cavesP"&&S.biome==="cave")continue;if(id==="islandP"&&S.biome!=="island"&&/\bisland\b/.test(q))S.biome="island";const m=q.match(re);if(m&&!P.has(id)){P.add(id);read.push({k:"Pressure",v:PB.PRESS.find(p=>p.id===id).n,w:m[0].trim()});hits++}}
  if(P.has("ugprey")&&P.has("grass"))P.delete("grass");
  S.press=[...P];
- if(/\b(humanoids?|sapient|intelligent|intelligence|civili[sz]\w*|people|persons?|folk|sentient|technolog\w*|smart|thinking|society|species of people)\b/.test(q)&&!isQ){S.mind="sapient";read.push({k:"Mind",v:"Sapient",w:"intelligent / humanoid"});hits++}
+ if(/\b(humanoids?|sapient|intelligent|intelligence|civili[sz]\w*|people|persons?|folk|sentient|technolog\w*|smart|thinking|society|species of people)\b/.test(q)&&!isQ){S.mind="sapient";read.push({k:"Mind",v:/\bsentient\b/.test(q)?"Sapient: it reasons and speaks (sentient only means it can feel, which most animals probably can)":"Sapient",w:/\bsentient\b/.test(q)?"sentient":"intelligent"});hits++}
  else if(/\b(clever|smarter|cunning)\b/.test(q)){S.mind="clever";read.push({k:"Mind",v:"Clever",w:"clever"});hits++}
  if(/\bcentaurs?\b/.test(q)){S.plan="centauroid";if(!anc)S.anc="alien6";read.push({k:"Body plan",v:"Four legs and two arms",w:"centaur"});hits++}
  else if(/\b(humanoids?|upright|bipedal|walks? on two legs|two-legged)\b/.test(q)){S.plan=S.anc==="snake"?"naga":S.anc==="theropod"?"theropod":"upright";read.push({k:"Body plan",v:PB.PLANS[S.plan],w:"humanoid / upright"});hits++}

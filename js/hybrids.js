@@ -6,7 +6,7 @@ const CN=[["Canidae",9],...CAR],CI=[["wolf and South American fox",6.7],...CN],C
 const AR=[["Artiodactyla",62],...MA],RU=[["ruminant",25],...AR],BV=[["Bovidae",20],...RU],BB=[["Bos and Bison",2],...BV],CP=[["Caprini",6],...BV],CE=[["Cervus",2],...RU],WH=[["whale",36],...AR],TW=[["toothed whale",34],...WH],DE=[["dolphin and narwhal",19],...TW];
 const PR=[["Primates",66],...MA],CT=[["ape and Old World monkey",28],...PR],GA=[["great ape",15],...CT],AF=[["African ape",8.5],...GA],HP=[["human and chimpanzee",6.5],...AF],GL=[["rodent and rabbit",75],...MA],EL=[["Elephantidae",7.5],["Afrotheria",80],PL,TH,MM,AM,V];
 const REP=["reptile and bird",280],DI=[["archosaur",250],REP,AM,V],BI=[["bird",95],["coelurosaur dinosaur",165],...DI],GF=[["landfowl and waterfowl",80],...BI],LF=[["landfowl",47],...GF],PH=[["pheasant family",35],...LF],WF=[["duck, goose and swan",28],...GF],GS=[["goose and swan",20],...WF];
-const SQ=[["Squamata",200],REP,AM,V],SN=[["snake",100],...SQ],CO=[["colubrid snake",13],...SN],CR=[["Crocodylia",90],...DI],CY=[["Crocodylus",10],...CR],TU=[["sea turtle",60],["archosaur and turtle",260],REP,AM,V],FI=["ray-finned fish",380],BF=["bony vertebrate",430],JV=["jawed vertebrate",450],TE=[["teleost fish",250],FI,BF,JV,V];
+const SQ=[["Squamata",200],["lizard and tuatara",242],REP,AM,V],IG=[["iguana and chameleon",136],["iguana and gecko",190],...SQ],IA=[["iguana and anole",76],...IG],AC=[["chameleon and dragon lizard",96],...IG],AG=[["monitor lizard and slow worm",130],...SQ],SN=[["snake",100],...SQ],CO=[["colubrid snake",13],...SN],CR=[["Crocodylia",90],...DI],CY=[["Crocodylus",10],...CR],TU=[["sea turtle",60],["archosaur and turtle",260],REP,AM,V],FI=["ray-finned fish",380],BF=["bony vertebrate",430],JV=["jawed vertebrate",450],TE=[["teleost fish",250],FI,BF,JV,V];
 const ANCF=(a,o)=>Object.assign({a},o);
 /* key, pattern of words, name, kg, chromosomes, family splits, drawing {a: lineage, b: colour, c: accent, p: pattern, x: extras} */
 const R=[
@@ -99,9 +99,16 @@ const R=[
 ["kingsnake","king ?snakes?","kingsnake",1,36,CO,{a:"snake",b:"#1f1d1c",c:"#efe6cc",p:"bands"}],
 ["python","pythons?","ball python",1.5,36,SN,{a:"snake",b:"#8a6a3a",c:"#2a1d10",p:"mottled"}],
 ["cobra","cobras?","king cobra",6,36,SN,{a:"snake",b:"#6a6440",c:"#d8cfa0",p:"bands"}],
-["marineiguana","marine iguanas?","marine iguana",3,36,[["Galápagos iguana",4.5],["iguana and gecko",190],...SQ],{a:"lizard",b:"#3a3a3c",c:"#9a4a3a",p:"mottled"}],
-["landiguana","land iguanas?|iguanas?|lizards?","Galápagos land iguana",8,36,[["Galápagos iguana",4.5],["iguana and gecko",190],...SQ],{a:"lizard",b:"#c89a3a",c:"#7a4a24",p:"plain"}],
+["marineiguana","marine iguanas?","marine iguana",3,36,[["Galápagos iguana",4.5],...IA],{a:"lizard",b:"#3a3a3c",c:"#9a4a3a",p:"mottled"}],
+["landiguana","land iguanas?|iguanas?|lizards?","Galápagos land iguana",8,36,[["Galápagos iguana",4.5],...IA],{a:"lizard",b:"#c89a3a",c:"#7a4a24",p:"plain"}],
 ["gecko","geckos?","gecko",.05,38,[["iguana and gecko",190],...SQ],{a:"lizard",b:"#8ab06a",c:"#d0603a",p:"spots"}],
+["komodo","komodo dragons?|komodos?|monitor lizards?","Komodo dragon",70,40,AG,{a:"lizard",b:"#6b6250",c:"#3d372c",p:"plain"}],
+["anole","anoles?","green anole",.004,36,IA,{a:"lizard",b:"#5fae3f",c:"#d8587a",p:"plain"}],
+["beardeddragon","bearded dragons?","bearded dragon",.4,32,AC,{a:"lizard",b:"#b8935a",c:"#6e4f2c",p:"mottled"}],
+["chameleon","chameleons?","veiled chameleon",.12,24,AC,{a:"lizard",b:"#4f9a4a",c:"#d9b83a",p:"bands"}],
+["skink","(blue-?tongued? )?skinks?","blue-tongued skink",.49,32,SQ,{a:"lizard",b:"#a88a5a",c:"#4a3420",p:"bands"}],
+["slowworm","slow-? ?worms?|glass lizards?|legless lizards?","slow worm",.02,44,AG,{a:"lizard",b:"#a8794a",c:"#5a3c24",p:"plain"}],
+["tuatara","tuataras?","tuatara",.5,36,SQ.slice(1),{a:"lizard",b:"#7a7a5a",c:"#c9c39a",p:"spots"}],
 ["greenturtle","(green )?(sea )?turtles?|tortoises?","green sea turtle",160,56,TU,{a:"turtle",b:"#6a7a4a",c:"#3a4426",p:"plain"}],
 ["loggerhead","loggerheads?","loggerhead turtle",120,56,TU,{a:"turtle",b:"#a0643a",c:"#5a3620",p:"plain"}],
 ["axolotl","axolotls?","axolotl",.15,28,[["mole salamander",5],["amphibian",290],["land vertebrate",350],BF,JV,V],{a:"salamander",b:"#e8b8b8",c:"#d0586a",p:"plain",x:["gills"]}],
