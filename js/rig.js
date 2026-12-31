@@ -28,6 +28,8 @@ human:{len:1.12,hip:.19,mid:.165,sh:.225,leg:.86,lr:.066,nl:.2,nu:.3,nr:.105,hs:
 alien6:{len:1.7,hip:.2,mid:.18,sh:.255,leg:.92,lr:.078,nl:.68,nu:.86,nr:.125,hs:.225,tl:2.1,tr:.1},
 cetacean:{len:1.7,hip:.26,mid:.33,sh:.31,leg:.5,lr:.1,nl:.35,nu:.12,nr:.22,hs:.22,tl:1,tr:.14,st:"p"},pinniped:{len:1.7,hip:.28,mid:.34,sh:.31,leg:.42,lr:.1,nl:.36,nu:.2,nr:.21,hs:.2,tl:.3,tr:.08,st:"p"},
 fish:{len:1.3,hip:.17,mid:.22,sh:.22,leg:.36,lr:.05,nl:.2,nu:.06,nr:.18,hs:.19,tl:1.2,tr:.12,st:"s"},shark:{len:1.5,hip:.18,mid:.25,sh:.24,leg:.36,lr:.06,nl:.25,nu:.04,nr:.2,hs:.2,tl:1.4,tr:.13,st:"s"}};
+/* toes that touch the ground, [front, hind] */
+const TOES={horse:[1,1],donkey:[1,1],zebra:[1,1],rhino:[3,3],ungulate:[2,2],proboscid:[5,4],hippo:[4,4],ursid:[5,5],primate:[5,5],human:[5,5],rodent:[4,5],mustelid:[5,5],pangolin:[5,5],monotreme:[5,5],marsupial:[5,5],lizard:[5,5],croc:[5,4],turtle:[5,4],frog:[4,5],salamander:[4,5]};
 const HEADY={feline:1.05,canine:1,ursine:1,primate:1,hominid:1.05,rodent:1,ungulate:1.05,proboscid:1,cetacean:1.1,snout:1,avian:.85,raptor:.9,reptile:1.05,croc:1.1,frog:1,fish:1,shark:1,insect:.9,spider:.8,crab:.8,alien:1.1,none:.7};
 
 PB.rig=function(sp){
@@ -53,12 +55,18 @@ PB.rig=function(sp){
  /* ---- feet and hands ---- */
  const foot=(w,dir,s,r,bn,style)=>{/* w: wrist or ankle end on the ground, dir: forward */
   const side=norm(cross([0,1,0],dir)),ww=r*wide;
-  if(style==="u"){cone([w[0],w[1]+r*.9,w[2]],[w[0]+dir[0]*r*1.1,r*.55,w[2]],r*.92,r*1.2,bn,.02,1);return}
-  if(style==="c"){cone([w[0],r*1.4,w[2]],[w[0]+dir[0]*r*.25,r*.45,w[2]],r*1.05,r*1.18*wide,bn,.05);for(let i=-1;i<=1;i++){const p=add([w[0],r*.32,w[2]],add(mul(dir,r*1.25*wide),mul(side,i*r*.62*wide)));ell(p,[r*.24,r*.26,r*.26],bn,.015,1)}return}
-  const n=4,L=r*(style==="s"?2.6:style==="p"?2.2:1.75)*Math.sqrt(wide)*(pads==="hands"?1.35:1);
+  /* how many toes reach the ground, front and hind: [front, hind] */
+  const front=!!(B[bn]&&B[bn].front),nT=(TOES[sp.S.sl]||TOES[anc]||[4,4])[front?0:1];
+  if(style==="u"){if(nT===1){cone([w[0],w[1]+r*.9,w[2]],[w[0]+dir[0]*r*1.1,r*.55,w[2]],r*.92,r*1.2,bn,.02,1);return}
+   /* a cloven hoof: two toes, side by side, with a gap between them */
+   for(const o of[-1,1])cone(add([w[0],w[1]+r*.9,w[2]],mul(side,o*r*.36)),add([w[0]+dir[0]*r*1.25,r*.42,w[2]],mul(side,o*r*.6)),r*.62,r*.6,bn,.006,1);return}
+  if(style==="c"){cone([w[0],r*1.4,w[2]],[w[0]+dir[0]*r*.25,r*.45,w[2]],r*1.05,r*1.18*wide,bn,.05);for(let i=0;i<nT;i++){const a=(i-(nT-1)/2)*(nT>3?.42:.52),p=add([w[0],r*.32,w[2]],add(mul(dir,(.25+Math.cos(a))*r*wide),mul(side,Math.sin(a)*r*1.12*wide)));ell(p,[r*.24,r*.26,r*(nT>3?.21:.26)],bn,.015,1)}return}
+  const grasp=pads==="hands"&&apey,n=grasp?4:nT,tk=n>4?.86:1,L=r*(style==="s"?2.6:style==="p"?2.2:1.75)*Math.sqrt(wide)*(pads==="hands"?1.35:1);
   ell([w[0]+dir[0]*r*.5,Math.max(w[1],r*.62),w[2]+dir[2]*r*.5],[r*1.25*Math.sqrt(wide),r*.62,ww*1.02],bn,.04);
-  const tips=[];for(let i=0;i<n;i++){const o=(i-(n-1)/2)/(n-1)*2,d=norm(add(dir,mul(side,o*(style==="s"?.75:.38*wide)))),b0=add([w[0]+dir[0]*r*.7,r*.5,w[2]+dir[2]*r*.7],mul(side,o*ww*.68)),t=add(b0,mul(d,L*(1-.18*Math.abs(o))));t[1]=r*.3;cone(b0,t,r*.36,r*.3,bn,.025);dg(bn,[b0,t]);tips.push(t);
+  const tips=[];for(let i=0;i<n;i++){const o=(i-(n-1)/2)/(n-1)*2,d=norm(add(dir,mul(side,o*(style==="s"?.75:.38*wide)))),b0=add([w[0]+dir[0]*r*.7,r*.5,w[2]+dir[2]*r*.7],mul(side,o*ww*.68)),t=add(b0,mul(d,L*(1-.18*Math.abs(o))));t[1]=r*.3;cone(b0,t,r*.36*tk,r*.3*tk,bn,.025);dg(bn,[b0,t]);tips.push(t);
    if(pads!=="hands"&&pads!=="none"&&(clawy>.05||pads!=="claws")){const c=add(t,mul(d,r*.5*clawy));tube([[t[0],r*.36,t[2]],[lerp(t,c,.6)[0],r*.42,lerp(t,c,.6)[2]],[c[0],r*.06,c[2]]],[r*.17,r*.12,.004],bn,1)}}
+  if(grasp){/* the thumb or big toe stands apart on the inner side, and the palm and sole are bare */const inn=[0,0,-s],b0=add([w[0]+dir[0]*r*.15,r*.45,w[2]],mul(inn,ww*.75)),t=add(b0,mul(norm(add(mul(dir,.75),mul(inn,.8))),L*.62));t[1]=r*.3;cone(b0,t,r*.4,r*.3,bn,.025);dg(bn,[b0,t]);
+   const pc=[w[0]+dir[0]*(r*.7+L*.45),0,w[2]+dir[2]*(r*.7+L*.45)];if(f.cov==="fur"){paint("f",.0,{t:1,c:[pc[0],r*.06,pc[2]],r:[L*1.05+r*1.3,r*.3,ww*2]},r*.12);if(A.face&&A.face.bareF)paint("f",.0,{t:1,c:[pc[0]+dir[0]*r*1.1,r*.3,pc[2]],r:[L*.9,r*1.1,ww*2]},r*.5)}}
   if(web)for(let i=0;i<n-1;i++){const m=lerp(tips[i],tips[i+1],.5);ell([(m[0]+w[0]+dir[0]*r*.6)/2+dir[0]*r*.5,r*.24,(m[2]+w[2])/2+dir[2]*r*.4],[L*.62,r*.12,L*.28],bn,.03,2)}};
  const hand=(w,d,r,bn,s,grip)=>{/* a relaxed five-fingered hand: flat palm, fingers of real relative length, thumb set apart */
   const K=has("fanfingers")?1.45:1,side=norm(cross(d,[0,0,1])),A2=[1.95,2.2,2.05,1.6],off=[.12,.2,.12,-.12],pts=[w];
@@ -109,7 +117,7 @@ PB.rig=function(sp){
   case"feline":{const ek=clamp(Math.pow(Math.max(.05,sp.mass)/150,-.12),.92,1.75);e(-.08,.04,0,.88,.8,.76);both(s=>e(.18,-.2,.34*s,.5,.42,.34,.1));co([.3,.22,0],[.98,-.08,0],.36,.19,.1);both(s=>e(.92,-.31,.16*s,.25,.18,.19,.035));e(.7,-.3,0,.34,.24,.34,.08);jc([.05,-.52,0],[.88,-.58,0],.25,.13);e(1.12,-.13,0,.075,.07,.125,.015,2);both(s=>{dent(L(1.17,-.17,.055*s),[.035*h,.022*h,.03*h],bn,.015*h,rot);dent(L(.98,-.475,.17*s),[.26*h,.017*h,.21*h],bn,.03*h,rot)});dent(L(1.17,-.33,0),[.06*h,.13*h,.013*h],bn,.03*h,rot);eye(.58,.14,.385,.135*ek,[.9,.04,.42],{lid:1});ear=[-.18,.62,.5];mouth=[1.05,-.44,.12];jawT=[.95,-.42,.16];break}
   case"canine":e(-.05,0,0,.86,.76,.74);co([.4,-.12,0],[1.62,-.36,0],.46,.23,.07);jc([.1,-.5,0],[1.45,-.62,0],.24,.13);e(1.82,-.27,0,.13,.11,.14,.02,2);both(s=>dent(L(1.93,-.27,.06*s),[.04*h,.035*h,.03*h],bn,.015*h,rot));eye(.5,.16,.385,.125,[.8,.08,.55],{lid:1});ear=[-.25,.55,.46];mouth=[1.7,-.52,.1];jawT=[1.45,-.5,.15];break;
   case"ursine":e(-.05,0,0,.95,.86,.88);co([.5,-.2,0],[1.32,-.4,0],.48,.3,.08);jc([.1,-.6,0],[1.18,-.7,0],.3,.18);e(1.58,-.26,0,.15,.12,.17,.02,2);both(s=>dent(L(1.72,-.27,.07*s),[.04*h,.035*h,.035*h],bn,.015*h,rot));eye(.66,.13,.36,.088,[.85,.06,.45],{lid:1});ear=[-.3,.66,.58];mouth=[1.45,-.58,.12];jawT=[1.2,-.56,.2];break;
-  case"primate":e(-.05,.08,0,.85,.86,.76);e(.5,-.34,0,.4,.34,.42,.06,2);jc([.1,-.52,0],[.72,-.6,0],.3,.22,.04,2);e(.52,.3,0,.26,.13,.5,.05);e(.86,-.16,0,.07,.055,.13,.03,2);both(s=>dent(L(.94,-.2,.055*s),[.05*h,.03*h,.032*h],bn,.02*h,rot));dent(L(.86,-.5,0),[.22*h,.016*h,.33*h],bn,.025*h,rot);eye(.6,.12,.235,.122,[1,-.02,.14],{lid:1,open:.52});ear=[-.02,.02,.8];mouth=[.86,-.44,.1];jawT=[.78,-.42,.2];break;
+  case"primate":{const F=A.face||{},dx=((F.muz||1)-1)*.6,wn=F.nose||1,bw=has("browridge")?1.35:F.brow||1,dm=F.dome||1;e(-.05,.08-.43*(1-dm),0,.85,.86*dm,.76);e(.5+dx*.5,-.34,0,.4+dx*.5,.34-dx*.12,.42-dx*.12,.06);jc([.1,-.52,0],[.72+dx,-.6+dx*.06,0],.3,.22-dx*.05,.04);e(.52,.3,0,.26,.13*bw,.5,.05);e(.86+dx,-.16-dx*.12,0,.07+.03*(wn-1),.055*wn,.13*wn,.03);both(s=>dent(L(.94+dx,-.2-dx*.12,.055*s*wn),[.05*h,.03*h*wn,.032*h*wn],bn,.02*h,rot));nose=[.86+dx,-.16-dx*.12,0,.07];dent(L(.86+dx,-.5,0),[.22*h,.016*h,(.33-dx*.1)*h],bn,.025*h,rot);eye(.6,.12,.235,.122,[1,-.02,.14],{lid:1,open:.52});ear=[-.05,.0,.76];mouth=[.86+dx,-.44,.1];jawT=[.78+dx,-.42,.2-dx*.06];break}
   case"hominid":{const br=has("browridge")?1:0,nd=sp.S.sl==="neanderthal"||br?1:0,nw=1+.28*nd,sd=(x,y,z2,a,b,d2,k)=>dent(L(x,y,z2),[a*h,b*h,d2*h*hw],bn,k*h,rot),sj=(x,y,z2,a,b,d2,k)=>P.push({t:1,c:L(x,y,z2),r:[a*h,b*h,d2*h*hw],bn:jaw,k:k*h,m:0,rot}),kk=x=>x*h,E2=(x,y,z2,a,b,d2,k)=>e(x,y,z2,a,b,d2,kk(k)),C2=(p,q2,a,b,k)=>co(p,q2,a,b,kk(k));
    /* skull and brow */
    E2(-.13-.05*nd,.31-.05*nd,0,.85+.06*nd,.73-.04*nd,.7,.3);E2(.27,.3-.06*nd,0,.5,.46,.57,.4);E2(.3,-.18,0,.48,.52,.47,.4);both(s=>{E2(.6+.05*nd,.17,.25*s,.15+.05*nd,.075+.04*nd,.24,.2);E2(.44,-.2,.42*s,.2,.13,.16,.28);C2([.42,-.18,.5*s],[-.02,-.08,.64*s],.07,.05,.16)});
@@ -162,7 +170,7 @@ PB.rig=function(sp){
    if(A.fan)leaf(L(-.05,-.45,0),L(-.3,-1.75,0),rot[0],h*.85,{prof:"round",bn,m:5,cup:0});break;
   case"croc":e(0,0,0,.85,.46,.72);co([.4,-.08,0],[2.35,-.2,0],.42,.2,.06);e(2.4,-.1,0,.2,.16,.24,.04);jc([-.1,-.32,0],[2.3,-.44,0],.26,.14,.015);both(s=>e(.3,.36,.34*s,.22,.16,.18,.04));eye(.38,.4,.38,.15,[.5,.2,.8]);mouth=[2.45,-.32,.12];jawT=[2.1,-.3,.2];top=[-.1,.4,0];break;
   case"frog":e(0,-.06,0,.95,.5,1);jc([-.3,-.36,0],[.72,-.42,0],.42,.34,.02);both(s=>e(.18,.42,.52*s,.27,.26,.26,.05));eye(.28,.48,.6,.23,[.45,.2,.85],{brow:0,pupil:2});mouth=[1,-.3,.1];top=[-.2,.4,0];break;
-  case"fish":case"shark":e(.2,0,0,1,.78,.6);jc([.3,-.4,0],[1,-.36,0],.26,.14,.02);eye(.56,.16,.5,.18,[.15,.05,1],{brow:0});mouth=[1.15,-.3,.05];if(type==="shark")co([.6,.08,0],[1.55,.06,0],.46,.14,.08);jawT=[1.05,-.26,.12];break;
+  case"fish":case"shark":e(.2,0,0,1,.78,.6);jc([.3,-.4,0],[A.ham?.8:1,-.36,0],.26,.14,.02);if(A.ham){/* a hammerhead: the skull spreads into a flat wing with an eye at each end; the front edge has a shallow notch in the middle */e(1.02,.04,0,.36,.13,A.ham,.12);co([.4,.05,0],[1.05,.05,0],.5,.2,.1);dent(L(1.42,.04,0),[.1*h,.2*h,.16*h],bn,.05*h,rot);eye(1.02,.05,A.ham*.93,.14,[.1,.02,1],{brow:0})}else eye(.56,.16,.5,.18,[.15,.05,1],{brow:0});mouth=[A.ham?.9:1.15,-.3,.05];if(type==="shark"&&!A.ham)co([.6,.08,0],[1.55,.06,0],.46,.14,.08);jawT=[1.05,-.26,.12];break;
   case"insect":e(0,0,0,.8,.74,.72,.02);both(s=>{EY.push({p:L(.28,.18,.6*s),r:.34*h*Math.min(1.3,eyeR),d:[.4,0,s],bn,comp:1});tb([[.55,-.4,.36*s],[1,-.6,.34*s],[1.28,-.66,.08*s]],[.17,.12,.015])});ey=[.28,.18,.6];mouth=[1.1,-.6,.1];break;
   case"spider":{const m=[[.78,.3,.2,.17],[.7,.46,.44,.12],[.42,.6,.24,.13],[.3,.5,.55,.1]];m.slice(0,Math.ceil(n/2)).forEach(([x,y,z,r])=>both(s=>EY.push({p:L(x,y,z*s),r:r*h*eyeR,d:norm([1,.2,z*s]),bn,pupil:3})));ey=m[0];both(s=>{e(.95,-.16,.2*s,.26,.34,.2,.02);tb([[1.05,-.42,.2*s],[1.05,-.72,.17*s],[.9,-.92,.1*s]],[.1,.07,.01])});mouth=[1,-.7,.1];break}
   case"crab":both(s=>{tb([[.6,.2,.4*s],[.78,.75,.46*s]],[.08,.07],0);EY.push({p:L(.8,.86,.47*s),r:.15*h*eyeR,d:[.8,.1,.5*s],bn,comp:1})});ey=[.8,.86,.47];mouth=[.9,-.2,0];break;
@@ -182,12 +190,14 @@ PB.rig=function(sp){
    pf(0,P2(nx,ny,0,nr*1.7,nr*1.5,nr*1.7),.015*h);
    pf(.02,P2((nx+mx)*.5,Math.min(ny,mouth[1])-.02,0,Math.max(.1,(mx-nx)*.7+.1),.09,.26),.03*h);
    if(ey)both(s=>pf(.3,P2(ey[0]+.03,ey[1]-.02,ey[2]*s,.12,.1,.12),.045*h));
+   /* Monkeys and apes wear the face bare: skin, not hair, from the brow ridge down to the chin. */
+   if(type==="primate"){const dx=nx-.86;pf(0,P2(.7+dx*.5,-.2,0,.5+dx*.5,.58,.47),.1*h);both(s=>pf(0,P2(.62,.1,.2*s,.3,.2,.24),.07*h));}
    /* a cat's markings run fine over its face and coarse over its flank: mark the face so the coat pattern tightens there */
    PT.push({ch:"h",v:1,soft:.09*h,bn:0,t:1,c:L(Math.min(nx,1.1)*.62,(ny+.1)*.5,0),r:[Math.max(.5,nx*.72)*h,.72*h,.8*h*hw],rot});
    PT.push({ch:"l",v:1,soft:.014*h,bn:0,t:1,c:L(lcx,mouth[1]+.03,0),r:[lhw*h,.026*h,.24*h*hw],rot});
    /* the bare nose pad sits proud of the muzzle, as a dog's or a cat's does, with the nostrils cut into it */
-   ell(L(nx+nr*.12,ny-nr*.05,0),[nr*.92*h,nr*.82*h,nr*1.08*h*hw],bn,.02*h,2,rot);
-   both(s=>dent(L(nx+nr*.4,ny-nr*.2,nr*.55*s),[nr*.38*h,nr*.32*h,nr*.24*h*hw],bn,nr*.25*h,rot));}
+   if(type!=="primate")ell(L(nx+nr*.12,ny-nr*.05,0),[nr*.92*h,nr*.82*h,nr*1.08*h*hw],bn,.02*h,2,rot);
+   if(type!=="primate")both(s=>dent(L(nx+nr*.4,ny-nr*.2,nr*.55*s),[nr*.38*h,nr*.32*h,nr*.24*h*hw],bn,nr*.25*h,rot));}
   if(A.ntusk&&tz>.05){const l=3.6*tz,q=[];for(let i=0;i<=10;i++)q.push([mouth[0]-.1+l*i/10,mouth[1]+.12-.02*i,-.1+.03*Math.sin(i*1.6)]);tb(q,q.map((_,i)=>.085*(1-i/10.6)),7)}
   if(A.nhorn)A.nhorn.forEach(([x,y,l])=>tb([[x,y,0],[x+.1*l,y+.55*l,0],[x-.08*l,y+l,0]],[.2*l**.5,.13*l**.5,.012],1));
   if(X.has("crest"))leaf(L(-.15,top[1]*.75,0),L(-1.05,top[1]+.85,0),rot[0],h*.5,{prof:"round",bn,m:5,cup:0});
@@ -197,7 +207,9 @@ PB.rig=function(sp){
   else if(f.ears==="frills"){both(s=>{for(let i=0;i<4;i++){const a=.55-i*.42,b=bone(L(-.6,.25-.12*i,.42*s),bn,{k:"ear",ph:s+i});leaf(L(-.55,.3-.18*i,.42*s),L(-1.35+.05*i,.3+a*1.1,(.95+.1*i)*s),[.2,1,0],h*.17,{prof:"leaf",bn:b,m:5,cup:.1})}});ear=ear||[-.6,.3,.45]}
   else if(f.ears!=="none"&&ear&&!/hominid|avian|raptor|fish|shark|frog|croc|reptile|cetacean/.test(type)){const pro=type==="proboscid",k=(pro?1.5:f.ears==="long"?1:f.ears==="round"?.42:.66)*clamp(E.ear,.5,1.45)*(type==="hominid"?1.05:1)*z("ears");both(s=>{const b=bone(L(...ear.map((v,i)=>i===2?v*s:v)),bn,{k:"ear",ph:s});const a=L(ear[0],ear[1]-.06,ear[2]*s);
    if(pro)leaf(a,L(ear[0]-.75*k,ear[1]-.72*k,(ear[2]+.32*k)*s),[.45,1,0],h*.55*k,{prof:"round",bn:b,cup:.06,thick:1});
-   else if(/hominid|primate/.test(type))leaf(a,L(ear[0]-.08,ear[1]+.42*k+.1,(ear[2]+.16)*s),[1,0,0],h*.2*Math.sqrt(k),{prof:"round",bn:b,cup:.25,inner:1,thick:1});
+   else if(type==="primate"&&f.ears!=="long"){/* a naked, rimmed ear like our own: a chimpanzee's stands out from the head, a gorilla's is small and lies flat */
+    const F=A.face||{},ek=(F.ear||1)*clamp(E.ear,.6,1.45)*z("ears"),t=(F.out==null?.45:F.out)*s,R3=[[c,-s0,0],[s0,c,0],[0,0,1]].map(v=>[v[0]*Math.cos(t)-v[2]*Math.sin(t),v[1],v[0]*Math.sin(t)+v[2]*Math.cos(t)]),x=ear[0]-.16*ek*Math.cos(t),ec=L(x+.03,ear[1]+.02*ek,(ear[2]-.07+.17*ek*Math.abs(Math.sin(t)))*s),out=mul(R3[2],s);
+    P.push({t:1,c:ec,r:[.2*h*ek,.28*h*ek,.075*h],bn,k:.05*h,m:2,rot:R3});dent(add(ec,mul(out,.085*h)),[.12*h*ek,.185*h*ek,.045*h],bn,.03*h,R3)}
    else leaf(a,L(ear[0]-.22*k,ear[1]+.98*k,(ear[2]+(f.ears==="long"?.42:.2)*k)*s),[.25,0,-s],h*(f.ears==="round"?.34:.27)*Math.sqrt(k),{prof:f.ears==="round"?"round":"ear",bn:b,cup:.42,inner:1,thick:1})})}
   AN.eyes={p:L(...(ey||[.5,.2,.3])),bn};AN.senses={p:L(...(ear||[-.35,.2,.55])),bn};AN.head={p:L(...top),bn};AN.mouth={p:L(...mouth),bn};AN.mind={p:L(-.3,.45,.1),bn};{const lo=[1e9,1e9,1e9],hi=[-1e9,-1e9,-1e9];P.forEach(p=>{if(p.sub||p.bn!==bn&&p.bn!==jaw)return;const r=p.t===0?Math.max(p.ra,p.rb):0;(p.t===0?[p.a,p.b]:[sub(p.c,p.r),add(p.c,p.r)]).forEach(q3=>{for(let i=0;i<3;i++){lo[i]=Math.min(lo[i],q3[i]-r);hi[i]=Math.max(hi[i],q3[i]+r)}})});FN.push({lo:lo.map(v=>v-.02),hi:hi.map(v=>v+.02),cell:Math.max(.0042,h*(type==="hominid"?.026:.036)),head:1})}B.headAt=at;B.headR=h;B.hL=L;B.hT=type;B.hB=bn;B.jB=jaw;return L};
 
@@ -213,10 +225,22 @@ PB.rig=function(sp){
 
  /* ---- membranes for big wings ---- */
  const wing=(S,s,L,par,o)=>{/* o.up: how raised, o.back: swept */const up=o.up,bk=o.back,sh=bone(S,par,{k:"wing",s,mid:add(S,[-.1*L-bk*.1,L*.3*up,s*L*.3])}),el=B[sh].mid,wr=add(el,[.2*L,L*.26*up+.02,s*L*.26]),bh=bone(wr,sh,{k:"wingtip",s});
-  if(o.feath){chain([S,el,wr],[o.r*1.5,o.r,o.r*.75],[sh,sh],.06);const tip=add(wr,[-.06*L,L*.05*up,s*L*.16]);cone(wr,tip,o.r*.75,o.r*.4,bh,.04);dg(bh,[wr,tip]);
-   const N=13;for(let i=0;i<N;i++){const t=i/(N-1),a0=lerp(tip,wr,t),d=norm([-.28-.8*t-bk*.4,.1*up-.06*t,s*(1.05-.72*t)]);leaf(a0,add(a0,mul(d,L*(.62-.2*t))),cross(d,[0,1,0]),L*.125,{prof:"blade",m:6,bn:bh,th:i,cup:.05,tone:.0})}
-   for(let i=0;i<14;i++){const t=i/13,a0=t<.5?lerp(wr,el,t*2):lerp(el,S,t*2-1),d=norm([-1,-.05,s*(.24-.2*t)]);leaf(a0,add(a0,mul(d,L*(.43-.05*t))),cross(d,[0,1,0]),L*.115,{prof:"blade",m:6,bn:sh,th:i+20,cup:.05})}
-   for(let r=0;r<2;r++)for(let i=0;i<15;i++){const t=i/14,a0=t<.25?lerp(tip,wr,t*4):t<.62?lerp(wr,el,(t-.25)/.37):lerp(el,S,(t-.62)/.38),d=norm([-1,-.02,s*(.75-.7*Math.min(1,t*1.3))]);leaf(add(a0,[.015,.014+.012*r,0]),add(add(a0,[0,.012*r,0]),mul(d,L*(.23-.09*r))),cross(d,[0,1,0]),L*.072,{prof:"blade",m:6,bn:t<.25?bh:sh,th:i+40+r*20,cup:.05,tone:.12+.1*r})}
+  if(o.feath){chain([S,el,wr],[o.r*1.4,o.r*.55,o.r*.5],[sh,sh],.03);const tip=add(wr,[-.06*L,L*.05*up,s*L*.16]);cone(wr,tip,o.r*.5,o.r*.25,bh,.02);dg(bh,[wr,tip]);
+   /* The front of a bird's wing is one smooth edge: a fold of skin runs from the shoulder straight to the wrist across the bend of the elbow, and small overlapping feathers cover it above and below. The flight feathers grow out from behind it, ten on the hand in most birds and the rest along the forearm. */
+   const uw=.62,sm=x=>{x=clamp(x,0,1);return x*x*(3-2*x)},S1=add(S,[.05*L,0,-.02*L*s]),w1=add(wr,[.03*L,0,0]),t1=add(tip,[.02*L,0,s*.05*L]),
+    le=u=>u<uw?add(lerp(S1,w1,u/uw),[.035*L*Math.sin(Math.PI*u/uw),0,0]):lerp(w1,t1,(u-uw)/(1-uw)),
+    sp0=norm(sub(w1,S1)),sp2=norm(sub(t1,w1)),span=u=>norm(lerp(sp0,sp2,sm((u-.45)/.35))),
+    back=u=>norm(u<uw?lerp([-1,-.05,.04*s],[-1,0,.3*s],u/uw):lerp([-1,0,.3*s],[-.55,.06*up,.85*s],(u-uw)/(1-uw))),ch=u=>L*(u<uw?.31-.12*sm(u/uw):.19-.13*(u-uw)/(1-uw)),
+    nrm=u=>{const n=norm(cross(back(u),span(u)));return n[1]<0?mul(n,-1):n},wt=u=>1-sm((u-uw+.1)/.2),
+    at=(u,t,h0)=>add(add(le(u),mul(back(u),ch(u)*t)),mul(nrm(u),h0*L)),
+    pen=(u,t,h0,d,len,w,i,tone,tl,prof)=>{const p0=at(u,t,h0);leaf(p0,add(p0,mul(d,len)),norm(add(norm(cross(d,nrm(u))),mul(nrm(u),tl*s))),w,{prof:prof||"blade",m:6,bn:u>uw-.02?bh:sh,th:i,cup:.05,tone})};
+   GR.push({nu:12,nv:8,m:0,fn:(u,v)=>{const a=v*2-1,t=Math.pow(Math.abs(a),1.5),end=Math.sqrt(Math.max(0,1-Math.pow(u,7))),th=(.034*(1-.55*u)*Math.sqrt(t)*(1-t)*2.6+.002)*end;return[at(u,t,(a<0?1:-.8)*th+.012*Math.sin(Math.PI*Math.min(1,t))*(1-u)),sh,bh,wt(u)]}});
+   for(let i=0;i<10;i++){const t=i/9,u=1-(1-uw)*t,d=norm([-.28-.8*t-bk*.4,.1*up-.06*t,s*(1.05-.72*t)]);pen(u,.35,-.004,d,L*(.62-.2*t),L*(.075+.03*t),i,0,.1,"quill")}
+   for(let i=0;i<13;i++){const t=i/12,u=uw-.015-(uw-.09)*t,d=norm([-1,-.05,s*(.3-.26*t)]);pen(u,.55,-.004,d,L*(.41-.05*t),L*.08,i+20,0,.1)}
+   for(let r=0;r<2;r++)for(let i=0;i<17;i++){const t=i/16,u=.97-.88*t,d=u>uw?norm(lerp([-1,0,.35*s],[-.45,.06*up,.95*s],(u-uw)/(1-uw))):norm([-1,-.03,s*(.05+.3*u/uw)]);pen(u,r?.42:.62,.012+.006*r,d,L*(r?.13:.2)*(1.05-.2*u),L*.058,i+40+r*20,.12+.08*r,.12)}
+   for(let i=0;i<13;i++){const t=i/12,u=.93-.82*t,d=u>uw?norm(lerp([-1,0,.35*s],[-.45,.06*up,.95*s],(u-uw)/(1-uw))):norm([-1,-.03,s*(.05+.3*u/uw)]);pen(u,.55,-.016,d,L*.17,L*.07,i+90,.1,-.12)}
+   /* the thumb's own little feathers, the alula, at the bend of the wrist */
+   for(let i=0;i<3;i++)pen(uw+.02,.1+.05*i,.012+.004*i,norm([-.35-.12*i,.03,s]),L*(.15-.025*i),L*.022,i+110,.05,.1,"quill");
   }else{chain([S,el],[o.r*1.7,o.r],sh,.06);cone(el,wr,o.r,o.r*.72,sh,.05);const F=[];const n=4;for(let i=0;i<n;i++){const t=i/(n-1),d=norm([-.12-1.25*t-bk*.35,.24*up*(1-t)-.16*t,s*(1.1-.85*t)]);const tip=add(wr,mul(d,L*(.86-.24*t)));tip[1]+=.02;const mid=add(lerp(wr,tip,.5),[0,.05*L,0]);F.push([wr,mid,tip]);dg(bh,[wr,mid,tip]);tube([wr,mid,tip],[o.r*.5,o.r*.34,.008],bh,0)}
    tube([wr,add(wr,[.1*L*.6,.05*L,s*.02]),add(wr,[.17*L*.6,.03*L,s*.04])],[o.r*.4,o.r*.3,.005],bh,1);
    const cur=(q3,t)=>{const a=lerp(q3[0],q3[1],t),b=lerp(q3[1],q3[2],t);return lerp(a,b,t)};
@@ -334,5 +358,5 @@ PB.rig=function(sp){
  if(!AN.defence)AN.defence=AN.skin;["limbs","life","inside"].forEach(k=>AN[k]=AN[k]||AN.body);
  {const nb=B.findIndex(b=>b.k==="neck");if(nb>=0&&B.headAt){const nx=B.findIndex((b,i)=>i>nb&&b.k==="neck"),q3=B[nx>0?nx:nb].p;AN.neck={p:nx>0?q3:lerp(q3,B.headAt,.45),bn:nx>0?nx:nb}}if(AN.wingR)AN.wing=AN.wingR}
  const COV={fur:0,skin:1,scales:2,feathers:3,chitin:4,plates:5}[f.cov];
- return{P,TB,LF,GR,EY,B,AN,PT,FN,look:{show:f.show||null,pf:f.pf||1,base:f.base,acc:f.acc,eye:f.eye,pat:anc==="human"&&!has("camo")&&!has("warning")?"plain":f.pat,hum:hd==="hominid"?1:0,hair:hd==="hominid"&&f.cov==="skin"&&!f.bald?1:0,hairC:f.hair||"#241711",cov:COV==null?1:COV,shag:f.cov==="fur"?(.25+Math.max(E.shag,has("thickcoat")||sp.S.sl==="mammoth"?.7:0)*1.1)*(has("thickcoat")?1.35:/^(ungulate|hippo)$/.test(anc)&&!/^(yak|bison|sheep|goat|camel|bactrian|llama|boar)$/.test(sp.S.sl||"")?.4:1)*z("coat"):f.cov==="feathers"?.5:0,glow:X.has("glow")?1:0,quills:X.has("quills")?1:0,irid:has("structcolor")?1:0,plate:has("osteoderms")?1:0,axis:plan==="upright"?1:0,wet:f.slick||f.aquatic||/skin/.test(f.cov)&&/Amphib|Mollusc/.test(sp.a.grp)?1:0,trans:has("transparency")?1:0},float:B.float,flying:B.flying,lean:f.lean||0,slide:B.slide||null,hop:B.hop||0}};
+ return{P,TB,LF,GR,EY,B,AN,PT,FN,look:{show:f.show||null,skin:hd==="primate"&&f.cov==="fur"?f.skin||"#3a2b26":null,lip:f.lip||null,pf:f.pf||1,base:f.base,acc:f.acc,eye:f.eye,pat:anc==="human"&&!has("camo")&&!has("warning")?"plain":f.pat,hum:hd==="hominid"?1:0,hair:hd==="hominid"&&f.cov==="skin"&&!f.bald?1:0,hairC:f.hair||"#241711",cov:COV==null?1:COV,shag:f.cov==="fur"?(.25+Math.max(E.shag,has("thickcoat")||sp.S.sl==="mammoth"?.7:0)*1.1)*(has("thickcoat")?1.35:/^(ungulate|hippo)$/.test(anc)&&!/^(yak|bison|sheep|goat|camel|bactrian|llama|boar)$/.test(sp.S.sl||"")?.4:1)*z("coat"):f.cov==="feathers"?.5:0,glow:X.has("glow")?1:0,quills:X.has("quills")?1:0,irid:has("structcolor")?1:0,plate:has("osteoderms")?1:0,axis:plan==="upright"?1:0,wet:f.slick||f.aquatic||/skin/.test(f.cov)&&/Amphib|Mollusc/.test(sp.a.grp)?1:0,trans:has("transparency")?1:0},float:B.float,flying:B.flying,lean:f.lean||0,slide:B.slide||null,hop:B.hop||0}};
 })();
