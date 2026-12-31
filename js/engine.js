@@ -284,7 +284,7 @@ PB.evolve=function(S0){
  const bodyT=endo?(bird?"40–42 °C, held steady":a.metab==="monotreme"?"about 32 °C, held steady":a.metab==="marsupial"?"about 35 °C, held steady":"36–38 °C, held steady"):`Tracks its surroundings (about ${Math.round(c.temp)} °C on average)`;
  const phys=[
   {k:"Body mass",v:PB.fmtMass(M),n:S.size==="auto"?"Estimated from its ancestor, climate (Bergmann's rule), gravity, island effects and pressures.":"Set by you."},
-  {k:PB.DIMN[dim.t],v:PB.fmtLen(dim.m),n:dim.real?"Scaled from a typical adult of the real species.":"From mass, assuming animal tissue about as dense as water."},
+  {k:PB.DIMN[dim.t],v:PB.fmtLen(dim.m),c:dim.real?"meas":"law",n:dim.real?"Scaled from a typical adult of the real species.":"From mass, assuming animal tissue about as dense as water."},
   {k:"Resting metabolism",v:sig(BMR,2)+" W",n:endo?"Kleiber's law: about 3.4 × mass^0.75 watts.":"Cold-blooded: about a seventh of a mammal's at the same body temperature, and lower still when cool."},
   {k:"Food per day",v:`${sig(kcal,2)} kcal, about ${PB.fmtMass(food)} of ${Dg.food}`,n:"Field metabolism is roughly "+(endo?"3":"1.6")+" × resting."},
   {k:a.vert?"Brain":"Neurons",v:a.vert?`${PB.fmtMass(brain/1000)} (EQ ${sig(eq,2)})${NR?", about "+PB.bigN(NR[0])+" nerve cells":""}`:`about ${r2n(neurons)}`,n:a.vert?(NR?(NR[1]?`Nerve cells were counted in ${NR[1]}, a relative. `:"Nerve cells were counted in this species. "):"")+(BR?BR.n+" ":"")+"Jerison's encephalization quotient: brain ≈ EQ × 0.12 × mass(g)^(2/3). Humans are about 7.":"Invertebrate brains are counted in neurons; an octopus has about 500 million, a human about 86 billion."},
