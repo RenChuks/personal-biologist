@@ -7,6 +7,7 @@ const hash=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCod
 PB.hash=hash;
 
 /* ---------- formatting ---------- */
+const r2n=x=>PB.bigN?PB.bigN(x):sig(x,2);
 const sig=(x,n=2)=>{if(!isFinite(x))return"–";if(x===0)return"0";const d=Math.max(0,n-1-Math.floor(Math.log10(Math.abs(x))));return(+x.toFixed(Math.min(6,d))).toLocaleString("en-GB")};
 const shift=(hex,dh,dl)=>{let[r,g,b]=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255);const mx=Math.max(r,g,b),mn=Math.min(r,g,b),d=mx-mn;let h=d?mx===r?((g-b)/d+6)%6:mx===g?(b-r)/d+2:(r-g)/d+4:0,l=(mx+mn)/2,s=d?d/(1-Math.abs(2*l-1)):0;h=((h*60+dh)%360+360)%360;l=Math.min(.82,Math.max(.14,l+dl));if(dh)s=Math.min(.75,s+.08);const k=n=>{const a=(n+h/30)%12;return Math.round(255*(l-s*Math.min(l,1-l)*Math.max(-1,Math.min(a-3,9-a,1)))).toString(16).padStart(2,"0")};return"#"+k(0)+k(8)+k(4)};PB.shift=shift;
 PB.fmtMass=kg=>kg<.001?sig(kg*1e6)+" mg":kg<1?sig(kg*1000)+" g":kg<1000?sig(kg)+" kg":sig(kg/1000)+" t";
@@ -53,7 +54,7 @@ PB.evolve=function(S0){
  if(c.aquatic)c.temp=Math.max(c.temp,-1.8);
  c.po2=c.o2/100*c.atm*c.o2x;
  c.diet=S.diet!=="auto"?S.diet:pDiet||a.diet;
- c.loco=S.loco!=="auto"?S.loco:S.plan==="flier"?"flier":S.plan==="swimmer"?"swimmer":S.plan==="sessile"?"sessile":pLoco||(a.loco==="sessile"?"sessile":null)||(c.aquatic&&!a.aquatic?(S.time>=8?"swimmer":"amphibious"):!c.aquatic&&a.aquatic&&a.plan==="swimmer"?"amphibious":a.loco);
+ c.loco=S.loco!=="auto"?S.loco:S.plan==="flier"?"flier":S.plan==="swimmer"?"swimmer":S.plan==="sessile"?"sessile":pLoco||(a.loco==="sessile"?"sessile":null)||(c.aquatic&&!a.aquatic?(S.time>=8&&!/^(ant|spider|crab)$/.test(S.anc)?"swimmer":"amphibious"):!c.aquatic&&a.aquatic&&a.plan==="swimmer"?"amphibious":a.loco);
  c.social=S.social!=="auto"?S.social:pSocial||a.social;
  c.mind=S.mind;
  c.endo=!!a.endo;
@@ -144,6 +145,8 @@ PB.evolve=function(S0){
  if(S.wild>=2){const ids=Object.keys(T),r=PB.rng?PB.rng("wild:"+JSON.stringify([S.anc,S.biome,S.press,S.time])):Math.random;let n=0,g=0;while(n<3&&g++<60){const id=ids[Math.floor(r()*ids.length)];if(tr.has(id)||/bigbrain|language|culture|tooluse|giant|dwarf|wings|sixlimbs|gills|pelvicgrasp/.test(id))continue;c.trait=id;if(!ok(id,c)||T[id].v&&T[id].v(c))continue;const k=tr.size;add(id,"A chance innovation that happened to pay off: evolution is contingent, and history could have gone many ways","wild");if(tr.size>k)n++}}
   // a real species keeps what it really has, not what the lab would predict for it
  if(LIVE){[...tr].forEach(([id,t])=>{if(t.src!=="inherited"&&t.src!=="founder")tr.delete(id)});PB.REAL[SL].has.forEach(id=>inh(id,"This species has it"))}
+ if(SL&&PB.NOTS&&PB.NOTS[SL])PB.NOTS[SL].forEach(id=>{const t=tr.get(id);if(t&&/inherited|founder/.test(t.src))tr.delete(id)});
+ if(SL&&!LIVE)PB.REAL[SL].has.forEach(id=>{if(/^(venom|electro|echolocation|saltgland|chromato)$/.test(id))inh(id,"This species has it")});
  // chosen
  S.traits.forEach(id=>add(id,"Added by you","chosen"));
  // removed by you
@@ -195,6 +198,8 @@ PB.evolve=function(S0){
  dim.m=dim.t==="tall"?dim.h:dim.l;
  /* ---------- form for drawing ---------- */
  const af=a.form,f={plan,head:af.head,cov:af.cov,pat:af.pat,base:af.base,acc:af.acc,eye:af.eye,eyes:af.eyes!=null?af.eyes:2,eyeSize:"small",ears:af.ears,tail:af.tail,hands:af.hands,ex:[...(af.ex||[])],bulk:1,legs:1,neck:1,endo:c.endo,aquatic:c.aquatic||c.loco==="swimmer"};
+ if(SL){const lg=/^(lion|tiger|leopard|jaguar|snowleopard|cat|wildcat|leopardcat|serval|lynx|bobcat|puma|cheetah|wolf|dog|coyote|jackal|fox|pampasfox|polar|brownbear|blackbear|baboon|gelada|macaque|chimp|bonobo|orangutan|gorilla|trex|crocodile|siamcroc|alligator|cobra)$/.test(SL);f.fg=lg?1:0;if(LIVE){f.ex=f.ex.filter(x=>x!=="fangs");if(lg)f.ex.push("fangs")}}/* only animals whose long teeth really show */
+ if(SL==="trex"&&LIVE)f.cov="scales";/* the skin patches found are scaly */
  if(plan==="upright"&&f.head==="primate"&&c.mind==="sapient")f.head="hominid";
  if(plan==="swimmer"&&!/fish|shark|cetacean/.test(f.head)){f.head=a.grp==="Mammals"?"cetacean":"fish";f.tail=a.grp==="Mammals"?"fluke":"caudal";f.hands=a.grp==="Mammals"||a.grp==="Reptiles"?"flippers":"fins";f.ears="none"}
  if(plan!=="swimmer"&&/fish|shark|cetacean/.test(f.head)){f.head=a.grp==="Mammals"?"ungulate":"reptile";f.tail="thick";f.hands=a.grp==="Mammals"?"flippers":"claws";if(a.grp==="Fishes")f.cov="scales"}
@@ -205,7 +210,7 @@ PB.evolve=function(S0){
  if((plan==="upright"||plan==="centauroid"||plan==="naga")&&c.mind==="sapient"&&f.hands!=="pincers"&&f.hands!=="tentacles")f.hands="hands";
  if(plan==="theropod"&&f.hands==="none"&&(has("hands")||c.mind==="sapient"))f.hands="hands";
  if(plan==="centauroid"&&f.head==="insect"&&c.mind==="sapient")f.head="alien";
- if(PB.DIET[c.diet].tr==="carn"&&/feline|canine|ursine|reptile|croc|alien|hominid|primate/.test(f.head))f.ex.push("fangs");
+ if(PB.DIET[c.diet].tr==="carn"&&!f.ex.includes("fangs")&&!(LIVE&&!f.fg)&&!/^(turtle|frog|salamander)$/.test(S.anc)&&/feline|canine|ursine|reptile|croc|alien|hominid|primate/.test(f.head))f.ex.push("fangs");
  if(c.loco==="flier"&&(a.grp==="Arthropods"||S.anc==="alien6"&&plan==="hexapod"))f.ex.push("wings");
  [...tr.values()].forEach(t=>{const d=T[t.id];if(d.f&&t.src!=="inherited")d.f(f,c)});
  const env=PB.envOf(c);f.env=env;
@@ -230,17 +235,19 @@ PB.evolve=function(S0){
  const FMR=BMR*(endo?3:1.6)*(1+.04*XL),kcal=FMR*86400/4184,food=kcal/Dg.kcal;
  let eq=a.eq;if(c.mind==="clever")eq=a.eq>=5?a.eq*.72:Math.max(Math.min(eq*1.8,5),2.2);if(c.mind==="sapient")eq=Math.max(5.5,Math.min(7.5,eq*3));if(S.press.includes("domestic"))eq*=.85;if(has("bigbrain")&&c.mind==="animal")eq*=1.5;
  const BR=LIVE&&PB.brainOf&&PB.brainOf(SL,M);let brain=a.vert?(BR?BR.g:.12*eq*Math.pow(M*1000,2/3))*(1+.03*XL):null;if(brain>6000)brain=6000*Math.pow(brain/6000,.15);if(brain)eq=brain/(1+.03*XL)/(.12*Math.pow(M*1000,2/3));
- const neurons=!a.vert?(a.neurons||1e6)*Math.sqrt(M/a.mass)*(c.mind==="sapient"?200:c.mind==="clever"?6:1):null;
+ const NR=LIVE&&PB.NEUR&&PB.NEUR[SL],neurons=!a.vert?NR&&c.mind==="animal"?NR[0]:(a.neurons||1e6)*Math.sqrt(M/a.mass)*(c.mind==="sapient"?200:c.mind==="clever"?6:1):null;
  const lifeK={placental:11.8,marsupial:9,monotreme:20,bird:17.6,reptile:15,amphibian:8,fish:10,insect:.6,arachnid:2,crustacean:4,mollusc:1.5,alien:12}[a.metab]||10;
  let life=lifeK*Math.pow(M,a.vert?.2:.1);if(S.anc==="turtle")life*=3;if(S.anc==="bat")life*=3.5;if(c.mind==="sapient")life*=2.5;else if(c.mind==="clever")life*=1.4;if(has("slowmetab"))life*=1.3;if(has("torpor"))life*=1.2;if(S.press.includes("nopred"))life*=1.25;if(c.social==="eusocial"&&!a.vert)life*=10;
- const matur=life*(endo?.15:.2);
+ const CAL=SL&&!PB._raw&&PB.calOf?PB.calOf(SL):{life:1,top:1,swim:1},fade=Math.exp(-S.time/10),AG=LIVE&&!PB._raw&&PB.AGE?PB.AGE[SL]||[0,0,0,0]:null,TP=LIVE&&PB.TOPS?PB.TOPS[SL]:null;life*=Math.pow(CAL.life,fade);
+ const matur=AG&&AG[1]?AG[1]/365:life*(endo?.15:.2);
  let gest=null,gestL="";if(a.metab==="placental"){gest=60*Math.pow(M,.25)*(c.mind==="sapient"?1.5:1);gestL="Pregnancy"}else if(a.metab==="marsupial"){gest=12*Math.pow(M,.15);gestL="Pregnancy, then months in the pouch"}else if(bird){gest=16*Math.pow(M,.22);gestL="Egg incubation"}else if(a.metab==="reptile"){gest=60+10*Math.log10(M+1);gestL="Egg incubation"}
  let young=a.vert?8*Math.pow(M,-.33):null;if(young!=null){if(c.mind==="sapient")young*=.12;if(has("longchild"))young*=.5;if(a.metab==="fish")young*=500;if(a.metab==="amphibian")young*=60;if(a.metab==="reptile")young*=2.5;if(bird)young=clamp(young,1,12);young=Math.max(.15,young)}
- const L=c.loco,hirt=25.5*Math.pow(M,.26)*(1-Math.exp(-22*Math.pow(M,-.6)))*(S.anc==="croc"?.3:S.anc==="turtle"?.05:1)*(SL==="cheetah"?103/62:SL==="horse"?71/66:1);
- const sf=(L==="cursorial"?1.25:L==="climber"?.8:L==="burrower"?.5:L==="swimmer"?.1:1)*(plan==="serpent"||plan==="naga"?.3:1)*(has("lowstance")?.75:1)*(has("gracile")?1.1:1)*(has("robust")?.85:1)*(has("slowmetab")?.6:1)*(!a.vert?.6:1)*(plan==="upright"&&a.grp==="Mammals"?.7:1)*Math.pow(.95,XL)*(sh&&L!=="swimmer"&&!/serpent|sessile|flier/.test(plan)&&a.vert&&!XL&&(sh.limbF===0&&!/upright|theropod|centauroid/.test(plan)||sh.limbH===0)?.15:1);
- const top=L==="sessile"?null:L==="swimmer"&&!["walker","cursorial"].includes(a.loco)?null:hirt*sf;
- const swim=(L==="swimmer"||L==="amphibious"||c.aquatic)?11*Math.pow(M,.15)*(has("streamline")||a.loco==="swimmer"?1.6:.6):null;
- const fly=L==="flier"?45*Math.pow(M,1/6)/Math.sqrt(c.atm):null;
+ if(AG&&AG[2])gest=AG[2];if(AG&&AG[3])young=AG[3];
+ const L=c.loco,hirt=25.5*Math.pow(M,.26)*(1-Math.exp(-22*Math.pow(M,-.6)))*(S.anc==="croc"?.3:S.anc==="turtle"?.05:1);
+ const sf=(L==="cursorial"?1.25:L==="climber"?.8:L==="burrower"?.5:L==="swimmer"?.1:1)*(plan==="serpent"||plan==="naga"?.3:1)*(has("lowstance")?.75:1)*(has("gracile")?1.1:1)*(has("robust")?.85:1)*(has("slowmetab")?.6:1)*(!a.vert?.6:1)*(/^(platypus|duck|goose|swan)$/.test(SL)?.4:1)*(plan==="upright"&&a.grp==="Mammals"?.7:1)*Math.pow(.95,XL)*(sh&&L!=="swimmer"&&!/serpent|sessile|flier/.test(plan)&&a.vert&&!XL&&(sh.limbF===0&&!/upright|theropod|centauroid/.test(plan)||sh.limbH===0)?.15:1);
+ const top=L==="sessile"?null:L==="swimmer"&&!["walker","cursorial"].includes(a.loco)?null:hirt*sf*Math.pow(CAL.top,fade);
+ const swim0=(L==="swimmer"||L==="amphibious"||c.aquatic)&&!(!a.vert&&L==="amphibious"&&/insect|arachnid|crustacean/.test(a.metab))?11*Math.pow(M,.15)*(has("streamline")||a.loco==="swimmer"?1.6:.6)*(1-Math.exp(-71*Math.pow(M,-.45))):null,swim=swim0?Math.min(swim0*Math.pow(CAL.swim,fade),a.vert&&!endo?36*(dim.l||dim.m):1e9):null;/* small cold-blooded swimmers top out near ten body lengths a second */
+ const fly=L==="flier"?(SL==="bee"?2.48:1)*(bird?57.2*Math.pow(M,.13):45*Math.pow(M,1/6))/Math.sqrt(c.atm):null;
  const legLen=plan==="upright"?.47*dim.h:plan==="theropod"?.55*dim.h:dim.h?dim.h*.9:dim.l*.3;
  const walk=Math.sqrt(.25*c.g*9.81*legLen)*3.6;
  const trK=Dg.tr==="carn"?.05:Dg.tr==="omni"?.3:1;
@@ -253,17 +260,17 @@ PB.evolve=function(S0){
   {k:PB.DIMN[dim.t],v:PB.fmtLen(dim.m),n:dim.real?"Scaled from a typical adult of the real species.":"From mass, assuming animal tissue about as dense as water."},
   {k:"Resting metabolism",v:sig(BMR,2)+" W",n:endo?"Kleiber's law: about 3.4 × mass^0.75 watts.":"Cold-blooded: about a seventh of a mammal's at the same body temperature, and lower still when cool."},
   {k:"Food per day",v:`${sig(kcal,2)} kcal, about ${PB.fmtMass(food)} of ${Dg.food}`,n:"Field metabolism is roughly "+(endo?"3":"1.6")+" × resting."},
-  {k:a.vert?"Brain":"Neurons",v:a.vert?`${PB.fmtMass(brain/1000)} (EQ ${sig(eq,2)})`:`about ${sig(neurons,2)}`,n:a.vert?(BR?BR.n+" ":"")+"Jerison's encephalization quotient: brain ≈ EQ × 0.12 × mass(g)^(2/3). Humans are about 7.":"Invertebrate brains are counted in neurons; an octopus has about 500 million, a human about 86 billion."},
-  {k:"Lifespan",v:PB.fmtTime(life),n:"Allometric estimate for its group, adjusted for brain size, safety and metabolism."},
-  {k:"Age at maturity",v:PB.fmtTime(matur),n:"Roughly a sixth of lifespan in warm-blooded animals."},
-  ...(gest?[{k:gestL,v:PB.fmtTime(gest/365),n:"Scales with mass to about the quarter power."}]:[]),
-  ...(young!=null?[{k:"Young per year",v:sig(young,2),n:"Smaller animals breed faster; big-brained ones much slower."}]:[]),
+  {k:a.vert?"Brain":"Neurons",v:a.vert?`${PB.fmtMass(brain/1000)} (EQ ${sig(eq,2)})${NR?", about "+PB.bigN(NR[0])+" nerve cells":""}`:`about ${r2n(neurons)}`,n:a.vert?(NR?(NR[1]?`Nerve cells were counted in ${NR[1]}, a relative. `:"Nerve cells were counted in this species. "):"")+(BR?BR.n+" ":"")+"Jerison's encephalization quotient: brain ≈ EQ × 0.12 × mass(g)^(2/3). Humans are about 7.":"Invertebrate brains are counted in neurons; an octopus has about 500 million, a human about 86 billion."},
+  {k:"Lifespan",v:(AG&&AG[0]?"up to ":"")+PB.fmtTime(life),n:AG&&AG[0]?PB.AGEN[SL]||"The longest on record for this species, from the AnAge database. Most live much less.":"An estimate from its size and group, adjusted for brain size, safety and metabolism."},
+  ...(!AG||AG[1]?[{k:"Age at maturity",v:PB.fmtTime(matur),n:AG?"Recorded for females of this species (AnAge).":"Roughly a sixth of lifespan in warm-blooded animals."}]:[]),
+  ...(gest?[{k:gestL,v:PB.fmtTime(gest/365),n:AG&&AG[2]?"Recorded for this species (AnAge)."+(a.grp==="Mammals"&&S.anc==="ursid"?" Bears pause the embryo first, and that wait is not counted.":""):"An estimate from its size."}]:[]),
+  ...(young!=null&&(!AG||AG[3])?[{k:"Young per year",v:sig(young,2),n:AG?"Litter size times litters a year (AnAge).":"Smaller animals breed faster; big-brained ones much slower."}]:[]),
   ...(heart?[{k:"Resting heart rate",v:sig(heart,2)+" beats/min",n:"About 241 × mass^−0.25 for mammals."}]:[]),
   ...(breath?[{k:"Breathing rate",v:sig(breath,2)+" breaths/min",n:"About 53.5 × mass^−0.26 for mammals."}]:[]),
   {k:"Body temperature",v:bodyT,n:endo?"Warm-blooded.":"Cold-blooded."},
-  ...(top!=null&&top>.05?[{k:"Top running speed",v:sig(top,2)+" km/h",n:"Hirt et al. (2017) size–speed model, adjusted for its body plan."}]:[]),
-  ...(swim?[{k:"Swimming speed",v:sig(swim,2)+" km/h cruise",n:"Scales weakly with size; streamlining roughly doubles it."}]:[]),
-  ...(fly?[{k:"Flight speed",v:sig(fly,2)+" km/h cruise",n:"Scales with mass^(1/6) and falls in denser air."}]:[]),
+  ...(top!=null&&top>.05?[{k:"Top running speed",v:sig(top,2)+" km/h",n:TP&&TP[1]==="land"?(TP[3]?`Borrowed from ${TP[3]}, a close relative. We found no careful measurement for this species.`:TP[2]?"Recorded for this species.":SL==="trex"?"The most its leg bones could take, by one careful model.":"The figure usually quoted for this species. We found no careful measurement."):"An estimate from size and build (Hirt et al. 2017). Not measured, and often on the high side."}]:[]),
+  ...(swim?[{k:"Swimming speed",v:sig(swim,2)+" km/h in a burst",n:TP&&TP[1]==="water"?(TP[3]?`Borrowed from ${TP[3]}, a close relative. We found no careful measurement for this species.`:TP[2]?"Recorded for this species.":"The figure usually quoted for this species."):"An estimate. Everyday swimming is several times slower."}]:[]),
+  ...(fly?[{k:"Flight speed",v:sig(fly,2)+" km/h cruise",n:bird?"From a rule fitted to birds tracked by radar on migration (Alerstam 2007). Slower in denser air.":"An estimate from its size. Slower in denser air."}]:[]),
   ...(!c.aquatic&&a.limbs>0&&L!=="sessile"?[{k:"Comfortable walking pace",v:sig(walk,2)+" km/h",n:`Froude number 0.25 at ${c.g} g: stronger gravity allows faster walking.`}]:[]),
   {k:"Population density",v:sig(dens,2)+" per km²",n:"Damuth's law, adjusted for diet: meat-eaters live far more thinly."},
   {k:"Home range",v:PB.fmtArea(range),n:"Rough scaling; predators need far more ground."},
@@ -338,7 +345,7 @@ PB.evolve=function(S0){
  /* ---------- labels for the drawing ---------- */
  const used=new Set(),labels=[];ranked.forEach(t=>{const d=T[t.id];if(labels.length<9&&!used.has(d.part)){used.add(d.part);labels.push({part:d.part,label:d.n})}});
  /* ---------- organs ---------- */
- const organs={brain:a.vert?clamp(eq/6,.3,1):clamp(Math.log10(neurons||1e6)/11,.25,1),brainL:a.vert?`Brain, ${PB.fmtMass(brain/1000)}`:`Brain, ${sig(neurons,2)} neurons`,resp:has("gills")?"gills":a.resp,gut:/grazer|browser|herbivore/.test(c.diet)?"ferment":Dg.tr==="carn"?"short":Dg.tr==="omni"?"medium":"long",gutL:/grazer|browser|herbivore/.test(c.diet)?"Fermentation gut":Dg.tr==="carn"?"Short meat-eater's gut":"Gut",venom:tr.has("venom"),bladder:a.metab==="fish"&&a.skel==="bone",heartL:a.metab==="mollusc"?"Three hearts":a.metab==="reptile"&&S.anc!=="croc"?"Three-chambered heart":a.vert?"Four-chambered heart":"Tube heart"};
+ const organs={brain:a.vert?clamp(eq/6,.3,1):clamp(Math.log10(neurons||1e6)/11,.25,1),brainL:a.vert?`Brain, ${PB.fmtMass(brain/1000)}`:`Brain, about ${r2n(neurons)} nerve cells`,resp:has("gills")?"gills":a.resp,gut:/grazer|browser|herbivore/.test(c.diet)?"ferment":Dg.tr==="carn"?"short":Dg.tr==="omni"?"medium":"long",gutL:/grazer|browser|herbivore/.test(c.diet)?"Fermentation gut":Dg.tr==="carn"?"Short meat-eater's gut":"Gut",venom:tr.has("venom")&&!/^(ant|monotreme)$/.test(S.anc),bladder:a.metab==="fish"&&a.skel==="bone",heartL:a.metab==="mollusc"?"Three hearts":a.metab==="reptile"&&S.anc!=="croc"?"Three-chambered heart":a.vert?"Four-chambered heart":"Tube heart"};
  /* ---------- evolutionary path ---------- */
  const ord=derived.slice().sort((x,y)=>T[x.id].my-T[y.id].my);
  const groups=[];const per=Math.max(1,Math.ceil(ord.length/5));for(let i=0;i<ord.length;i+=per)groups.push(ord.slice(i,i+per));
@@ -391,7 +398,7 @@ function statBlock(sp,x){const{mass:M,c,a,form:f}=sp,has=id=>sp.traits.some(t=>t
  const acts=[];const hit=(nm,kind,n=dmg[0],d=dmg[1],extra="")=>acts.push({n:nm,t:`Melee attack: ${sg(atk)} to hit, reach ${size==="Huge"||size==="Gargantuan"?10:5} ft., one target. Hit: ${dstr(n,d,md(STR))} ${kind} damage.${extra}`});
  if(c.mind==="sapient"&&has("tooluse"))acts.push({n:"Spear",t:`Melee or ranged attack: ${sg(prof+Math.max(md(STR),md(DEX)))} to hit, reach 5 ft. or range 20/60 ft. Hit: ${dstr(1,6,Math.max(md(STR),md(DEX)))} piercing damage.`});
  if(!/grazer|browser|nectar|filter/.test(c.diet)||carn)hit("Bite","piercing",dmg[0],dmg[1],has("venom")?` The target must succeed on a DC ${8+prof+md(CON)} Constitution saving throw or take ${dstr(Math.max(1,dmg[0]),6,0)} poison damage.`:"");
- if(/claws|blades|pincers/.test(f.hands)||has("digiclaws"))hit(f.hands==="pincers"?"Pincer":"Claws","slashing",Math.max(1,dmg[0]-0),Math.max(4,dmg[1]-2),f.hands==="pincers"?" The target is grappled (escape DC "+(10+md(STR))+").":"");
+ if((/claws|blades|pincers/.test(f.hands)&&!(sp.S.sh&&sp.S.sh.claws===0))||has("digiclaws"))hit(f.hands==="pincers"?"Pincer":"Claws","slashing",Math.max(1,dmg[0]-0),Math.max(4,dmg[1]-2),f.hands==="pincers"?" The target is grappled (escape DC "+(10+md(STR))+").":"");
  if(has("horns")||has("tusks")||f.ex.includes("horns"))hit(has("tusks")?"Tusks":"Gore","piercing");
  if(has("tailclub")||has("tailspikes"))hit("Tail","bludgeoning",dmg[0]+1,dmg[1]);
  if(sp.plan==="serpent"||sp.plan==="naga")acts.push({n:"Constrict",t:`Melee attack: ${sg(atk)} to hit, reach 5 ft. Hit: ${dstr(dmg[0],dmg[1],md(STR))} bludgeoning damage, and the target is grappled (escape DC ${10+md(STR)}).`});

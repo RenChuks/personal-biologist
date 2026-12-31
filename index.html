@@ -208,6 +208,7 @@ td.n{color:var(--dim);font-size:14px}
 .cx details{background:var(--pn);border:1px solid var(--ln);border-radius:12px}
 .cx summary{list-style:none;cursor:pointer;padding:12px 16px;display:flex;gap:10px;align-items:center;min-height:48px}
 .cx summary::-webkit-details-marker{display:none}
+.split.realc{display:grid;gap:18px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}@media(max-width:760px){.split.realc{grid-template-columns:minmax(0,1fr)}}
 .cx summary b{font-family:var(--hd);font-weight:600;font-size:16.5px}
 .cx summary .tag{margin:0 0 0 auto;flex:none}
 .cx .bd{padding:0 16px 14px}
@@ -258,7 +259,7 @@ footer{border-top:1px solid var(--ln);padding:22px 0 40px;color:var(--dim);font-
 .assumed{margin-top:8px;font-size:14px;color:#c8d8cf}.assumed b{color:#ffd27a;font-weight:600}
 
 nav{gap:2px}nav a{padding:0 12px}
-@media(max-width:860px){header{position:static}nav{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));overflow:visible;gap:3px;padding-bottom:8px}nav a{justify-content:center;padding:0 2px;font-size:14px;background:var(--pn)}html{scroll-padding-top:12px}}
+@media(max-width:860px){header{position:static}nav{display:grid;grid-template-columns:repeat(7,auto);overflow:visible;gap:3px;padding-bottom:8px}nav a{justify-content:center;padding:0 2px;font-size:14px;background:var(--pn)}html{scroll-padding-top:12px}}
 .lab2{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);grid-template-areas:"side stage" "side below";grid-template-rows:auto 1fr;gap:16px 18px;align-items:start;padding:16px 0 40px}
 .stage{grid-area:stage}.side{grid-area:side;position:sticky;top:80px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin}.below{grid-area:below}
 @media(max-width:980px){.lab2{grid-template-columns:minmax(0,1fr);grid-template-areas:"stage" "side" "below"}.side{position:static;max-height:none}}
@@ -370,6 +371,15 @@ nav{gap:2px}nav a{padding:0 12px}
 .scanbox{position:relative;background:radial-gradient(130% 100% at 50% 15%,#0c2318,#040f0a)}.scanbox:before,.scanbox:after{content:"";position:absolute;width:20px;height:20px;border:2px solid var(--mint);opacity:.75}.scanbox:before{left:10px;top:10px;border-right:0;border-bottom:0}.scanbox:after{right:10px;bottom:10px;border-left:0;border-top:0}
 .spl .chgs ul{grid-template-columns:repeat(auto-fill,minmax(310px,1fr))}.spl .chgs li{overflow:hidden}.spl .chgs li b{white-space:nowrap}.spl .chgs li span{min-width:0}
 @media(max-width:900px){.spl{grid-template-columns:1fr}.spl .ctrl{position:static;max-height:none}.spec{grid-template-columns:1fr}}
+.whs{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:18px 0 12px;font:600 20px var(--hd)}.whs select{width:auto;max-width:100%;min-height:46px;font:600 17px "IBM Plex Sans",sans-serif}
+.whg{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;align-items:start}.whst{position:sticky;top:74px}.whst canvas,.wgc,.whcard canvas{display:block;width:100%;min-height:240px;border-radius:16px;border:1px solid var(--ln);background:#06140e}.whb{margin-top:10px}
+.wht{font-size:clamp(24px,2.6vw,34px);margin:10px 0 6px;text-wrap:balance}.vb{display:inline-block;padding:4px 12px;border-radius:20px;font:600 14px "IBM Plex Sans",sans-serif;color:#04140c;background:var(--mint)}.vb.bad{background:var(--amber)}.vb.dead{background:var(--coral)}.vb.no{background:#c9d3ce}
+.rng.wide{grid-template-columns:minmax(0,1fr) minmax(96px,auto)}.tblw{overflow-x:auto}.wk{width:100%;border-collapse:collapse}.wk th,.wk td{padding:9px 14px 9px 0;border-bottom:1px solid var(--ln);text-align:left;vertical-align:top;font-weight:400}.wk th{color:var(--dim)}.wk td:nth-child(2){font-family:var(--mono);color:var(--ink)}
+.whp{margin:10px 0}.whp>b{display:block;font-size:14px;color:var(--dim);margin-bottom:6px}
+.whcard{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:center;margin:16px 0;padding:14px;border-radius:20px;border:1px solid var(--ln2);background:var(--pn)}.whcard h3{font-size:26px;margin:8px 0;text-wrap:balance}
+.rcl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin:12px 0}.rcl>div{display:flex;gap:8px}.rcl select{flex:1;min-width:0}
+.film{width:min(860px,calc(100vw - 24px));max-width:none;border:1px solid var(--ln2);border-radius:18px;background:var(--pn);color:var(--ink);padding:16px}.film::backdrop{background:#020806d9}.film canvas{width:100%;display:block;border-radius:12px;min-height:240px}.fh,.fr{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:0 0 10px}.fr{margin:10px 0}.fh h3{margin:0}.fc{min-height:3em;margin:4px 0;font-weight:500}.film:not(.ok) .fr{visibility:hidden}
+@media(max-width:860px){.whg,.whcard{grid-template-columns:minmax(0,1fr)}.whst{position:static}nav.main{gap:2px}nav.main a{font-size:13px;padding:0 4px}}@media(max-width:560px){.rcl{grid-template-columns:minmax(0,1fr)}.wk th,.wk td{display:block;padding:0;border:0}.wk tr{display:block;padding:9px 0;border-bottom:1px solid var(--ln)}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
@@ -380,7 +390,7 @@ nav{gap:2px}nav a{padding:0 12px}
   <span><b id="brandName">The Personal Biologist</b><small id="brandSub">Speculative evolution laboratory</small></span>
  </a>
  <nav class="main" aria-label="Sections">
-  <a href="#start">Home</a><a href="#worlds">Worlds</a><a href="#lab">Lab</a><a href="#saved">Saved</a><a href="#learn">Learn</a><a href="#play">Play</a>
+  <a href="#start">Home</a><a href="#what">What if</a><a href="#worlds">Worlds</a><a href="#lab">Lab</a><a href="#saved">Saved</a><a href="#learn">Learn</a><a href="#play">Play</a>
  </nav>
 </div></header>
 
@@ -391,7 +401,14 @@ nav{gap:2px}nav a{padding:0 12px}
  <form class="qbox" id="askForm"><label for="askQ">Or ask for something</label><textarea id="askQ" rows="1" placeholder="a bear that can fly and breathe fire"></textarea><button class="btn pri">Work it out</button></form>
  <div class="chips" id="askEx"></div>
  <div id="askOut"></div>
+ <div id="dayBox"></div>
  <div id="startGal"></div>
+</section>
+
+<section data-v="what" hidden>
+ <div class="hero"><h2>What if?</h2><p>Name an animal and something ridiculous. The lab works it out with real physics, from that animal's own weight, length and energy, and acts out the answer.</p></div>
+ <form class="qbox" id="whatForm"><label for="whatQ">Type anything</label><textarea id="whatQ" rows="1" placeholder="an exploding fish"></textarea><button class="btn pri">Work it out</button></form>
+ <div id="whatOut"></div>
 </section>
 
 <section data-v="worlds" hidden>
@@ -438,7 +455,7 @@ nav{gap:2px}nav a{padding:0 12px}
   <div class="stage">
    <div id="chalBar"></div>
    <div class="spec-h">
-    <div><h2 id="sName"></h2><div class="sci" id="sSci"></div></div>
+    <div><h2 id="sName"></h2><div class="sci" id="sSci"></div><button class="btn sm" id="sLike" hidden style="margin-top:8px;text-align:left;white-space:normal"></button></div>
     <button class="verd" id="sVerdB" title="See why"><span class="dots" id="sDots"></span><b id="sVerd"></b></button>
    </div>
    <div class="scan"><div id="scanner" hidden></div><div id="live"><div class="st-ui" id="stUi"><button data-st="walk" aria-pressed="false">Walk</button><button data-st="pins" aria-pressed="true">Points</button><button data-st="earth" aria-pressed="false">On Earth</button><button data-st="out" aria-label="Zoom out">−</button><button data-st="in" aria-label="Zoom in">+</button></div></div><div class="sweep" id="sweep"></div><div class="pv" id="pvTag" hidden></div></div>
@@ -447,7 +464,7 @@ nav{gap:2px}nav a{padding:0 12px}
    <div id="info" aria-live="polite"></div>
    <div class="under">
     <div class="lb" id="lbWrap"><span class="small muted">Labels</span><div class="seg in" id="lbSeg" role="group" aria-label="Labels on the drawing"><button data-lb="names">Names</button><button data-lb="numbers">Numbers</button><button data-lb="off">Off</button></div></div>
-    <div class="row" style="margin-left:auto"><button class="btn sm" id="bUndo">Undo</button><button class="btn sm" id="bRedo">Redo</button><button class="btn sm" id="bRand">Surprise me</button><button class="btn sm pri" id="bSave">Save</button></div>
+    <div class="row" style="margin-left:auto"><button class="btn sm" id="bUndo">Undo</button><button class="btn sm" id="bRedo">Redo</button><button class="btn sm" id="bRand">Surprise me</button><button class="btn" id="bFilm">Watch it evolve</button><button class="btn sm pri" id="bSave">Save</button></div>
    </div>
    <p class="small muted" id="viewNote" style="margin:0 0 8px"></p>
    <div id="delta" aria-live="polite"></div>
@@ -532,7 +549,7 @@ nav{gap:2px}nav a{padding:0 12px}
 </main>
 <footer><div class="wrap">
  <p>Everything is computed on this page from built-in data: real scaling laws (Kleiber, Jerison, Damuth, Hirt and others), physiology and examples from living and fossil species, and rules about natural selection. The creatures are reasoned speculation, not predictions, and the numbers are estimates, usually good to within a factor of two. The drawings are simplified.</p>
- <p>Also as plain pages: <a href="https://personal-biologist.pages.dev/read/">Everything</a> · <a href="https://personal-biologist.pages.dev/read/about/">How sure is this?</a> · <a href="https://personal-biologist.pages.dev/read/legends/">Legends</a> · <a href="https://personal-biologist.pages.dev/read/limits/">Limits</a> · <a href="https://personal-biologist.pages.dev/read/why/">Why animals look like that</a> · <a href="https://personal-biologist.pages.dev/read/questions/">Questions</a> · <a href="https://personal-biologist.pages.dev/read/animals/">Animals</a> · <a href="https://personal-biologist.pages.dev/read/gene-edits/">Gene edits</a> · <a href="https://personal-biologist.pages.dev/read/solutions/">How bodies cope</a> · <a href="https://personal-biologist.pages.dev/read/worlds/">Worlds</a></p>
+ <p>Also as plain pages: <a href="https://personal-biologist.pages.dev/read/">Everything</a> · <a href="https://personal-biologist.pages.dev/read/about/">How sure is this?</a> · <a href="https://personal-biologist.pages.dev/read/legends/">Legends</a> · <a href="https://personal-biologist.pages.dev/read/what-if/">What if</a> · <a href="https://personal-biologist.pages.dev/read/limits/">Limits</a> · <a href="https://personal-biologist.pages.dev/read/why/">Why animals look like that</a> · <a href="https://personal-biologist.pages.dev/read/questions/">Questions</a> · <a href="https://personal-biologist.pages.dev/read/animals/">Animals</a> · <a href="https://personal-biologist.pages.dev/read/gene-edits/">Gene edits</a> · <a href="https://personal-biologist.pages.dev/read/solutions/">How bodies cope</a> · <a href="https://personal-biologist.pages.dev/read/worlds/">Worlds</a></p>
  <noscript><p>The lab needs JavaScript. The plain pages above work without it.</p></noscript>
 </div></footer>
 <script src="js/data-life.js"></script>
@@ -563,6 +580,10 @@ nav{gap:2px}nav a{padding:0 12px}
 <script src="js/lore2.js"></script>
 <script src="js/fieldnotes.js"></script>
 <script src="js/saga.js"></script>
+<script src="js/kit.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/acts.js"></script>
+<script src="js/odd.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
