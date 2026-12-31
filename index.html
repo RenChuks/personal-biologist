@@ -8,6 +8,7 @@
 <meta property="og:title" content="The Personal Biologist"><meta property="og:type" content="website">
 <meta property="og:description" content="Create monstrous and beautiful creatures, grounded in real science.">
 <meta property="og:url" content="https://personal-biologist.pages.dev/"><meta property="og:site_name" content="The Personal Biologist">
+<meta property="og:image" content="https://personal-biologist.pages.dev/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A shaggy invented animal standing in a dusk landscape, with the name The Personal Biologist"><meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="https://personal-biologist.pages.dev/">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"The Personal Biologist","url":"https://personal-biologist.pages.dev/","description":"A free speculative evolution lab. Describe a creature, splice a real animal or bend a world, and see what biology allows, what it costs and where it breaks.","applicationCategory":"EducationalApplication","operatingSystem":"Any web browser","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <meta name="theme-color" content="#06110c">
@@ -378,6 +379,7 @@ nav{gap:2px}nav a{padding:0 12px}
 .whp{margin:10px 0}.whp>b{display:block;font-size:14px;color:var(--dim);margin-bottom:6px}
 .whcard{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:20px;align-items:center;margin:16px 0;padding:14px;border-radius:20px;border:1px solid var(--ln2);background:var(--pn)}.whcard h3{font-size:26px;margin:8px 0;text-wrap:balance}
 .rcl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 14px;margin:12px 0}.rcl>div{display:flex;gap:8px}.rcl select{flex:1;min-width:0}
+.n3{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:10px 0 0;padding:10px 14px;border:1px solid var(--ln2);border-radius:12px;background:var(--pn)}.n3[hidden]{display:none}.n3 p{margin:0;flex:1 1 320px}.cmp.one{align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.cmp img{max-width:100%;height:auto}.fr .btn{white-space:nowrap}.fr{flex-wrap:wrap}.fr input{flex:1 1 200px}@media(max-width:760px){.cmp.one{grid-template-columns:1fr;gap:12px}}
 .film{width:min(860px,calc(100vw - 24px));max-width:none;border:1px solid var(--ln2);border-radius:18px;background:var(--pn);color:var(--ink);padding:16px}.film::backdrop{background:#020806d9}.film canvas{width:100%;display:block;border-radius:12px;min-height:240px}.fh,.fr{display:flex;align-items:center;gap:12px;justify-content:space-between;margin:0 0 10px}.fr{margin:10px 0}.fh h3{margin:0}.fc{min-height:3em;margin:4px 0;font-weight:500}.film:not(.ok) .fr{visibility:hidden}
 @media(max-width:860px){.whg,.whcard{grid-template-columns:minmax(0,1fr)}.whst{position:static}nav.main{gap:2px}nav.main a{font-size:13px;padding:0 4px}}@media(max-width:560px){.rcl{grid-template-columns:minmax(0,1fr)}.wk th,.wk td{display:block;padding:0;border:0}.wk tr{display:block;padding:9px 0;border-bottom:1px solid var(--ln)}}
 </style>
@@ -459,6 +461,7 @@ nav{gap:2px}nav a{padding:0 12px}
     <button class="verd" id="sVerdB" title="See why"><span class="dots" id="sDots"></span><b id="sVerd"></b></button>
    </div>
    <div class="scan"><div id="scanner" hidden></div><div id="live"><div class="st-ui" id="stUi"><button data-st="walk" aria-pressed="false">Walk</button><button data-st="pins" aria-pressed="true">Points</button><button data-st="earth" aria-pressed="false">On Earth</button><button data-st="out" aria-label="Zoom out">−</button><button data-st="in" aria-label="Zoom in">+</button></div></div><div class="sweep" id="sweep"></div><div class="pv" id="pvTag" hidden></div></div>
+   <div class="n3" id="n3" role="status" hidden></div>
    <div class="lp" id="lp"><div class="seg in" id="lpT" role="group" aria-label="Time of day"><button data-tod="day">Day</button><button data-tod="dusk">Dusk</button><button data-tod="night">Night</button></div><label class="lpb"><span class="small muted">Place</span><select id="lpB" aria-label="Show it in another place"></select></label><button class="btn sm" id="lpA" hidden>Let it adapt here</button><p class="small muted" id="lpN" aria-live="polite" hidden></p></div>
    <div class="vw" id="views" role="group" aria-label="What to look at"></div>
    <div id="info" aria-live="polite"></div>

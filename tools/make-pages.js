@@ -72,7 +72,7 @@ for(const q of P){const url=SITE+q.p,r=rel(q.p),crumbs=[[NAME,SITE]];if(q.p!=="r
 <title>${E(q.t)} | ${NAME}</title>
 <meta name="description" content="${E(q.d)}">
 <link rel="canonical" href="${url}">
-<meta property="og:title" content="${E(q.t)}"><meta property="og:description" content="${E(q.d)}"><meta property="og:type" content="${q.art?"article":"website"}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="${NAME}">
+<meta property="og:title" content="${E(q.t)}"><meta property="og:description" content="${E(q.d)}"><meta property="og:type" content="${q.art?"article":"website"}"><meta property="og:url" content="${url}"><meta property="og:site_name" content="${NAME}"><meta property="og:image" content="https://personal-biologist.pages.dev/preview.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A shaggy invented animal standing in a dusk landscape, with the name The Personal Biologist"><meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#06110c">
 <style>${css}</style>
 <script type="application/ld+json">${JSON.stringify(ld).replace(/</g,"\\u003c")}</script>

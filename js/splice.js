@@ -150,7 +150,7 @@ const cap=x=>x.charAt(0).toUpperCase()+x.slice(1);
 /* the species' own look, applied to the drawing (engine calls this) */
 PB.spLook=(f,k)=>{const s=PB.stockOf(k);if(!s)return;const L=s.look;
  f.base=L.b;f.acc=L.c;f.pat=L.p==="plain"?"none":L.p==="rosettes"?"spots":L.p;
- if(L.e)f.ears=L.e;if(L.t)f.tail=L.t==="stub"?"short":L.t;if(L.l)f.legs*=L.l;if(L.n)f.neck*=L.n;
+ if(L.e)f.ears=L.e;if(/^(lion|tiger|leopard|jaguar|snowleopard|puma|cheetah|camel|bactrian)$/.test(k))f.ears="round";if(k==="rhino")f.ears="pointed";if(L.t)f.tail=L.t==="stub"?"short":L.t;if(L.l)f.legs*=L.l;if(L.n)f.neck*=L.n;
  f.ex=[...new Set([...f.ex,...(L.x||[])])];
  const b=BODY[k];if(b){f.pr=b.pr||null;if(b.no)f.ex=f.ex.filter(x=>!b.no.includes(x));if(b.f)Object.assign(f,b.f)}};
 /* body proportions of each real species, as shares of its shoulder height, set by eye from the living animal */
