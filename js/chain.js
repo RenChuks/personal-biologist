@@ -62,6 +62,11 @@ const DW={eyeN:(a,b)=>[`${b} eyes instead of ${a}`,b>a?"Each new pair needs its 
  hue:()=>["Its colour is tinted by hand",""],dark:()=>["It is shaded lighter or darker by hand",""]};
 PB.bodyDiff=(A,B)=>{const a=A.form||{},b=B.form||{},out=[];
  const sa=(A.S&&A.S.sh)||{},sb=(B.S&&B.S.sh)||{};
+ /* traits whose whole point is something you can see */
+ const TW={eyeshine:"The eyes throw light back at night, the way a cat's do in headlights",slitpupil:"The pupils narrow to slits",horizpupil:"The pupils become level bars",glow:"Patches of it glow in the dark",transparency:"Its body turns glassy",structcolor:"Its colours catch the light and shift with the angle",osteoderms:"Bony plates set into the skin",quills:"Quills stand out of the coat",mane:"A mane around the neck and shoulders",crest:"A crest rises on its head"},
+ ta=new Set((A.traits||[]).map(t=>t.id)),tb=new Set((B.traits||[]).map(t=>t.id));
+ Object.keys(TW).forEach(k=>{if(tb.has(k)&&!ta.has(k))out.push({t:TW[k],d:""});else if(ta.has(k)&&!tb.has(k))out.push({t:"It loses what "+(PB.TRAITS[k]?PB.TRAITS[k].n.toLowerCase():k)+" gave it",d:""})});
+ if((a.aim||0)!==(b.aim||0))out.push({t:b.aim>0?"The eyes swing round to face forward":b.aim<0?"The eyes move out to the sides of the head":"The eyes return to where they sat",d:b.aim>0?"Both eyes now see the same patch of world, which is what lets it judge distance.":b.aim<0?"It can watch almost all the way round, but has little overlap to judge distance with.":""});
  Object.keys(DW).forEach(k=>{const x=PB.dialVal(sa,k),y=PB.dialVal(sb,k);if(x===y||!isFinite(x)||!isFinite(y))return;if(Math.abs(y-x)<(k==="eyeN"||k==="limbN"?.5:.06))return;const[t,d]=DW[k](x,y);out.push({t,d})});
  if((a.eyes||2)!==(b.eyes||2))out.push({t:`${b.eyes} eyes instead of ${a.eyes}`,d:b.eyes>a.eyes?"Each new pair needs its own nerve and its own share of the brain, so they rarely pay for themselves on a face that already sees well.":"Fewer eyes to feed and wire."});
  if(a.eyeSize!==b.eyeSize&&EW[a.eyeSize]&&EW[b.eyeSize])out.push({t:`The eyes go from ${EW[a.eyeSize]} to ${EW[b.eyeSize]}`,d:b.eyeSize==="large"?"A wider opening gathers more light, at the cost of a heavier head and a more fragile eye.":b.eyeSize==="tiny"?"An eye that is never used is expensive to keep, and the first thing selection lets go.":""});
@@ -72,6 +77,10 @@ PB.bodyDiff=(A,B)=>{const a=A.form||{},b=B.form||{},out=[];
  if(far(a.base,b.base)>40)out.push({t:dl!=null&&dl2!=null&&Math.abs(dl2-dl)>.08?`Its main colour grows ${dl2>dl?"paler":"darker"}`:"Its main colour shifts",d:""});
  else if(far(a.acc,b.acc)>60)out.push({t:"Its markings change colour",d:""});
  return out};
+/* a trait the body could not keep alongside another: never swallowed, always said out loud */
+PB.clashH=(A,B)=>{const old=new Set(((A&&A.audit)||[]).map(x=>x.t)),now=((B&&B.audit)||[]).filter(x=>/had to go$/.test(x.t)&&!old.has(x.t));
+ if(!now.length)return"";const esc=PB.esc;
+ return`<div class="clsh">${now.map(x=>`<p><b>${esc(x.t)}.</b> ${esc(x.d)}</p>`).join("")}</div>`};
 PB.bodyH=(A,B)=>{const D=PB.bodyDiff(A,B);if(!D.length)return"";const esc=PB.esc;
  return`<div class="bdy"><h4>What you can see</h4><ul>${D.map(x=>`<li><b>${esc(x.t)}.</b>${x.d?" "+esc(x.d):""}</li>`).join("")}</ul></div>`};
 PB.chainH=(A,B,what)=>{const C=PB.chain(A,B);if(C.length<2)return"";if(C.length>9)C.length=9;const esc=PB.esc,cf=PB.cf;

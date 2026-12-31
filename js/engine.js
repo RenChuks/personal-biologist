@@ -177,11 +177,13 @@ PB.evolve=function(S0){
  const removed=[];S.block.forEach(id=>{const t=tr.get(id);if(t&&t.src!=="chosen"){removed.push(t);tr.delete(id)}});
  // mutually exclusive
  if(tr.has("giant")&&tr.has("dwarf"))tr.get("giant").src==="chosen"?tr.delete("dwarf"):tr.delete("giant");
- if(tr.has("nighteyes")&&tr.has("eyeloss"))tr.delete("nighteyes");
- if(tr.has("camo")&&tr.has("warning"))tr.delete("camo");
+ /* Two traits that cannot both be true. What you asked for yourself wins; the clash is written down, never swallowed. */
+ const YOU=new Set(S.traits||[]),CLASH=[],clash=(a,b,fall,why)=>{if(!tr.has(a)||!tr.has(b))return;const d=YOU.has(a)&&!YOU.has(b)?b:YOU.has(b)&&!YOU.has(a)?a:fall;tr.delete(d);CLASH.push([d,d===a?b:a,why])};
+ clash("nighteyes","eyeloss","nighteyes","An eye that has been given up cannot also be rebuilt for the dark.");
+ clash("camo","warning","camo","Hiding and shouting are opposite jobs: a pattern cannot do both.");
+ clash("bareskin","thickcoat",c.temp<15?"bareskin":"thickcoat","Bare skin and a thick coat are the same skin doing opposite jobs.");
+ clash("countershade","depigment","countershade","Countershading needs pigment to work with.");
  if(c.loco==="flier"&&tr.has("flightless"))tr.delete("flightless");
- if(tr.has("bareskin")&&tr.has("thickcoat"))tr.delete(c.temp<15?"bareskin":"thickcoat");
- if(tr.has("countershade")&&tr.has("depigment"))tr.delete("countershade");
  const has=id=>tr.has(id)&&tr.get(id).src!=="inherited";
  /* ---------- size ---------- */
  const soft=!a.vert&&!/insect|arachnid|crustacean|alien/.test(a.metab),arthMax=soft?1/c.g:.5*Math.pow(c.po2/.21,4),landMax=80000/Math.pow(c.g,3),flyMax=250*c.atm/Math.pow(c.g,1.5)*[["armor",.6],["shell",.25],["osteoderms",.75],["mineralarmor",.6],["blubber",.8],["ferment",.8]].reduce((k,[id,v])=>k*(tr.has(id)?v:1),1);
@@ -312,6 +314,7 @@ PB.evolve=function(S0){
  ];
  /* ---------- audit ---------- */
  const au=[],A_=(lv,t,d)=>au.push({lv,t,d});
+ CLASH.forEach(([d,k,why])=>{const DN=PB.TRAITS[d],KN=PB.TRAITS[k];if(DN&&KN)A_("warn",`${DN.n} had to go`,`${why} It kept ${KN.n.toLowerCase()}. To have ${DN.n.toLowerCase()} instead, remove ${KN.n.toLowerCase()} first.`)});
  if(a.lost.includes("limbs")&&["upright","quadruped","theropod","centauroid","hexapod","octopod"].includes(plan))A_("fail","Regrowing lost legs",`Snakes lost their limbs over 100 million years ago and the genes have decayed (Dollo's law). Choose the coiled-body plan for a realistic route.`);
  if(a.lost.includes("limbs")&&(has("hands")||has("bipedal")))A_("fail","Hands from nothing","With no limbs to work with, hands or legs would have to evolve from scratch. The tail tip or snout is the realistic manipulator.");
  if(c.loco==="flier"&&a.limbs===0)A_("fail","Wings from nothing","Every wing in the backboned world is a rebuilt arm. A limbless line has no arm to rebuild. Some snakes do glide, by flattening their ribs.");

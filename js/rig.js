@@ -96,11 +96,12 @@ PB.rig=function(sp){
      ell(p,[r0*1.17*h,r0*1.14*h,r0*1.17*h],bn,.07*h);
      ell(add(p,add(mul(up,r0*.92*h),mul(d,r0*.12*h))),[r0*1.15*h,r0*.36*h,r0*1.25*h],bn,.05*h,0,[d,up,sd2]);
      P.push({t:1,c:add(p,add(mul(d,r0*1.02*h),mul(up,-r0*.02*h))),r:[r0*.74*h,r0*op*h,r0*.98*h],bn,k:.01,m:0,sub:1,sk:.02*h,rot:[d,up,sd2]});
-     EY.push({p,r:r0*h,d,bn,seat:1,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk});
+     EY.push({p,r:r0*h,d,bn,seat:1,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk,shine:SHN});
     }else{const kr=kr0;
-     EY.push({p,r:Math.max(.008,r*h*eyeR*kr),d,bn,sink:o.sink,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk});
+     EY.push({p,r:Math.max(.008,r*h*eyeR*kr),d,bn,sink:o.sink,pupil:o.pupil||(has("slitpupil")?1:has("horizpupil")?2:0),milk,shine:SHN});
      if(o.brow!==0&&!milk)ell(L(x-.03,y+r*1.05*eyeR,z*s*.96),[r*1.5*h*eyeR,r*.5*h*eyeR,r*1.1*h*eyeR],bn,.02,0,rot)}})};
-  const eye=(x,y,z,r,look,o={})=>{if(!n)return;r*=A.eyek||1;const prs=clamp(Math.round((Z.eyeN||2)/2),1,4);
+  const SHN=has("eyeshine")?1:0,aim=f.aim||0,eye=(x,y,z,r,look0,o={})=>{if(!n)return;r*=A.eyek||1;
+   const look=aim?norm([look0[0]+.42*aim,look0[1],look0[2]*(aim>0?.42:1.5)]):look0;z*=1+(aim>0?-.22:aim<0?.24:0);x+=aim>0?.05:aim<0?-.06:0;const prs=clamp(Math.round((Z.eyeN||2)/2),1,4);
    for(let e2=0;e2<prs;e2++){const k=Math.pow(.86,e2),dir=e2?norm([look[0]*(1-.1*e2),look[1]+.16*e2,look[2]*(1+.3*e2)]):look;
     eyePair(x-.05*e2,y+.15*e2,z*(1+Math.min(.84,.34*e2)),r*k,dir,o,e2)}
    ey=[x,y,z]};
@@ -301,5 +302,5 @@ PB.rig=function(sp){
  if(!AN.defence)AN.defence=AN.skin;["limbs","life","inside"].forEach(k=>AN[k]=AN[k]||AN.body);
  {const nb=B.findIndex(b=>b.k==="neck");if(nb>=0&&B.headAt){const nx=B.findIndex((b,i)=>i>nb&&b.k==="neck"),q3=B[nx>0?nx:nb].p;AN.neck={p:nx>0?q3:lerp(q3,B.headAt,.45),bn:nx>0?nx:nb}}if(AN.wingR)AN.wing=AN.wingR}
  const COV={fur:0,skin:1,scales:2,feathers:3,chitin:4,plates:5}[f.cov];
- return{P,TB,LF,GR,EY,B,AN,PT,FN,look:{show:f.show||null,pf:f.pf||1,base:f.base,acc:f.acc,eye:f.eye,pat:anc==="human"&&!has("camo")&&!has("warning")?"plain":f.pat,hum:hd==="hominid"?1:0,hair:hd==="hominid"&&f.cov==="skin"&&!f.bald?1:0,hairC:f.hair||"#241711",cov:COV==null?1:COV,shag:f.cov==="fur"?(.25+Math.max(E.shag,has("thickcoat")||sp.S.sl==="mammoth"?.7:0)*1.1)*(has("thickcoat")?1.35:/^(ungulate|hippo)$/.test(anc)&&!/^(yak|bison|sheep|goat|camel|bactrian|llama|boar)$/.test(sp.S.sl||"")?.4:1)*z("coat"):f.cov==="feathers"?.5:0,glow:X.has("glow")?1:0,quills:X.has("quills")?1:0,axis:plan==="upright"?1:0,wet:f.aquatic||/skin/.test(f.cov)&&/Amphib|Mollusc/.test(sp.a.grp)?1:0,trans:has("transparency")?1:0},float:B.float,flying:B.flying,lean:f.lean||0,slide:B.slide||null,hop:B.hop||0}};
+ return{P,TB,LF,GR,EY,B,AN,PT,FN,look:{show:f.show||null,pf:f.pf||1,base:f.base,acc:f.acc,eye:f.eye,pat:anc==="human"&&!has("camo")&&!has("warning")?"plain":f.pat,hum:hd==="hominid"?1:0,hair:hd==="hominid"&&f.cov==="skin"&&!f.bald?1:0,hairC:f.hair||"#241711",cov:COV==null?1:COV,shag:f.cov==="fur"?(.25+Math.max(E.shag,has("thickcoat")||sp.S.sl==="mammoth"?.7:0)*1.1)*(has("thickcoat")?1.35:/^(ungulate|hippo)$/.test(anc)&&!/^(yak|bison|sheep|goat|camel|bactrian|llama|boar)$/.test(sp.S.sl||"")?.4:1)*z("coat"):f.cov==="feathers"?.5:0,glow:X.has("glow")?1:0,quills:X.has("quills")?1:0,irid:has("structcolor")?1:0,plate:has("osteoderms")?1:0,axis:plan==="upright"?1:0,wet:f.aquatic||/skin/.test(f.cov)&&/Amphib|Mollusc/.test(sp.a.grp)?1:0,trans:has("transparency")?1:0},float:B.float,flying:B.flying,lean:f.lean||0,slide:B.slide||null,hop:B.hop||0}};
 })();
