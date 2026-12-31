@@ -41,7 +41,26 @@ function ok(id,c){const a=c.a,t=c.trait;switch(id){
  case"migration":return c.plan!=="serpent";
  case"venom":return a.grp!=="Mammals"||a.mass<1;
  default:return T[id]&&T[id].ok?!!T[id].ok(c):true}}
-PB.okTrait=ok;
+PB.okTrait=(id,c)=>!(c.S&&PB.cant(id,c.S.anc,c.a,c.plan,c.S.sl))&&ok(id,c);
+/* ---------- parts a group of animals has nothing to build from ---------- */
+const GRPOF=(k,a)=>k==="annelid"?"W":{placental:"M",marsupial:"M",monotreme:"M",bird:"B",reptile:"R",amphibian:"A",fish:"F",insect:"I",arachnid:"S",crustacean:"C",mollusc:"O",cnidarian:"N"}[a.metab]||"";
+const CANT=[
+ ["thickcoat","RAFON","Fur grows only on mammals, and down only on birds and their dinosaur relatives. This animal's skin has no hair or feather roots to start from. Its relatives in cold places get by with a slow body instead."],
+ ["bareskin","BRFO","Cooling down by sweating is a mammal trick. This animal has no sweat glands. It would pant, find shade or wait for night."],
+ ["carnassials bunodont hypsodont needleteeth tusks","ISCOWN","Teeth of enamel and dentine grow only in animals with a backbone. Others cut and crush with a beak, a shell edge or hardened jaws."],
+ ["osteoderms armor hollowbones keel browridge","ISCOWN","Only animals with a backbone make bone. The others get their armour and support from shell, chitin or muscle."],
+ ["hooves","FISCOWN","A hoof is a toenail that took over the whole toe. With no toes, there is nothing to start from."],
+ ["stingcells","MBRAFISC","Only jellyfish, corals and their relatives build stinging cells. A few sea slugs steal them by eating jellyfish. An animal like this could be venomous in other ways."],
+ ["chelae","MBRAFOWN","This kind of claw is the end of a jointed leg with its skeleton on the outside. Crabs and scorpions have them; a body like this one has no such leg."],
+ ["bigears","BRAFISCOWN","Ears that stand out from the head are a mammal feature. Other animals hear with an eardrum at the surface, with hairs, or through the body."],
+ ["lateralline","MBR","Fish and many amphibians feel water moving along their sides. The animals that left the water for good lost that sense, and none has got it back, not even whales."],
+ ["keratinscales","AFISCOWN","Scales of keratin grow on reptiles, on birds' feet and on a few mammals. Fish scales and insect shells are made of other things."],
+ ["highhemo","IN","This animal does not carry its oxygen in blood the way we do. Insects pipe air straight to their cells, and a jellyfish has no blood."],
+ ["divespleen","ISCOWN","Only animals with a backbone have a spleen."],
+ ["bigchest","IOWN","It has no lungs to enlarge."],
+ ["wings","SCOWN","Among animals without a backbone, only insects have ever grown wings."],
+ ["bigbrain language tooluse culture teaching deception packhunt","N","It has nerves but no brain. Everything clever would have to start from nothing."]].flatMap(([k,g,d])=>k.split(" ").map(id=>[id,g,d]));
+PB.cant=(id,k,a,plan,sl)=>{const g=GRPOF(k,a);if(!g)return null;const r=CANT.find(x=>x[0]===id&&x[1].includes(g));if(r)return r[2];if(a.limbs===0&&/swimmer|serpent|cephalopod|sessile/.test(plan)&&/^(longlegs|digiclaws|webbing|snowshoes|robust|gracile|lowstance|patagium|hooves)$/.test(id))return"It has no legs or toes to build this from.";if((a.lost.includes("teeth")||/^(chicken|pheasant|turkey|guineafowl)$/.test(sl))&&k!=="monotreme"&&/^(carnassials|bunodont|hypsodont|needleteeth|tusks)$/.test(id))return"Its ancestors lost their teeth long ago, and the genes for making enamel have decayed. Bony spikes along the jaw are possible: the extinct pelagornithid birds had them.";if(id==="livebirth"&&/^(corvid|raptor|ratite|parrot|theropod|croc|turtle)$/.test(k))return"No bird, crocodile or turtle, living or fossil, is known to have given birth. They have stayed with eggs all along.";return null};
 /* what a thinking member of each family would most likely work with */
 PB.GRIPS=["hands","trunk","prehtail","beakhand","liptendrils","tongueorgan","mouthhand","chelae","fanfingers"];
 PB.MANIP={};[["primate rodent marsupial","hands","It already holds food in its front paws, so those become its hands"],["ursid mustelid","hands","It already turns food over in its paws, as bears and otters do"],["monotreme lizard frog theropod","hands","Its front feet have free fingers to work with"],["corvid parrot raptor ratite","beakhand","The beak does the fine work while a foot holds on, as in crows and parrots"],["ungulate","liptendrils","Hoofs can't hold things, so the lips learn to"],["proboscid","trunk","The trunk already does this"],["snake","prehtail","With no limbs, the tail and the coils do the holding"],["canid felid","mouthhand","Paws built for running or stabbing can't grip well, so the mouth does the careful work"],["cetacean pinniped fish shark croc turtle hippo pangolin salamander bat","mouthhand","Its mouth is the best tool it has"],["beetle ant spider","mouthhand","Jaws and front legs together already cut, carry and build"],["crab stomatopod","chelae","Its claws already hold and crack things"]].forEach(([ks,t,w])=>ks.split(" ").forEach(k=>PB.MANIP[k]=[t,w]));
@@ -77,7 +96,7 @@ PB.evolve=function(S0){
  c.plan=plan;
  /* trait collection */
  const tr=new Map(),SL=S.sl&&PB.REAL&&PB.REAL[S.sl]&&PB.stockOf(S.sl).look.a===S.anc?S.sl:null,LIVE=!!SL&&S.time<=.01;/* LIVE: a species as it is, with no time to adapt */
- const add=(id,why,src)=>{if(!T[id]||tr.has(id))return;c.trait=id;if(src!=="chosen"&&!ok(id,c))return;tr.set(id,{id,why,src})};
+ const add=(id,why,src)=>{if(!T[id]||tr.has(id))return;c.trait=id;if(src!=="chosen"&&!PB.okTrait(id,c))return;tr.set(id,{id,why,src})};
  const inh=(id,why)=>{if(T[id]&&!tr.has(id))tr.set(id,{id,why,src:"inherited"})};
  const sameDiet=c.diet===a.diet,sameLoco=c.loco===a.loco;
  (PB.INH[S.anc]||[]).forEach(id=>inh(id,"Inherited from its ancestor"));
@@ -145,9 +164,9 @@ PB.evolve=function(S0){
  if(S.press.includes("nofire")&&c.mind!=="sapient")tr.delete("bigjaws"),tr.delete("fermenting");
  if(S.press.includes("islandP")||c.island){/* island rule handled by size */}
  // environment: traits this world favours (removable)
- {let n=0;const envMax=S.time<.3?0:3+S.wild*2;Object.keys(T).forEach(id=>{const d=T[id];if(!d.env||tr.has(id)||n>=envMax)return;c.trait=id;if(!ok(id,c))return;let w=null;try{w=d.env(c)}catch(e){}if(w){const k=tr.size;add(id,w,"env");if(tr.size>k)n++}})}
+ {let n=0;const envMax=S.time<.3?0:3+S.wild*2;Object.keys(T).forEach(id=>{const d=T[id];if(!d.env||tr.has(id)||n>=envMax)return;c.trait=id;if(!PB.okTrait(id,c))return;let w=null;try{w=d.env(c)}catch(e){}if(w){const k=tr.size;add(id,w,"env");if(tr.size>k)n++}})}
  // contingency: with wild evolution, history adds chance innovations
- if(S.wild>=2){const ids=Object.keys(T),r=PB.rng?PB.rng("wild:"+JSON.stringify([S.anc,S.biome,S.press,S.time])):Math.random;let n=0,g=0;while(n<3&&g++<60){const id=ids[Math.floor(r()*ids.length)];if(tr.has(id)||/bigbrain|language|culture|tooluse|giant|dwarf|wings|sixlimbs|gills|pelvicgrasp/.test(id))continue;c.trait=id;if(!ok(id,c)||T[id].v&&T[id].v(c))continue;const k=tr.size;add(id,"A chance innovation that happened to pay off: evolution is contingent, and history could have gone many ways","wild");if(tr.size>k)n++}}
+ if(S.wild>=2){const ids=Object.keys(T),r=PB.rng?PB.rng("wild:"+JSON.stringify([S.anc,S.biome,S.press,S.time])):Math.random;let n=0,g=0;while(n<3&&g++<60){const id=ids[Math.floor(r()*ids.length)];if(tr.has(id)||/bigbrain|language|culture|tooluse|giant|dwarf|wings|sixlimbs|gills|pelvicgrasp/.test(id))continue;c.trait=id;if(!PB.okTrait(id,c)||T[id].v&&T[id].v(c))continue;const k=tr.size;add(id,"A chance innovation that happened to pay off: evolution is contingent, and history could have gone many ways","wild");if(tr.size>k)n++}}
   // a real species keeps what it really has, not what the lab would predict for it
  if(LIVE){[...tr].forEach(([id,t])=>{if(t.src!=="inherited"&&t.src!=="founder")tr.delete(id)});PB.REAL[SL].has.forEach(id=>inh(id,"This species has it"))}
  if(SL&&PB.NOTS&&PB.NOTS[SL])PB.NOTS[SL].forEach(id=>{const t=tr.get(id);if(t&&/inherited|founder/.test(t.src))tr.delete(id)});
@@ -293,7 +312,7 @@ PB.evolve=function(S0){
  if(a.lost.includes("limbs")&&(has("hands")||has("bipedal")))A_("fail","Hands from nothing","With no limbs to work with, hands or legs would have to evolve from scratch. The tail tip or snout is the realistic manipulator.");
  if(c.loco==="flier"&&a.limbs===0)A_("fail","Wings from nothing","Every wing in the backboned world is a rebuilt arm. A limbless line has no arm to rebuild. Some snakes do glide, by flattening their ribs.");
  if(a.lost.includes("flight")&&c.loco==="flier")A_("warn","Re-evolving flight","No flightless bird lineage is known to have regained flight. It would mean rebuilding wings, keel and flight muscles.");
- if(a.lost.includes("teeth")&&(has("carnassials")||has("needleteeth")||has("hypsodont")))A_("warn","Teeth from a toothless lineage","Its ancestors lost their teeth. Bony tooth-like spikes are possible (the extinct pelagornithid birds had them), but not true teeth.");
+ if(S.anc==="monotreme"&&(has("carnassials")||has("needleteeth")||has("hypsodont")))A_("warn","Teeth from a toothless lineage","Its ancestors lost their teeth. Bony tooth-like spikes are possible (the extinct pelagornithid birds had them), but not true teeth.");
  if(a.lost.includes("hindlimbs")&&plan!=="swimmer")A_("fail","Whales back on land","Whales have lost their hind limbs and their bodies are built around water. A return to land would most likely be a seal-like crawl on flippers.");
  if(plan==="centauroid"&&a.vert&&a.limbs===4)A_("fail","A third pair of limbs","Backboned animals have had exactly four limbs for about 370 million years. Centaurs need a six-limbed ancestor.");
  if(tr.has("flippers")&&!c.aquatic&&!/swimmer|amphibious/.test(c.loco)&&a.limbs>0&&plan!=="theropod")A_("warn","Flippers on dry land","Paddles are superb in water and slow on land. Seals haul themselves along, and a sea turtle crawls. Give it water, or webbed feet, which do both.");
@@ -335,6 +354,7 @@ PB.evolve=function(S0){
  else if(need>S.time&&!S.made)A_("warn","A rushed timeline",`These changes would normally take about ${sig(need,2)} million years; ${S.time} is tight but possible with strong selection.`);
  else if(!S.made)A_("ok","Enough time",`About ${sig(Math.max(.01,need),2)} million years of change fits in ${S.time} million.`);
  if(S.time>80&&derived.length<4&&!S.made)A_("warn","Deep time changes more","After this long, a lineage usually changes far beyond a few traits, often into several species.");
+ derived.forEach(t=>{const y=PB.cant(t.id,S.anc,a,plan,S.sl);if(y)A_("fail","Nothing to build it from: "+lc(T[t.id].n),y)});
  derived.forEach(t=>{const v=T[t.id].v&&T[t.id].v(c);if(v&&!au.some(x=>x.d===v))A_("warn",T[t.id].n,v)});
  removed.forEach(t=>{const strong=/^pressure|climate|planet|plan|loco|env/.test(t.src);if(strong)A_("warn","Removed: "+T[t.id].n,`You removed this, but ${lc(t.why)}. Without it the species is fighting its environment; expect it to be rarer, slower to spread or more likely to go extinct.`)});
  if(c.loco==="sessile"&&a.vert)A_("warn","A rooted vertebrate","Sea squirts are our chordate relatives that settled down for life, absorbing most of their own nervous system. A rooted backboned animal would follow the same path, losing its brain and limbs.");
