@@ -219,6 +219,8 @@ PB.evolve=function(S0){
  else dim={l:.36*cb,t:"long",h:.36*cb*.6*leg};
  const RL=SL&&PB.REAL[SL];
  if(RL&&RL.dm&&plan===(RL.plan||(S.anc==="human"?"upright":a.plan))){const k=RL.dm*Math.cbrt(m/PB.stockOf(SL).kg);if(dim.l&&RL.dt!=="tall")dim.h=dim.h?dim.h*k/dim.l:dim.h;if(RL.dt==="tall"){if(dim.l&&dim.h)dim.l*=k/dim.h;dim.h=k}else dim.l=k;dim.t=RL.dt;dim.real=1}
+ /* big bodies on land change shape: legs thicker and shorter, feet padded. k is how many times more weight each leg carries than its ancestor's did */
+ let grav=null;if(a.vert&&a.limbs>0&&!c.aquatic&&!/swimmer|flier|serpent|naga|cephalopod|sessile/.test(plan)){const m0=RL&&PB.stockOf(SL)?PB.stockOf(SL).kg:a.mass,n0=/upright|theropod/.test(a.plan)||S.anc==="human"?2:4,n1=/upright|theropod/.test(plan)?2:4,k=m/n1/(m0/n0),per=m/n1,gr=clamp(Math.log10(Math.max(1,per/90))/Math.log10(1000/90),0,1),g0=clamp(Math.log10(Math.max(1,m0/n0/90))/Math.log10(1000/90),0,1);if(k>1.6&&per>60){const T=clamp(Math.pow(k/1.6,1/7)*(1+.25*Math.max(0,gr-g0)),1,2.1),L=1-.2*Math.max(0,gr-g0);grav={k,T,L,gr:Math.max(0,gr-(g0>.5?g0:0)),per,m0};const q=Math.pow(L,.6);if(dim.t==="tall")dim.h*=q}}
  dim.m=dim.t==="tall"?dim.h:dim.l;
  /* ---------- form for drawing ---------- */
  const af=a.form,f={plan,head:af.head,cov:af.cov,pat:af.pat,base:af.base,acc:af.acc,eye:af.eye,eyes:af.eyes!=null?af.eyes:2,eyeSize:"small",ears:af.ears,tail:af.tail,hands:af.hands,ex:[...(af.ex||[])],bulk:1,legs:1,neck:1,endo:c.endo,aquatic:c.aquatic||c.loco==="swimmer"};
@@ -237,7 +239,7 @@ PB.evolve=function(S0){
  if(PB.DIET[c.diet].tr==="carn"&&!f.ex.includes("fangs")&&!(LIVE&&!f.fg)&&!/^(turtle|frog|salamander)$/.test(S.anc)&&/feline|canine|ursine|reptile|croc|alien|hominid|primate/.test(f.head))f.ex.push("fangs");
  if(c.loco==="flier"&&(a.grp==="Arthropods"||S.anc==="alien6"&&plan==="hexapod"))f.ex.push("wings");
  [...tr.values()].forEach(t=>{const d=T[t.id];if(d.f&&t.src!=="inherited")d.f(f,c)});
- const env=PB.envOf(c);f.env=env;
+ const env=PB.envOf(c);f.env=env;if(grav)f.grav=grav;
  const tinted=["camo","countershade","depigment","darkpigment","warning","mimicry","brightcolor","photosym"].some(id=>tr.has(id));
  if(!tinted&&a.grp!=="Alien")f.base=mix(f.base,bio.tint,.3);
  if(c.temp<-5&&c.endo&&!tinted&&a.vert)f.base=mix(f.base,"#efeae0",.6);

@@ -13,6 +13,8 @@ function index(){if(IX)return IX;IX=[];const go=h=>()=>U.go(h),add=(k,t,s,w,f)=>
  Object.entries(PB.ANC).forEach(([k,a])=>add("Start from",a.n,"An ancestor line for the lab","animal lineage "+a.desc+" "+a.grp,()=>U.openS({anc:k})));
  Object.entries(PB.TRAITS).forEach(([id,t])=>add("Trait",t.n,t.c,t.ex.join(" "),()=>U.trait(t.n)));
  PB.POWERS.forEach(p=>add("What if",cap(p.n),"Tried on a person first","power "+p.id,go("what/human/"+p.id)));
+ (PB.MICRO||[]).forEach(x=>add("How it is made",x.n,x.one,"microscope molecules zoom how made built structure "+x.L.map(l=>l.t).join(" "),()=>{U.st.made=x.id;U.st.lib="made";U.go("library/made")}));
+ (PB.HERDS||[]).forEach(s=>add("Herd",s.n,s.s,"evolve population generations selection drift herd",()=>{U.st.ex="herd";U.go("experiments/herd")}));
  PB.MYTHS.forEach(m=>add("Monster",m.n,m.kind,m.leg,()=>{U.st.myth=m.id;U.go("library/myths")}));
  PB.WHY.forEach(w=>add("Puzzle",w.q,"",w.big,go("why/"+w.id)));
  PB.LIMITS.forEach(l=>add("Limit",l.n,l.q,"",go("limits/"+l.id)));

@@ -19,7 +19,7 @@ The Personal Biologist is a free speculative evolution lab. You describe a creat
 - Which animals have which abilities, and which crosses between species have been recorded.
 
 ### What is estimated
-- Food needs, top speeds and lifespans of invented animals. Expect them to be right to within about a factor of two.
+- Food needs, top speeds and lifespans of invented animals. On the site each of these numbers carries its own label: measured, a trend fitted across species, or the lab's own estimate. The fitted trends scatter by roughly a factor of two either way; the lab's own estimates are looser than that.
 - Dates in deep time. They come from fossils and from DNA clocks, and the two often disagree by millions of years. Every date here is approximate.
 - Skin temperature, blood pressure limits and the body shapes in the drawings.
 
