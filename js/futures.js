@@ -111,7 +111,12 @@ const COLD={croc:17,alligator:14.2,lizard:5,snake:4,turtle:10,salamander:-2,frog
 const coldOf=(S,M)=>{const c=COLD[S.sl];if(c!=null)return c;const b=COLD[S.anc];return b==null?0:/lizard|snake/.test(S.anc)&&M>5?max(b,12):b};
 /* heat tolerance rises far more slowly than it falls: 0.04 degrees a generation in zebrafish bred for it (Morgan 2020) */
 const UPH=.25;
-const VS=20,RET=.04,NLOC=500,VM=.001;
+const VS=20,RET=.04,NLOC=500,VM=.001,NE=.2;
+/* every assumption above can be replaced from the research bench: o.as = {h2:{trait:value}, sd, vs, ret, nloc, vm, ne, kk, eff, beh, R, unc}.
+   unc = how much of "nobody has measured this" is drawn afresh for each run: 1 as usual, 0 leaves only luck */
+PB.FVER="2.0";
+PB.FASSUME={h2:H2,sd:1,vs:VS,ret:RET,nloc:NLOC,vm:VM,ne:NE,kk:1,eff:1,beh:1,unc:1};
+const as=(o,k)=>o.as&&o.as[k]!=null?o.as[k]:PB.FASSUME[k],fixR=(F,o)=>o.as&&o.as.R?Object.assign({},F,{R:o.as.R}):F,h2of=(o,k)=>o.as&&o.as.h2&&o.as.h2[k]!=null?o.as.h2[k]:H2[A[k].c]*o.h;
 /* how well one average body does: natural log of the share of its possible young that make it. z in natural logs, on = how far the change has come.
    b (if given) receives the exact slope for each trait: how hard selection pulls on it */
 const fit=(ax,dem,z,th,on,q,out,b)=>{let L=0;const n=ax.length;let cost=0;for(let i=0;i<n;i++){const a=q.A[i],e=(z[i]-th[i])/a.sd;L-=e*e/(2*q.vs);cost+=a.food*z[i];if(b)b[i]=-e/(q.vs*a.sd)}
@@ -132,20 +137,20 @@ const idx=(ax,q,sm,hw)=>{q.A=ax.map(k=>k==="heat"&&hw?Object.assign({},A[k],{w:h
 PB.futFit=fit;
 const gauss=r=>{let u;do u=r();while(u<1e-12);return sqrt(-2*log(u))*Math.cos(6.283185307179586*r())};
 /* what nobody has measured for this animal, drawn afresh for every run */
-const draw=(ax,dem,o,r)=>idx(ax,{h:ax.map(k=>clamp(H2[A[k].c]*o.h*exp(.5*gauss(r)-.12),.02,.9)),use:dem.map(D=>ax.map(k=>D.use[k]?D.use[k]*exp(.35*gauss(r)-.06):0)),k:dem.map(D=>(D.k||1)*exp(.3*gauss(r))),beh:dem.map(D=>/^(g|food|poison|plague|trophy)$/.test(D.p)?0:.3*r()),vs:VS*exp(.3*gauss(r)),ed:1.5*gauss(r)},dem.sm,dem.hw);
+const draw=(ax,dem,o,r)=>{const u=as(o,'unc'),q=idx(ax,{h:ax.map(k=>clamp(h2of(o,k)*exp(u*(.5*gauss(r)-.12)),.02,.9)),use:dem.map(D=>ax.map(k=>D.use[k]?D.use[k]*as(o,'eff')*exp(u*(.35*gauss(r)-.06)):0)),k:dem.map(D=>(D.k||1)*as(o,'kk')*exp(u*.3*gauss(r))),beh:dem.map(D=>/^(g|food|poison|plague|trophy)$/.test(D.p)?0:.3*(u<1?u*r()+(1-u)*.5:r())*as(o,'beh')),vs:as(o,'vs')*exp(u*.3*gauss(r)),ed:u*1.5*gauss(r)},dem.sm,dem.hw);const m=as(o,'sd');if(m!==1)q.A=q.A.map(a=>Object.assign({},a,{sd:a.sd*m}));return q};
 const plain=(ax,dem)=>idx(ax,{h:ax.map(k=>H2[A[k].c]),use:dem.map(D=>ax.map(k=>D.use[k]||0)),k:dem.map(D=>D.k||1),beh:dem.map(()=>.15),vs:VS},dem.sm,dem.hw);PB.futPlain=plain;
 const T=120;
 /* one population from start to finish */
-const one=(F,ax,dem,o,seed,times)=>{const r=rngOf("fut"+seed),n=ax.length,q=draw(ax,dem,o,r),sd=ax.map(k=>A[k].sd),z=new Float64Array(n),th=new Float64Array(n),ms=new Float64Array(n),fl=new Float64Array(n).fill(1),ve=q.h.map(h=>1-h),Z=new Float32Array((T+1)*n),Ns=new Float32Array(T+1),why=new Float64Array(dem.length+1);
+const one=(F,ax,dem,o,seed,times)=>{const r=rngOf("fut"+seed),n=ax.length,q=draw(ax,dem,o,r),sd=q.A.map(a=>a.sd),z=new Float64Array(n),th=new Float64Array(n),ms=new Float64Array(n),fl=new Float64Array(n).fill(1),ve=q.h.map(h=>1-h),Z=new Float32Array((T+1)*n),Ns=new Float32Array(T+1),why=new Float64Array(dem.length+1);
  let N=o.N,out=-1,ti=1;Ns[0]=N;const food=dem.find(D=>D.food),lR=log(F.R),b=new Float64Array(n);let g=0;
- const RR=NLOC*2;
+ const RR=as(o,'nloc')*2,VM=as(o,'vm'),RET=as(o,'ret'),NE=as(o,'ne');
  while(g<o.gens){const slow=g>800&&N>.3*o.N&&o.gens>3000,dt=slow?min(8,o.gens-g):1;g+=dt;
   let on=o.over>1?min(1,g/o.over):1;if(o.cyc>1&&(g/o.cyc|0)%2)on=0;
  
   /* the pull on each trait, in spreads */
   fit(ax,dem,z,th,on,q,why,b);for(let i=0;i<n;i++)b[i]=clamp(b[i]*sd[i],-1.2,1.2);
   /* about a tenth of a wild herd counts genetically once booms and busts are included (Frankham 1995). Those happen inside the run here, so a fifth */
-  const Ne=max(2,.2*N);
+  const Ne=max(2,NE*N);
   for(let i=0;i<n;i++){/* genetic variation: used up by fast change, lost by luck in small herds, refilled slowly by mutation */
    const R2=RR*q.h[i],V=q.h[i]*fl[i]*max(.02,1-ms[i]*ms[i]/R2),d=V*b[i]*(b[i]>0&&q.A[i].lin?UPH:1)*dt+sqrt(V*dt/Ne)*gauss(r)*(V>0?1:0);
    z[i]=clamp(z[i]+d*sd[i],q.A[i].w[0],q.A[i].w[1]);ms[i]=(ms[i]+d)*(1-min(.5,VM*ve[i]/q.h[i]*dt));fl[i]+=dt*(VM*ve[i]/q.h[i]*(1-fl[i])-fl[i]/(2*Ne));if(fl[i]<.001)fl[i]=.001;
@@ -160,7 +165,7 @@ const one=(F,ax,dem,o,seed,times)=>{const r=rngOf("fut"+seed),n=ax.length,q=draw
  return{Z,N:Ns,out,why:Array.from(why),h:q.h,beh:q.beh}};
 /* time points: close together early, when most happens */
 PB.futTimes=g=>Array.from({length:T+1},(_,i)=>round(g*Math.pow(i/T,1.6)));
-PB.futRun=(F,o0,seed,runs)=>{const o=Object.assign({},PB.FUT0,o0),ax=PB.futAxes(F),dem=DEM(F,o.E),times=PB.futTimes(o.gens),R=[];for(let i=0;i<(runs||o.runs);i++)R.push(one(F,ax,dem,o,seed+"-"+i,times));return{ax,dem,times,R,o,F}};
+PB.futRun=(F,o0,seed,runs)=>{const o=Object.assign({},PB.FUT0,o0);F=fixR(F,o);const ax=PB.futAxes(F),dem=DEM(F,o.E),times=PB.futTimes(o.gens),R=[];for(let i=0;i<(runs||o.runs);i++)R.push(one(F,ax,dem,o,seed+"-"+i,times));return{ax,dem,times,R,o,F}};
 /* read the runs: who lived, and how the living solved it */
 PB.futRead=X=>{const{ax,dem,R,times,F}=X,n=ax.length,N=R.length,q=plain(ax,dem),alive=R.filter(r=>r.out<0),end=r=>Array.from(r.Z.subarray(T*n,T*n+n));
  const br={};alive.forEach(r=>{const z=end(r);r.z=z;const s=z.map((x,i)=>x/A[ax[i]].sd);let sc=ax.map((k,i)=>0);dem.forEach((D,j)=>{const w=D.food?.6:D.idle||D.pay?.5:1;if(D.food){sc=sc.map((v,i)=>v+max(0,-A[ax[i]].food*z[i])*w);return}
@@ -187,7 +192,7 @@ PB.futMap=(X,rest,ix,iy,x0,x1,y0,y1,W,H,on)=>{const{ax,dem,F}=X,q=plain(ax,dem),
 /* plain breeder's equation with luck, for the track record: start, pull (in spreads), heritability, spread, herd, generations */
 PB.futCheck=({m0,S,h2,sd,N,gens=1,runs=2000,seed="t",h2sd=.08})=>{const r=rngOf("chk"+seed),R=[];for(let i=0;i<runs;i++){let m=m0;const h=clamp(h2+h2sd*gauss(r),.02,.98);for(let g=0;g<gens;g++)m+=h*S+sd*sqrt(1/N)*gauss(r);R.push(m)}R.sort((a,b)=>a-b);return{mid:m0+h2*S*gens,lo:R[runs*.05|0],hi:R[runs*.95|0]}};
 /* a slice of the runs, so several workers can share them */
-PB.futSlice=(F,o0,seed,a,b)=>{const o=Object.assign({},PB.FUT0,o0),ax=PB.futAxes(F),dem=DEM(F,o.E),times=PB.futTimes(o.gens),R=[];for(let i=a;i<b;i++)R.push(one(F,ax,dem,o,seed+"-"+i,times));return R};
+PB.futSlice=(F,o0,seed,a,b)=>{const o=Object.assign({},PB.FUT0,o0);F=fixR(F,o);const ax=PB.futAxes(F),dem=DEM(F,o.E),times=PB.futTimes(o.gens),R=[];for(let i=a;i<b;i++)R.push(one(F,ax,dem,o,seed+"-"+i,times));return R};
 PB.futPack=(F,o0,R)=>{const o=Object.assign({},PB.FUT0,o0);return{ax:PB.futAxes(F),dem:DEM(F,o.E),times:PB.futTimes(o.gens),R,o,F}};
 /* as a background worker */
 if(typeof document==="undefined"&&typeof importScripts==="function")self.onmessage=e=>{const{id,job,F,o,seed,a,b}=e.data;for(let i=a;i<b;i+=5){const R=PB.futSlice(F,o,seed,i,Math.min(b,i+5));self.postMessage({id,job,a:i,R})}};

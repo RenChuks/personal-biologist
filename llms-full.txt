@@ -6611,7 +6611,7 @@ Mammals seal a wound fast with a scar. That stops infection, and it also stops r
 ### The same sum for eight animals
 - Ant: It works, badly. Regrowing 0.25 mg would cost an ant 0.0000035 MJ: all its resting energy for 9.1 days.
 - Mouse: It works, badly. Regrowing 950 mg would cost a mouse 0.013 MJ: all its resting energy for 21 hours.
-- Gecko: Already real. Regrowing 2.5 g would cost a gecko 0.035 MJ: all its resting energy for 18 days.
+- Gecko: Already real. Regrowing 2.5 g would cost a gecko 0.035 MJ: all its resting energy for 17 days.
 - Cat: It works, badly. Regrowing 200 g would cost a cat 2.8 MJ: all its resting energy for 3.4 days.
 - Person: It works, badly. Regrowing 3.3 kg would cost a person 46 MJ: all its resting energy for 6.8 days.
 - Cow: It works, badly. Regrowing 35 kg would cost a cow 490 MJ: all its resting energy for 12 days.
@@ -6678,7 +6678,7 @@ Warm-blooded animals burn about ten times what a cold one does, so they feel it 
 ### The same sum for eight animals
 - Ant: It would work. Leaf-green skin would give an ant 0.18 mW, or 4,100% of what it needs just to rest.
 - Mouse: It works, badly. Leaf-green skin would give a mouse 45 mW, or 26% of what it needs just to rest.
-- Gecko: It would work. Leaf-green skin would give a gecko 85 mW, or 380% of what it needs just to rest.
+- Gecko: It would work. Leaf-green skin would give a gecko 85 mW, or 360% of what it needs just to rest.
 - Cat: It works, badly. Leaf-green skin would give a cat 1.6 W, or 16% of what it needs just to rest.
 - Person: It works, badly. Leaf-green skin would give a person 10 W, or 13% of what it needs just to rest.
 - Cow: It works, badly. Leaf-green skin would give a cow 49 W, or 11% of what it needs just to rest.
@@ -6710,7 +6710,7 @@ So as food it is the worst bargain going: harmless amounts feed nothing, and use
 ### The same sum for eight animals
 - Ant: It would kill the animal. To live on radiation, an ant would have to soak up a deadly human dose every 5.1 seconds.
 - Mouse: It would kill the animal. To live on radiation, a mouse would have to soak up a deadly human dose every 0.49 seconds.
-- Gecko: It would kill the animal. To live on radiation, a gecko would have to soak up a deadly human dose every 10 seconds.
+- Gecko: It would kill the animal. To live on radiation, a gecko would have to soak up a deadly human dose every 9.6 seconds.
 - Cat: It would kill the animal. To live on radiation, a cat would have to soak up a deadly human dose every 1.9 seconds.
 - Person: It would kill the animal. To live on radiation, a person would have to soak up a deadly human dose every 3.8 seconds.
 - Cow: It would kill the animal. To live on radiation, a cow would have to soak up a deadly human dose every 6.8 seconds.
@@ -6779,7 +6779,7 @@ A warm animal would lose its heat to every litre. That is why no mammal or bird 
 ### The same sum for eight animals
 - Ant: It would work. An ant needs 0.003 ml of water a minute over its gills. That could work.
 - Mouse: It would kill the animal. Gills could give a mouse its oxygen. They would also drain 180 W of heat, 1,000 times what it makes.
-- Gecko: It would work. A gecko needs 15 ml of water a minute over its gills. That could work.
+- Gecko: It would work. A gecko needs 16 ml of water a minute over its gills. That could work.
 - Cat: It would kill the animal. Gills could give a cat its oxygen. They would also drain 9.8 kW of heat, 1,000 times what it makes.
 - Person: It would kill the animal. Gills could give a person its oxygen. They would also drain 80 kW of heat, 1,000 times what it makes.
 - Cow: It would kill the animal. Gills could give a cow its oxygen. They would also drain 470 kW of heat, 1,000 times what it makes.
@@ -6942,7 +6942,7 @@ It is a way to throw away waste that would otherwise turn into deadly acid.
 ### The same sum for eight animals
 - Ant: It works, badly. If half its food went into brewing, an ant could make 0.00026 ml a day at 5%.
 - Mouse: It works, badly. If half its food went into brewing, a mouse could make 19 ml a day at 5%.
-- Gecko: It works, badly. If half its food went into brewing, a gecko could make 1.3 ml a day at 5%.
+- Gecko: It works, badly. If half its food went into brewing, a gecko could make 1.4 ml a day at 5%.
 - Cat: It works, badly. If half its food went into brewing, a cat could make 1.1 litres a day at 5%.
 - Person: It works, badly. If half its food went into brewing, a person could make 8.6 litres a day at 5%.
 - Cow: It works, badly. If half its food went into brewing, a cow could make 51 litres a day at 5%.
@@ -7408,6 +7408,1053 @@ The middle strength of selection on a trait was 0.16, on a scale where 0 is no p
 - Less gravity: finer leg bones (bones no longer need to be so heavy); bigger bodies (the ground can carry bigger bodies); longer legs (long legs are safe when falls are soft); slower escapes (flying takes less muscle).
 - Hunted for size: smaller bodies (small ones are not worth shooting); smaller weapons (people leave the ones without trophies); younger parents (they breed before they are big enough to shoot).
 - People close by: calmer animals (calm animals eat while nervous ones hide); stronger guts (a tough gut copes with strange food).
+
+---
+
+## Measured heritability and other numbers of evolution
+
+Page: https://personal-biologist.pages.dev/read/numbers/
+
+Heritability is the share of the differences between parents that reaches their young. It belongs to one population in one place, so two studies of the same animal can both be right.
+
+### Measured in real animals
+- Red deer, birth weight (females): 0.25: in the wild. Kruuk et al. 2000, PNAS https://pmc.ncbi.nlm.nih.gov/articles/PMC15393/
+- Red deer, jaw length (males): 0.601: in the wild. Kruuk et al. 2000, PNAS https://pmc.ncbi.nlm.nih.gov/articles/PMC15393/
+- Red deer, number of calves over a lifetime (total fitness, males): 0.02: in the wild. Kruuk et al. 2000, PNAS https://pmc.ncbi.nlm.nih.gov/articles/PMC15393/
+- Soay sheep (feral, St Kilda), adult body weight: 0.273: in the wild. Berenos et al. 2014, Molecular Ecology https://pmc.ncbi.nlm.nih.gov/articles/PMC4149785/
+- Soay sheep (feral, St Kilda), birth weight: 0.091: in the wild. Berenos et al. 2014, Molecular Ecology https://pmc.ncbi.nlm.nih.gov/articles/PMC4149785/
+- Mute swan, date of first egg: 0.002: in the wild. Charmantier et al. 2006, Proc R Soc B https://pmc.ncbi.nlm.nih.gov/articles/PMC1560027/
+- Brown bear, how specialised the diet is (females): 0.03: in the wild. Hertel et al. 2024, Nature Communications https://pubmed.ncbi.nlm.nih.gov/39613738/
+- Grey wolf, aggression towards other packs: 0.14: in the wild. Schell 2020, Molecular Ecology https://pubmed.ncbi.nlm.nih.gov/32323884/
+- Grey wolf, aggression towards other packs (DNA-based estimate): 0.37: in the wild. Schell 2020, Molecular Ecology https://pubmed.ncbi.nlm.nih.gov/32323884/
+- Rhesus macaque, brain case volume: 0.66: in the wild. Colby et al. 2021, Scientific Reports https://pmc.ncbi.nlm.nih.gov/articles/PMC7895985/
+- Yellow baboon (Amboseli), grooming given to others (females): 0.22: in the wild. McLean et al. 2023, Evolution https://pubmed.ncbi.nlm.nih.gov/37094802/
+- Yellow baboon (Amboseli), number of offspring over a lifetime (females): 0.25: in the wild. Tuliozi et al. 2026, Evolution https://pubmed.ncbi.nlm.nih.gov/42101905/
+- Great tit, how boldly young birds explore: 0.54: in the lab. Drent et al. 2003, Proc R Soc B https://pubmed.ncbi.nlm.nih.gov/12590770/
+- Saltwater crocodile, hatchling body length (snout to vent): 0.6: on farms. Isberg et al. 2005, J Anim Breed Genet https://pubmed.ncbi.nlm.nih.gov/16274420/
+- Saltwater crocodile, age at slaughter size (growth speed): 0.4: on farms. Isberg et al. 2005, J Anim Breed Genet https://pubmed.ncbi.nlm.nih.gov/16274420/
+- Human, adult height: 0.81: in people. Perola et al. 2007, PLoS Genetics https://pubmed.ncbi.nlm.nih.gov/17559308/
+- Human, body mass index (twin studies): 0.75: in people. Elks et al. 2012, Frontiers in Endocrinology https://pubmed.ncbi.nlm.nih.gov/22645519/
+- Human, length of life (men): 0.26: in people. Herskind et al. 1996, Human Genetics https://pubmed.ncbi.nlm.nih.gov/8786073/
+- Human, diastolic blood pressure: 0.303: in people. Tegegne et al. 2020, Hypertension https://pubmed.ncbi.nlm.nih.gov/32829661/
+- Baboon (captive pedigree colony), brain volume: 0.52: in the lab. Rogers et al. 2007, Human Brain Mapping https://pubmed.ncbi.nlm.nih.gov/17437285/
+- Dog, body weight: 0.51: in pets. Strandberg et al. 2023, J Anim Sci https://pubmed.ncbi.nlm.nih.gov/37233614/
+- Dog (lab beagles), seeking contact with people: 0.32: in the lab. Persson et al. 2015, Genes Brain Behav https://pubmed.ncbi.nlm.nih.gov/25703740/
+- House cat (Ragdoll), shyness towards strangers: 0.4: in pets. Salonen et al. 2019, Scientific Reports https://pmc.ncbi.nlm.nih.gov/articles/PMC6538663/
+- Dromedary camel, length of pregnancy: 0.26: on farms. Bene et al. 2021, Acta Vet Hung https://pubmed.ncbi.nlm.nih.gov/34487512/
+- Yak, body weight at 6 months: 0.565: on farms. Kour et al. 2026, Trop Anim Health Prod https://pubmed.ncbi.nlm.nih.gov/41706342/
+- Donkey (Dezhou), skin thickness: 0.15: on farms. Wang et al. 2022, Animal Genetics https://pubmed.ncbi.nlm.nih.gov/35307856/
+- Horse (Yili), height at the withers: 0.72: on farms. Wang et al. 2025, J Equine Vet Sci https://pubmed.ncbi.nlm.nih.gov/39922246/
+- Horse (Yili), average racing speed: 0.347: on farms. Wang et al. 2025, J Equine Vet Sci https://pubmed.ncbi.nlm.nih.gov/39922246/
+- Domestic pig (Duroc), back fat at 120 kg: 0.51: on farms. Do et al. 2026, J Anim Sci https://pubmed.ncbi.nlm.nih.gov/41629767/
+- Domestic pig (pure breeds), litter size: 0.06: on farms. Hernandez-Montiel et al. 2026, J Anim Breed Genet https://pubmed.ncbi.nlm.nih.gov/42758002/
+- Merino sheep (fine wool), wool fibre thickness: 0.66: on farms. Swan et al. 2008, Aust J Exp Agric https://europepmc.org/article/AGR/IND44109067
+- Goat (Murciano-Granadina), length of pregnancy: 0.23: on farms. Ehsaninia et al. 2026, J Anim Breed Genet https://pubmed.ncbi.nlm.nih.gov/41689355/
+- Red fox (farmed), litter size at weaning: 0.114: on farms. Przysiecki et al. 2023, Animal Science Journal https://pubmed.ncbi.nlm.nih.gov/36690423/
+- Rabbit, litter size: 0.07: on farms. Ziadi et al. 2013, J Anim Sci https://pubmed.ncbi.nlm.nih.gov/23658345/
+- Mouse, resting energy use (whole animal): 0.26: in the lab. Wone et al. 2009, Proc R Soc B https://pubmed.ncbi.nlm.nih.gov/19656796/
+- Mouse, body mass: 0.38: in the lab. Wone et al. 2009, Proc R Soc B https://pubmed.ncbi.nlm.nih.gov/19656796/
+- Rat, running endurance: 0.39: in the lab. Koch et al. 1998, Am J Physiol https://pubmed.ncbi.nlm.nih.gov/9791061/
+- Pheasant, body weight at 120 days: 0.3: on farms. Rizzi et al. 1994, Poultry Science https://pubmed.ncbi.nlm.nih.gov/7971661/
+- Chicken (Kadaknath), body weight at 4 weeks: 0.39: on farms. Haunshi et al. 2012, Trop Anim Health Prod https://pubmed.ncbi.nlm.nih.gov/22068634/
+- Turkey, stress hormone in feathers: 0.21: on farms. Leishman et al. 2023, Scientific Reports https://pubmed.ncbi.nlm.nih.gov/36593340/
+- Domestic duck, eggs laid by day 210: 0.35: on farms. Han et al. 2025, Poultry Science https://pubmed.ncbi.nlm.nih.gov/40701000/
+- Greylag goose (farmed), breast muscle weight: 0.69: on farms. Chapuis et al. 2025, Animal https://pubmed.ncbi.nlm.nih.gov/41240403/
+- Common carp, juvenile body weight: 0.26: on farms. Palaiokostas et al. 2018, Frontiers in Genetics https://pmc.ncbi.nlm.nih.gov/articles/PMC5859378/
+- Atlantic salmon, highest temperature tolerated: 0.25: on farms. Ignatz et al. 2025, BMC Genomics https://pubmed.ncbi.nlm.nih.gov/40128646/
+- Honeybee (colony), honey production: 0.2: on farms. Maucourt et al. 2020, Insects https://pubmed.ncbi.nlm.nih.gov/32882855/
+- Chimpanzee, brain size: 0.525: in the lab. Hopkins et al. 2022, Genes Brain Behav (citing earlier work) https://pmc.ncbi.nlm.nih.gov/articles/PMC8830772/
+- Chimpanzee, personality: outgoing behaviour (extraversion): 0.44: in the lab. Wilson et al. 2017, Behavior Genetics https://pmc.ncbi.nlm.nih.gov/articles/PMC5306277/
+- Chimpanzee, personality: dominance: 0.24: in the lab. Wilson et al. 2017, Behavior Genetics https://pmc.ncbi.nlm.nih.gov/articles/PMC5306277/
+- Atlantic salmon, adult female body size: 0.23: in the wild. O'Sullivan et al. 2019, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC6617767/
+- Brown trout, length at a given age: 0.16: in the wild. Serbezov et al. 2010, J Evol Biol https://pubmed.ncbi.nlm.nih.gov/20524953/
+- Russian sturgeon, body weight: 0.18: on farms. Song et al. 2021, Aquaculture https://europepmc.org/article/AGR/IND607471389
+- Cattle (Holstein-Friesian), milk yield: 0.34: on farms. Korosi et al. 2025, Animals https://pmc.ncbi.nlm.nih.gov/articles/PMC12070874/
+- Cattle (Angus, USA), adult body weight of cows: 0.45: on farms. Ojo et al. 2025, J Anim Sci https://pubmed.ncbi.nlm.nih.gov/40580927/
+- Pharaoh ant (colony), group behaviour (foraging, aggression, exploring): 0.17: in the lab. Walsh et al. 2020, American Naturalist https://pubmed.ncbi.nlm.nih.gov/33064586/
+
+### General numbers
+- 0.235: Pooling published studies across animals gave an average heritability of 0.235 for behaviour. Dochtermann et al. 2019, J Heredity https://pubmed.ncbi.nlm.nih.gov/31116388/
+- 0.46: Traits of body shape and size, averaged over 570 estimates. Mousseau and Roff 1987, Heredity https://doi.org/10.1038/hdy.1987.113
+- 0.33: Traits of how the body works, averaged over 104 estimates. Mousseau and Roff 1987, Heredity https://doi.org/10.1038/hdy.1987.113
+- 0.26: Life history traits such as litter size, averaged over 341 estimates. Mousseau and Roff 1987, Heredity https://doi.org/10.1038/hdy.1987.113
+- 0.3: Behaviour, averaged over 105 estimates. Mousseau and Roff 1987, Heredity https://doi.org/10.1038/hdy.1987.113
+- 10%: Estimates that allowed for swings in numbers, uneven family sizes and uneven sex ratios averaged only 0.10 to 0.11. The review covered 192 estimates from 102 species. Frankham 1995, Genetical Research https://www.cambridge.org/core/journals/genetics-research/article/effective-population-sizeadult-population-size-ratios-in-wildlife-a-review/59D48CF3CCD19ECE47163795F6EEA89E
+- 14%: The middle value of the ratio was 0.14 in studies that used genetic data. Palstra and Ruzzante 2008, Molecular Ecology https://agris.fao.org/search/en/records/65df4a307c7033e84bed4f93
+- 23%: Where both numbers described the same group of animals, the middle value was 0.231. Values ran from 0.01 to 0.95, and the authors urge great caution. Palstra and Fraser 2012, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC3488685/
+- 0.16: The middle value of the strength of selection, ignoring its direction, was 0.16. Strong selection was uncommon. Kingsolver et al. 2001, American Naturalist https://pubmed.ncbi.nlm.nih.gov/18707288/
+- 0.1: The middle value of curved selection, ignoring its sign, was only 0.10, so it is usually weak. Kingsolver et al. 2001, American Naturalist https://pubmed.ncbi.nlm.nih.gov/18707288/
+- 0.2 spreads a generation: Scaling field and fossil rates down to a single generation points to about 0.2 standard deviations per generation. Gingerich 2001, Genetica https://pubmed.ncbi.nlm.nih.gov/11838762/
+- 100 breeders: At least 100 effective breeders are needed to keep the loss of fitness to 10 percent or less over five generations. The older rule of 50 was judged too low. Frankham et al. 2014, Biological Conservation https://europepmc.org/article/AGR/IND605360804
+- 1,000 breeders: About 1,000 or more effective breeders are needed to keep evolutionary potential for the long term. The older rule of 500 was judged too low. Frankham et al. 2014, Biological Conservation https://europepmc.org/article/AGR/IND605360804
+- 50 breeders: The long-used rule sets 50 effective breeders as the short-term minimum to avoid inbreeding harm. Jamieson and Allendorf 2012, Trends Ecol Evol https://pubmed.ncbi.nlm.nih.gov/22868005/
+- 500 breeders: The long-used rule sets 500 effective breeders as the long-term minimum for keeping the ability to evolve. Jamieson and Allendorf 2012, Trends Ecol Evol https://pubmed.ncbi.nlm.nih.gov/22868005/
+- 1,377 animals: Models for 1,198 species gave a middle value of 1,377 individuals. The spread between species was very wide. Brook et al. 2006, Ecology Letters https://pubmed.ncbi.nlm.nih.gov/16623722/
+- 0.1 spreads a generation: This model found that the fastest change a population can keep up with may be well below 10 percent of a standard deviation per generation. Treat 0.1 as a ceiling, not a typical value. Burger and Lynch 1995, Evolution https://pubmed.ncbi.nlm.nih.gov/28593664/
+- 25 generations: Hundreds of yeast populations were put in salt that would normally kill them. Those that were large enough could recover by evolving within 25 generations. Bell and Gonzalez 2009, Ecology Letters https://pubmed.ncbi.nlm.nih.gov/19659574/
+- 8.0 in a billion: Mammals averaged 7.97 in a billion per site per generation (95 percent interval 7.04 to 8.90 in a billion). Bergeron et al. 2023, Nature https://pmc.ncbi.nlm.nih.gov/articles/PMC9995274/
+- 10.1 in a billion: Birds averaged 10.1 in a billion per site per generation (95 percent interval 6.1 to 14.2 in a billion). Bergeron et al. 2023, Nature https://pmc.ncbi.nlm.nih.gov/articles/PMC9995274/
+- 11.7 in a billion: Reptiles averaged 11.7 in a billion per site per generation (95 percent interval 5.3 to 18.0 in a billion). Bergeron et al. 2023, Nature https://pmc.ncbi.nlm.nih.gov/articles/PMC9995274/
+- 6.0 in a billion: Fishes averaged 5.97 in a billion per site per generation (95 percent interval 4.39 to 7.55 in a billion). Bergeron et al. 2023, Nature https://pmc.ncbi.nlm.nih.gov/articles/PMC9995274/
+- 12.0 in a billion: In 78 Icelandic families, with fathers aged 29.7 on average, the rate was 12 in a billion per site per generation. Kong et al. 2012, Nature https://pubmed.ncbi.nlm.nih.gov/22914163/
+- 5.4 in a billion: Mice had a rate of 5.4 in a billion per site per generation, about half the human rate. Uchimura et al. 2015, Genome Research https://pubmed.ncbi.nlm.nih.gov/26129709/
+- 0.43: Body form traits had the highest heritability, 0.43 (95 percent interval 0.31 to 0.53), across wild birds and mammals. Young and Postma 2023, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC10625858/
+- 0.28: Body function traits had a heritability of 0.28 (95 percent interval 0.16 to 0.41). Young and Postma 2023, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC10625858/
+- 0.35: Behaviour traits had a heritability of 0.35 (95 percent interval 0.19 to 0.44). Young and Postma 2023, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC10625858/
+- 0.21: Life history traits had a heritability of 0.21 (95 percent interval 0.07 to 0.30). Measures of fitness itself were lower, at 0.12. Young and Postma 2023, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC10625858/
+- 33%: For the Amboseli baboons in Kenya the ratio was 0.329 (95 percent interval 0.172 to 0.537), from 28 years of life records. Storz et al. 2002, Evolution https://pubmed.ncbi.nlm.nih.gov/12038539/
+- 0.31: On a scale where selection on fitness itself is 1, the typical value was 0.54, or 0.31 after removing a known upward bias. This scale differs from the one used by Kingsolver, so the two cannot be swapped. Hereford et al. 2004, Evolution https://pubmed.ncbi.nlm.nih.gov/15562680/
+- 3: The authors set the squared width of the fitness curve to 3 and say this is close to the middle value of earlier surveys. A larger number means weaker stabilising selection. De Lisle et al. 2021, J Evol Biol (citing Estes and Arnold 2007) https://pmc.ncbi.nlm.nih.gov/articles/PMC7983991/
+- 0.001: The authors, working on a nematode worm, say about 0.001 per generation is typical for many kinds of trait. Johnson et al. 2018, Frontiers in Molecular Biosciences https://pmc.ncbi.nlm.nih.gov/articles/PMC6079199/
+- 0.0005: Gene activity traits in a fruit fly averaged 0.0005. The range shown, 0.0005 to 0.005, is the one the paper quotes for life history and body form traits. McGuigan et al. 2014, Genetics https://pmc.ncbi.nlm.nih.gov/articles/PMC3948815/
+- 0.1%: The authors quote a middle value of 0.1 percent for body form traits from a 2011 survey. Bolstad et al. 2014, Phil Trans R Soc B (citing Hansen et al. 2011) https://pmc.ncbi.nlm.nih.gov/articles/PMC4084540/
+- 7.33%: The weighted average was 7.33 percent (95 percent interval 6.19 to 8.49). This is a different scale from the 0.1 percent entry. Young and Postma 2023, Ecology and Evolution https://pmc.ncbi.nlm.nih.gov/articles/PMC10625858/
+- 0.035 spreads a generation: The paper quotes a middle value of 0.035 from a survey of recent evolution over fewer than 80 generations. Reed et al. 2011, PLoS ONE (citing Kinnison and Hendry 2001) https://pmc.ncbi.nlm.nih.gov/articles/PMC3125159/
+- 0.02 spreads a generation: Cold tolerance in northern toads changed at 0.02 haldanes. The paper gives it a minus sign because the lowest tolerated temperature fell. Mittan and Zamudio 2019, Conservation Physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC6379050/
+- 0.056 spreads a generation: Across about 120,000 simulated populations, most of which died out, the middle rate of change was 0.056. The range shown covers the middle half of the results. Pagel et al. 2025, Scientific Reports https://pmc.ncbi.nlm.nih.gov/articles/PMC12678822/
+- 0.04 spreads a generation: Lasting change is mostly limited to 2 to 4 percent of a standard deviation per generation. The authors say this matches field studies. The top of that range is used here. Pagel et al. 2025, Scientific Reports https://pmc.ncbi.nlm.nih.gov/articles/PMC12678822/
+- 0.47 °C a year: A model built on a long-term study near Oxford gave a limit of 0.47 degrees C per year. The result relies heavily on birds adjusting their laying date to the weather. Vedder et al. 2013, PLoS Biology https://pmc.ncbi.nlm.nih.gov/articles/PMC3706305/
+- about 100 generations: The inherited variation found in body traits is worth about 100 generations of new mutation, and in life history traits about 50. At our starting value it would be about 800, so we may be underrating mutation. Houle and colleagues 1996, Genetics https://pmc.ncbi.nlm.nih.gov/articles/PMC1207413/
+
+### What the research bench assumes
+- How strongly traits are passed on: Multiplies the share passed on for every kind of trait. At ×1 that share is 45% for body shape, 33% for how the body works, 30% for behaviour and 25% for life history.
+- Differences between neighbours: How much animals of one herd differ. At ×1, body weight differs by about 13% and leg length by 4.5%. Evolution has nothing to work with when everyone is the same.
+- Share of the herd that counts genetically: Some animals leave many young and most leave few, so a herd loses variety as if it were smaller than it is.
+- New variety from mutation: New inherited variation that appears each generation, as a share of the variation that is not inherited.
+- Genes behind each trait: With more genes behind a trait, it can go on changing for longer before it runs out.
+- How forgiving the old way of life is: How far a body can stray from what suits it before it pays. Measured in squared spreads: 20 is mild, 3 is strict.
+- How fast the rest of the body adjusts: After one trait moves, everything around it has to be retuned. This is the share retuned each generation.
+- Deaths a problem causes: Multiplies the deaths caused by whatever the animals have not solved yet.
+- How much each trait helps: Multiplies what a thicker coat, a longer leg or a stronger gut does about the problem.
+- How much behaviour softens the blow: Animals move, shelter and change what they eat. At ×1 that takes off up to 30% of most problems.
+- Young that live, per parent, in good times: How fast a herd can bounce back. We use 2.7 for birds and mammals and 4 for the rest.
+
+---
+
+## What would it take to fly under its own power?
+
+Page: https://personal-biologist.pages.dev/read/goals/fly/
+
+The animal stays up by flapping its own wings, using muscle power, instead of only slowing or steering a fall.
+
+### The steps
+
+#### 1. Get small and light (well supported)
+The body shrinks over many generations. A small animal can use thin branches and small food, and it is hurt less by a fall. All of that helps with no wings at all.
+Seen in: Small feathered dinosaurs (fossil) (The line that led to birds got smaller again and again for about 50 million years).
+- Source: Lee 2014, Science https://pubmed.ncbi.nlm.nih.gov/25082702/
+
+#### 2. Steer a fall (established)
+A falling animal uses its legs or flat body to turn towards a tree trunk. This pays at once, because landing back on the tree is safer than landing on the forest floor. No wing is needed.
+Seen in: Gliding ant (Cephalotes atratus) (Falling workers get back to their own tree trunk more than 8 times out of 10); Flat canopy spiders (Selenops) (In drop tests, 93 in 100 steered to a nearby trunk).
+- Source: Yanoviak 2005, Nature https://pubmed.ncbi.nlm.nih.gov/15703745/
+- Source: Yanoviak 2015, Journal of the Royal Society Interface https://pubmed.ncbi.nlm.nih.gov/26289654/
+
+#### 3. Glide (established)
+Skin, fins or stretched ribs catch more air, so a leap carries the animal further. In colugos, gliding is faster than climbing through the treetops, although it does not save energy. Some flying lines may have skipped this step.
+Seen in: Colugo (Glides between trees and gains time for feeding); Flying lizard (Draco) (Glides on skin held out by very long ribs).
+- Source: Byrnes 2011, Journal of Experimental Biology https://pubmed.ncbi.nlm.nih.gov/21795564/
+- Source: Byrnes 2011, Integrative and Comparative Biology https://pubmed.ncbi.nlm.nih.gov/21719434/
+- Source: McGuire 2011, Integrative and Comparative Biology https://pubmed.ncbi.nlm.nih.gov/21798987/
+
+#### 4. Flap weakly, but usefully (plausible)
+Weak flapping can press the feet against a slope, or stretch a leap, long before it can lift the body. This is the most argued-over step. Scientists still disagree about whether flight grew out of running, climbing, gliding or something else.
+Seen in: Young ground birds, such as partridges (They flap to run up steep slopes before they are able to fly).
+- Source: Dial 2003, Science https://pubmed.ncbi.nlm.nih.gov/12532020/
+- Source: UC Museum of Paleontology, origins of flight https://ucmp.berkeley.edu/vertebrates/flight/origins.html
+
+#### 5. Make short flights (well supported)
+The wings now carry the body for short distances. Even a brief flight can get an animal away from a hunter or across a gap.
+Seen in: Archaeopteryx (fossil) (Its wing bones match those of birds that flap for short bursts); Onychonycteris (fossil bat) (It could fly, and its wing shape hints at a mix of fluttering and gliding).
+- Source: Voeten 2018, Nature Communications https://pubmed.ncbi.nlm.nih.gov/29535376/
+- Source: Simmons 2008, Nature https://pubmed.ncbi.nlm.nih.gov/18270539/
+- Source: Pei 2020, Current Biology https://pubmed.ncbi.nlm.nih.gov/32763170/
+
+#### 6. Fly strongly (established)
+Bigger flight muscles and light, stiff skeletons keep the animal up for longer. Food, nests and safe places over a much wider area come within reach.
+Seen in: Living bats (Their wing fingers have kept the same proportions for about 50 million years); Pterosaurs (fossil) (The first backboned animals to fly. The largest had wings about 10 metres across).
+- Source: Sears 2006, PNAS https://pubmed.ncbi.nlm.nih.gov/16618938/
+- Source: Rietbergen 2023, PLOS ONE https://pubmed.ncbi.nlm.nih.gov/37043445/
+- Source: Ezcurra 2020, Nature https://pubmed.ncbi.nlm.nih.gov/33299179/
+- Source: Witton 2010, PLOS ONE https://pmc.ncbi.nlm.nih.gov/articles/PMC2981443/
+
+### Where the science ends
+Known science runs out at step 4. The steps before and after it can be seen in living animals or in fossils, but no known fossil shows a bat or a pterosaur halfway between climber and flyer. Nobody knows what made the first weak wingbeats worth the effort, or whether bird flight began in runners, climbers or gliders.
+
+### How often and how long
+At least four times: in insects, pterosaurs, birds and bats. A 2020 study found that a few small feathered dinosaurs outside the bird line may also have had wings good enough for powered flight, so the count could be higher.
+No one has a full dated series from climber or runner to flyer. In the dinosaur line that led to birds, bodies kept shrinking for about 50 million years. For bats, the oldest known skeletons are about 52 million years old and already have full wings, so the earlier steps are missing.
+
+### What helps and what stands in the way
+- Elephant, Hippopotamus: stops it: Far too heavy. The biggest known flyers were pterosaurs of about 200 to 250 kg, and the heaviest flying birds today reach about 22 kg. The line would have to shrink a great deal first.
+- Antelope (bovid), Cat (felid), Dog (canid), Bear (ursid), Monkey (primate), Human (Homo sapiens): makes it harder: In pterosaurs, birds and bats the wing is the front limb. No backboned animal has ever evolved a third pair of limbs, so wings would cost this line its front feet or hands.
+- Ostrich (ratite): makes it harder: Its ancestors could fly, and flight was lost several separate times among these big birds. There is no accepted case of a line like this getting flight back.
+- Tortoise: makes it harder: Its ribs are built into a shell. Even the broad ribs of early turtle relatives made the body stiffer, slowed walking and got in the way of breathing.
+- Snake: makes it harder: It has no arms to turn into wings. Flying snakes do glide, by spreading their ribs and rippling through the air, but that is not powered flight.
+- Ray-finned fish: makes it harder: Flying fish glide well on very large fins. That is a different thing from staying up by flapping.
+- Rodent, Opossum (marsupial): helps: Gliding has evolved at least six separate times in mammals, and both of these groups have living gliders.
+- Bat, Crow (corvid), Hawk (bird of prey), Parrot, Beetle: helps: This line already flies. Insects may have taken to the air about 400 million years ago, long before any backboned animal did.
+
+### Other ways
+- Skin wing: Skin is stretched over a long arm and very long fingers. Bats use four long fingers, and pterosaurs used one. Bats and pterosaurs
+- Feather wing: Feathers make the wing surface, so the hand can shrink and the legs stay free for running and perching. Birds
+- Extra wings: The wings are separate from the legs, so no leg is lost. This has only worked in small animals with a hard outer skeleton. Insects
+
+### Why most animals never go this way
+Flight needs a light body and strong muscles, and every half-built wing has to be useful in its own right. For most animals, running, climbing or swimming a little better pays off sooner.
+
+---
+
+## What would it take to go back to the sea for good?
+
+Page: https://personal-biologist.pages.dev/read/goals/sea/
+
+A line of air-breathing land animals ends up feeding, resting and giving birth in the sea, and never needs to come ashore.
+
+### The steps
+
+#### 1. Wade and feed at the edge (established)
+The animal spends part of its day in shallow water. It finds food there, or safety from hunters on land. Its body is still a land body.
+Seen in: Indohyus (fossil) (A small hoofed wader from the group closest to whales); Hippo (Splits its time between water and land today. It is the closest living relative of whales, not their ancestor).
+- Source: Thewissen 2007, Nature https://pubmed.ncbi.nlm.nih.gov/18097400/
+- Source: University of California, Berkeley, Understanding Evolution: whales https://evolution.berkeley.edu/what-are-evograms/the-evolution-of-whales/
+- Source: Vermeij 2018, Paleobiology https://www.cambridge.org/core/journals/paleobiology/article/land-to-sea-transitions-in-vertebrates-the-dynamics-of-colonization/D2B4DA7BFA051D77E90EA6329E711198
+
+#### 2. Swim well, still walk (established)
+Feet, tail and body shape get better at swimming, but the animal can still walk. It reaches food that waders cannot. Many lines that went to sea stopped about here.
+Seen in: Peregocetus (fossil whale) (Had four legs with small hooves, and tail bones like those of otters and beavers); Sea otter (Keeps warm in cold water partly because its muscles leak energy as heat).
+- Source: Lambert 2019, Current Biology https://pubmed.ncbi.nlm.nih.gov/30955933/
+- Source: Wright 2021, Science https://pubmed.ncbi.nlm.nih.gov/34244415/
+- Source: Motani 2021, Biological Reviews https://pubmed.ncbi.nlm.nih.gov/33904243/
+
+#### 3. Hold more breath, cope with salt (well supported)
+Muscles store more oxygen, so each dive can last longer. The body also has to get by with little or no fresh water. Each small gain means more food per trip.
+Seen in: Seals and whales (Their oxygen-storing muscle protein has changed in a way that goes with packing in much more of it); Ambulocetus (fossil whale) (The chemistry of its remains suggests that it drank both salt and fresh water).
+- Source: Mirceta 2013, Science https://pubmed.ncbi.nlm.nih.gov/23766330/
+- Source: University of California, Berkeley, Understanding Evolution: whales https://evolution.berkeley.edu/what-are-evograms/the-evolution-of-whales/
+
+#### 4. Rebuild the senses (established)
+Ears that work in air work badly under water, and balance organs made for walking do not suit fast rolling and turning. Better underwater hearing helps to find prey straight away.
+Seen in: Early whales (fossil) (Their ears changed from hearing in air to hearing under water in less than 10 million years); Living whales and dolphins (Their balance canals are about three times smaller than in other mammals, once body size is taken into account).
+- Source: Nummela 2007, Anatomical Record https://pubmed.ncbi.nlm.nih.gov/17516434/
+- Source: Spoor 2002, Nature https://pubmed.ncbi.nlm.nih.gov/12000957/
+
+#### 5. Give birth in the water (well supported)
+If young can be born and fed at sea, the animal no longer has to come ashore, where it is slow and easy to catch. Live birth seems to come first, on land. One review found no known case of live birth evolving after a line had gone to sea.
+Seen in: Live-bearing sea snakes (They give birth to live young, so they do not need a beach for eggs); Chaohusaurus (fossil reptile) (An early sea reptile whose young came out head first, a sign that live birth began on land); Maiacetus (fossil whale) (An unborn calf lies head first, which has been read as a sign of birth on land).
+- Source: Motani 2021, Biological Reviews https://pubmed.ncbi.nlm.nih.gov/33904243/
+- Source: Motani 2014, PLOS ONE https://pubmed.ncbi.nlm.nih.gov/24533127/
+- Source: Gingerich 2009, PLOS ONE https://pubmed.ncbi.nlm.nih.gov/19194487/
+- Source: Sanders 2013, Molecular Ecology https://pubmed.ncbi.nlm.nih.gov/23506038/
+
+#### 6. Trade legs for flippers and a tail (established)
+The tail does the pushing, the front limbs steer and the back legs shrink. Swimming gets cheaper and faster. By now a return to land is very unlikely.
+Seen in: Basilosaurus (fossil whale) (A sea-living whale that still had small back legs with feet); Dolphin (Its embryos start to grow back legs, and then the growth stops).
+- Source: Gingerich 1990, Science https://pubmed.ncbi.nlm.nih.gov/17836967/
+- Source: Thewissen 2006, PNAS https://pubmed.ncbi.nlm.nih.gov/16717186/
+- Source: Antar 2023, Communications Biology https://pubmed.ncbi.nlm.nih.gov/37563270/
+- Source: Farina 2023, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/37434524/
+
+#### 7. Breathe water again (against the evidence)
+This would end the need to come up for air. No reptile, bird or mammal has ever got working gills back. Every sea mammal and sea reptile alive still breathes air.
+Seen in: Blue-banded sea snake (Goes a small part of the way. It takes in some oxygen through its skin, and a net of blood vessels in its head probably helps to feed the brain).
+- Source: Palci 2019, Royal Society Open Science https://pubmed.ncbi.nlm.nih.gov/31598325/
+
+### Where the science ends
+Steps 1 to 6 are unusually well recorded, above all in whales. Known science runs out at step 7. Nobody knows if an air-breathing line could ever grow working gills again, because none has, and nobody knows why whales cut the tie to land while seals still come out to give birth.
+
+### How often and how long
+Going back to the sea to feed is common. One careful count finds 69 separate times among reptiles, birds and mammals. Cutting every tie to land is much rarer. Whales, sea cows, live-bearing sea snakes and extinct reptiles such as ichthyosaurs did it.
+Whales are the best-dated case. They came from small land mammals more than 50 million years ago, and fully sea-living whales called basilosaurids are known from about 41 million years ago. That is roughly 10 million years, and new fossils could still move both dates.
+
+### What helps and what stands in the way
+- Tortoise, Crocodilian, Echidna (monotreme): makes it harder: These animals lay eggs on land. Leatherback turtles cross thousands of kilometres of sea and still have to come back to a beach to nest.
+- Crow (corvid), Hawk (bird of prey), Parrot, Ostrich (ratite): makes it harder: Live birth is not known in any bird. Every sea bird still needs somewhere out of the water for its eggs.
+- Lizard, Snake: helps: Live birth has evolved many separate times in lizards and snakes. That is the step that cuts the tie to land.
+- Antelope (bovid), Hippopotamus: helps: Whales came from small hoofed mammals that waded. Hippos are their closest living relatives, but hippos have their own separate history, mostly in Africa.
+- Elephant: helps: The oxygen-storing protein in elephant muscle suggests that elephants had ancestors that lived partly in water.
+- Otter (mustelid), Seal (pinniped): helps: These lines already have good swimmers. In mammals, a shift into water tends to go with a heavier body and a more meat-based diet.
+- Rodent, Bat: makes it harder: Water takes heat away fast. In sea mammals, heat loss sets a strong lower limit on body size, so a tiny animal would have to become much bigger.
+- Frog, Salamander: makes it harder: Salt water is a serious problem for amphibians. Older tadpoles of the crab-eating frog can live in half-strength sea water, but younger ones die in it.
+
+### Other ways
+- Tail swimmer: The tail becomes the engine, the back legs fade away and the young are born in the water. Whales, sea cows and ichthyosaurs
+- Flipper swimmer: The limbs become paddles or underwater wings. Many animals that do this still come ashore to breed. Sea turtles, penguins and sea lions
+- Eel-like swimmer: A long body with a flattened tail ripples through the water, with no limbs needed. Sea snakes
+
+### Why most animals never go this way
+The sea is full of food, but a land animal starts out slow, cold and short of breath there. Many lines feed at sea and stop halfway, because coming ashore to rest and breed still works for them.
+
+---
+
+## What would it take to move from water onto land?
+
+Page: https://personal-biologist.pages.dev/read/goals/land/
+
+A line that breathes and breeds in water ends up able to breathe, move, feed and breed on dry land.
+
+### The steps
+
+#### 1. Gulp air (established)
+Warm, still water can run low on oxygen. A fish that can also take oxygen from air survives there when others cannot. This pays off without ever leaving the water.
+Seen in: Air-breathing fish, such as lungfish (Living fish that get some or all of their oxygen from air).
+- Source: Damsgaard 2020, Acta Physiologica https://pubmed.ncbi.nlm.nih.gov/31630483/
+
+#### 2. Prop up on strong fins (established)
+Strong, bending fins let a fish push along the bottom or hold its head up in the shallows. Legs with toes appeared in animals that still lived in water.
+Seen in: Tiktaalik (fossil) (Its fin had a working shoulder and elbow and could prop up the body); Acanthostega (fossil) (Had legs, but seems to have lived fully in water); Bichir (A fish that, when raised on land, grew changes like those seen in the fossils).
+- Source: Shubin 2006, Nature https://pubmed.ncbi.nlm.nih.gov/16598250/
+- Source: University of California, Berkeley, Understanding Evolution: tetrapods https://evolution.berkeley.edu/what-are-evograms/the-origin-of-tetrapods/
+- Source: Standen 2014, Nature https://pubmed.ncbi.nlm.nih.gov/25162530/
+
+#### 3. Look out over the water (plausible)
+Eyes near the top of the head can watch the bank. Seeing through air reaches much further than seeing through water, so food on shore comes into view.
+Seen in: Early limbed animals (fossil) (Eye sockets nearly tripled in size before these animals lived on land); Crocodiles (A living match for this way of life, watching the bank from the water).
+- Source: MacIver 2017, PNAS https://pubmed.ncbi.nlm.nih.gov/28270619/
+
+#### 4. Make short trips ashore (established)
+The animal comes out for minutes or hours and then goes back. It can escape enemies in the water, or reach food and pools that other fish cannot.
+Seen in: Mudskipper (Props and pushes itself over mud with its front fins); Epaulette shark (Walks on its fins both in and out of water); Unknown early walkers (fossil footprints) (Marks on old tidal flats in Poland, read as tracks of animals with legs, are older than any leg bones known when they were found).
+- Source: Ord 2016, Evolution https://pubmed.ncbi.nlm.nih.gov/27272014/
+- Source: Quigley 2022, Journal of Experimental Zoology A https://pubmed.ncbi.nlm.nih.gov/35384382/
+- Source: Porter 2022, Integrative and Comparative Biology https://pubmed.ncbi.nlm.nih.gov/35896482/
+- Source: Niedzwiedzki 2010, Nature https://pubmed.ncbi.nlm.nih.gov/20054388/
+
+#### 5. Catch and swallow food on land (well supported)
+Fish suck food in with a rush of water, and that does not work in air. A new way to grab and swallow opens up food that no water animal can use.
+Seen in: Mudskipper (Carries a mouthful of water ashore and uses it like a tongue); Acanthostega (fossil) (Its jaw still worked like a fish jaw, so it probably did not feed on land).
+- Source: Michel 2015, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/25788596/
+- Source: Neenan 2014, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/24573844/
+
+#### 6. Breed away from water (established)
+Eggs or young that can manage without a pond free the animal from the shore. They also escape the hunters that live in water.
+Seen in: Direct-developing frogs (Their eggs are laid on land and hatch as tiny frogs, with no tadpole stage); Coconut crab (Lives on land as an adult, but still has to release its young into the sea); Early clawed walkers (fossil footprints) (Tracks from Australia, probably between 359 and 354 million years old, seem to come from an early relative of reptiles).
+- Source: Gomez-Mestre 2012, Evolution https://pubmed.ncbi.nlm.nih.gov/23206128/
+- Source: Veldsman 2021, BMC Genomics https://pubmed.ncbi.nlm.nih.gov/33931033/
+- Source: Long 2025, Nature https://pubmed.ncbi.nlm.nih.gov/40369062/
+
+### Where the science ends
+Steps 1, 2 and 4 can be watched in living fish, and fossils back up the change from fin to leg. Step 3 rests mostly on the size and place of fossil eye sockets. Known science gets thin at step 5. Nobody knows when our own ancestors first fed on land, what drew them out, or how they coped with drying out, because skin, gills and eggs almost never become fossils.
+
+### How often and how long
+All land animals with a backbone come from one group of fleshy-finned fish. Arthropods made the move at least three times: as insects, as spiders and their kin, and as millipedes and centipedes. Crabs have left the sea at least 7 and up to 17 times, some of them for fresh water. Living fish from 33 families come out onto land for a while.
+Tens of millions of years in our own line, with dates still argued over. The fossils that show fins turning into legs are between about 390 and 360 million years old. Clawed footprints from Australia, described in 2025, suggest that the last part went much faster than people thought.
+
+### What helps and what stands in the way
+- Ray-finned fish: helps: Living fish do this again and again. In one family, the blennies, a life spent largely out of water evolved up to seven times.
+- Shark: makes it harder: Epaulette sharks can walk on their fins out of water and can cope with very low oxygen. No shark goes further than short visits.
+- Crab (crustacean): helps: A hard, jointed body already holds itself up in air. Crabs have left the sea many times, although some land crabs still have to return to it to release their young.
+- Dolphin (cetacean): makes it harder: The balance organs of whales no longer suit life on land, and in mammals the changes tied to full water life do not seem to run backwards.
+- Ragworm (annelid): helps: It has been done. Earthworms are segmented worms that live mainly on land, in soil.
+- Octopus: makes it harder: Octopus blood is close to sea water in saltiness, and even the species that can adjust do so only within limits. Control of salt and water would have to come first.
+- Spider, Beetle, Ant (social insect): helps: Their ancestors already made this move. Insects and spiders came ashore separately, both of them very long ago.
+- Frog, Salamander: helps: They already live on both sides. Many frogs have moved their eggs out of water, and some have dropped the tadpole stage.
+
+### Other ways
+- Fins into legs: Fleshy fins with bones inside become legs, and lungs take over from gills. Early four-limbed animals
+- Walk out in armour: Jointed legs and a hard outer skeleton already work in air. Breathing and keeping water in are the hard parts. Insects, spiders and land crabs
+- Stay damp: The animal keeps its moist skin and lives in wet soil or leaf litter, so it never fully faces dry air. Earthworms
+
+### Why most animals never go this way
+On land an animal dries out, weighs more and cannot breathe with ordinary gills. Water life already works well, so most lines gain nothing by leaving.
+
+---
+
+## What would it take to make tools as a way of life?
+
+Page: https://personal-biologist.pages.dev/read/goals/tools/
+
+Most members of the species regularly shape objects and use them to get things done, and the young pick up the skill.
+
+### The steps
+
+#### 1. Work for hidden food (plausible)
+The animal opens, digs or pulls out food that others cannot reach. Careful handling pays at once, above all when easy food runs short.
+Seen in: White-faced capuchin monkey (Turns to insects hidden in wood and plants when fruit is scarce).
+- Source: Melin 2014, Journal of Human Evolution https://pubmed.ncbi.nlm.nih.gov/24636732/
+
+#### 2. Pick up a handy object (established)
+A stone, stick or sponge does a job that teeth, beak or fingers do badly. No shaping is needed yet.
+Seen in: Sea otter (Pounds shellfish on rocks, and uses the same rocks for years); Bottlenose dolphin (Some dolphins in Shark Bay, Australia, use sea sponges as tools when they look for food); Veined octopus (Has been reported carrying coconut shells to hide in).
+- Source: Haslam 2019, Scientific Reports https://pubmed.ncbi.nlm.nih.gov/30872658/
+- Source: Krutzen 2005, PNAS https://pubmed.ncbi.nlm.nih.gov/15947077/
+- Source: Hunt 2013, Cambridge University Press https://www.cambridge.org/core/books/tool-use-in-animals/why-is-tool-use-rare-in-animals/2667E1DA1E0471419329EA429C3D15D3
+- Source: Finn 2009, Current Biology https://pubmed.ncbi.nlm.nih.gov/20064403/
+
+#### 3. Shape the object (established)
+Trimming or bending the object makes it work better. The maker gets more food for its effort, even if nobody ever copies it.
+Seen in: New Caledonian crow (Picks a twig, trims it and sculpts a hook on the end); Goffin's cockatoo (A few wild birds cut up to three kinds of wooden tool to open one fruit).
+- Source: Hunt 2004, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/15101428/
+- Source: O'Hara 2021, Current Biology https://pubmed.ncbi.nlm.nih.gov/34469771/
+
+#### 4. Learn it from others (established)
+Young animals that watch skilled adults do not have to invent everything again. Useful habits then last longer than any one animal.
+Seen in: Chimpanzee (Groups differ in 39 habits, including tool use, that are common in some places and missing in others); Bottlenose dolphin (Sponge use passes mostly from mother to daughter).
+- Source: Whiten 1999, Nature https://pubmed.ncbi.nlm.nih.gov/10385119/
+- Source: Krutzen 2005, PNAS https://pubmed.ncbi.nlm.nih.gov/15947077/
+
+#### 5. Strike a sharp edge on purpose (well supported)
+Hitting stone in the right way gives a cutting edge. It opens up meat, hides, wood and tough plants.
+Seen in: Early human relatives (fossil record) (Sites in Kenya and Ethiopia show regular flake making by about 2.6 million years ago, and perhaps 3 million); Bearded capuchin monkey (Makes sharp flakes by accident when it breaks stones, which shows that flakes alone do not prove a plan).
+- Source: Harmand 2015, Nature https://pubmed.ncbi.nlm.nih.gov/25993961/
+- Source: Plummer 2023, Science https://pubmed.ncbi.nlm.nih.gov/36758076/
+- Source: Braun 2019, PNAS https://pubmed.ncbi.nlm.nih.gov/31160451/
+- Source: Proffitt 2016, Nature https://pubmed.ncbi.nlm.nih.gov/27760117/
+
+#### 6. Build on older ideas (plausible)
+Each generation starts from the best tool so far and improves it, or joins two tools into one. Skill can then grow far past what one animal could invent.
+Seen in: Early humans (fossil record) (Stone points from South Africa look as if they tipped spears about 500,000 years ago); Chimpanzee (Shows a few early signs of this, limited by how rarely groups mix); New Caledonian crow (In tests, some captive birds fitted parts together into a longer tool).
+- Source: Wilkins 2012, Science https://pubmed.ncbi.nlm.nih.gov/23161998/
+- Source: Gunasekaram 2024, Science https://pubmed.ncbi.nlm.nih.gov/39571020/
+- Source: von Bayern 2018, Scientific Reports https://pubmed.ncbi.nlm.nih.gov/30356096/
+- Source: Dean 2014, Biological Reviews https://pubmed.ncbi.nlm.nih.gov/24033987/
+
+### Where the science ends
+Known science runs out at step 6. Many animals use tools and a few shape them, but only the human line is known to have kept improving its tools for millions of years. Nobody knows which came first in our line: better hands, bigger brains, closer groups or more teaching.
+
+### How often and how long
+Using an object as a tool is spread widely but is still rare. It is known in mammals, birds, fish, octopuses and some insects. Shaping a tool is rarer. It is known in chimpanzees, elephants, New Caledonian crows, woodpecker finches, some cockatoos and the human line.
+The oldest stone tools reported are about 3.3 million years old, and they are rough. Regular making of sharp flakes begins between about 3.0 and 2.6 million years ago, and stone points fixed to handles may go back about 500,000 years. Wood rots, so tool making may have begun much earlier, and nobody knows how much.
+
+### What helps and what stands in the way
+- Dolphin (cetacean), Ray-finned fish: makes it harder: Life in water does not suit tool use well, and few water animals use tools. Without hands, the mouth has to do all the holding.
+- Crow (corvid), Parrot: helps: A beak can hold and trim a small object with great care. Crows and parrots also pack very large numbers of nerve cells into small brains.
+- Monkey (primate), Human (Homo sapiens): helps: Grasping hands, a long childhood and life in groups are already there. Chimpanzees have many local tool habits.
+- Elephant: helps: The trunk can handle both heavy and delicate things. Elephants often use tools, and they also change them.
+- Otter (mustelid): helps: Sea otters use stones and rocks often enough to leave marks that scientists can recognise years later.
+- Octopus: makes it harder: Octopuses have clever, flexible arms, but many shallow-water species live only about a year and the mother dies after guarding her eggs. That leaves no time to teach.
+- Bear (ursid): makes it harder: Bears have skilled paws, yet tool use in the wild is barely known. The first report was one brown bear rubbing itself with rocks.
+- Ant (social insect): helps: Some ants use tools, so a big brain is not needed to start. Shaping tools and improving them over time is another matter.
+
+### Other ways
+- Hands: Fingers hold, turn and strike. Both hands can work together on one object. Chimpanzees, capuchins and humans
+- Beak: A precise beak cuts, trims and pokes, while a foot can hold the work still. New Caledonian crows and cockatoos
+- Trunk or snout: One strong, flexible or probing organ does all the holding. Elephants, and dolphins that use sponges
+
+### Why most animals never go this way
+A body part is always there, needs no carrying and cannot be lost. Tools pay off only when good food is hard to reach and teeth, claws or beak cannot do the job.
+
+---
+
+## What would it take to use open-ended language?
+
+Page: https://personal-biologist.pages.dev/read/goals/talk/
+
+Learned signals can be joined by rules to say new things about anything, including things that are not here or have not happened.
+
+### The steps
+
+#### 1. Give calls that mean something (established)
+Different calls go with different dangers or foods. Listeners who react in the right way are more likely to survive.
+Seen in: Vervet monkey (Runs to the trees for a leopard call, looks up for an eagle call and looks down for a snake call).
+- Source: Seyfarth 1980, Science https://pubmed.ncbi.nlm.nih.gov/7433999/
+
+#### 2. Learn new sounds (established)
+Most animals are born with their calls. A few can copy sounds they hear. This can help members of a group to know each other and to stay close.
+Seen in: Killer whale (A trained whale copied new sounds from other whales and from people, often within 10 tries); Asian elephant (One male copied Korean words clearly enough for Korean speakers to write them down); Green-rumped parrotlet (Wild chicks learn their own contact calls from the adults that raise them).
+- Source: Janik 2021, Philosophical Transactions B https://pmc.ncbi.nlm.nih.gov/articles/PMC8419569/
+- Source: Abramson 2018, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/29386364/
+- Source: Stoeger 2012, Current Biology https://pubmed.ncbi.nlm.nih.gov/23122846/
+- Source: Berg 2012, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/21752824/
+
+#### 3. Use sounds as labels (well supported)
+A learned sound stands for one particular animal. In a large, moving group it helps to call the right partner.
+Seen in: Bottlenose dolphin (Answers when it hears a copy of its own signature whistle); African elephant (Seems to use calls that work a little like names).
+- Source: King 2013, PNAS https://pubmed.ncbi.nlm.nih.gov/23878217/
+- Source: Pardo 2024, Nature Ecology and Evolution https://pubmed.ncbi.nlm.nih.gov/38858512/
+
+#### 4. Join calls together (well supported)
+Two calls used together say something that one call does not. A few calls can then carry more messages.
+Seen in: Japanese tit (Joins a call for danger with a call for come here, and the order matters to listeners); Bonobo (Three kinds of call pair seem to mean more than their two parts added together); Sperm whale (Builds many click patterns from a few features. What they mean is not known).
+- Source: Suzuki 2016, Nature Communications https://pubmed.ncbi.nlm.nih.gov/26954097/
+- Source: Berthet 2025, Science https://pubmed.ncbi.nlm.nih.gov/40179186/
+- Source: Sharma 2024, Nature Communications https://pubmed.ncbi.nlm.nih.gov/38714699/
+
+#### 5. Want to share what is in mind (plausible)
+Partners take turns, look at the same thing and gain from understanding each other. Raising young together may favour this, but the idea is still argued about.
+Seen in: Common marmoset (Raises young in a group, takes turns when calling, and its babies babble); Human children (Share goals and attention with others from an early age).
+- Source: Tomasello 2005, Behavioral and Brain Sciences https://pubmed.ncbi.nlm.nih.gov/16262930/
+- Source: Burkart 2022, Philosophical Transactions B https://pubmed.ncbi.nlm.nih.gov/35876206/
+
+#### 6. Combine words without limit (speculative)
+Rules let a speaker build sentences that nobody has said before. Plans, stories and lessons can then pass from mind to mind.
+Seen in: Humans (Deaf children in Nicaragua built a full new sign language over about 25 years); Chimpanzee (Nim, a chimpanzee taught signs, did not show the free combining that young children show).
+- Source: Senghas 2004, Science https://pubmed.ncbi.nlm.nih.gov/15375269/
+- Source: Yang 2013, PNAS https://pubmed.ncbi.nlm.nih.gov/23576720/
+- Source: Hauser 2014, Frontiers in Psychology https://pubmed.ncbi.nlm.nih.gov/24847300/
+- Source: Dediu 2013, Frontiers in Psychology https://pubmed.ncbi.nlm.nih.gov/23847571/
+- Source: Miyagawa 2025, Frontiers in Psychology https://pubmed.ncbi.nlm.nih.gov/40134728/
+
+### Where the science ends
+Known science runs out between steps 5 and 6. Animals show calls with meaning, learned sounds and simple pairs of calls, but open-ended grammar is known in one species only. Nobody knows how or why it began, and a group of leading researchers wrote in 2014 that there was almost no good evidence on that question.
+
+### How often and how long
+Full language is known once, in humans. Parts of it evolved many times. Learning new sounds, for example, is well supported in humans, whales and dolphins, seals, elephants, bats, songbirds, parrots and hummingbirds.
+Unknown, and experts disagree. Some argue that language is about half a million years old and was shared with Neanderthals. Others say only that the ability must have been in place by about 135,000 years ago. Spoken words leave no fossils.
+
+### What helps and what stands in the way
+- Dolphin (cetacean), Elephant: helps: They learn sounds, live long lives in close groups and use learned or name-like calls for each other.
+- Seal (pinniped), Bat: helps: Some species can copy new sounds, which is one of the rarest parts of language.
+- Parrot, Crow (corvid): helps: Parrots learn their sounds, and so do songbirds, the large group that crows belong to. Wild parrots even pass on learned contact calls.
+- Monkey (primate): makes it harder: Monkeys and apes show little sign of learning new voice sounds. A monkey throat could make speech sounds, so the limit seems to be in the brain.
+- Dog (canid): makes it harder: Dogs can link many human words to objects. One border collie knew over 200. Understanding words is not the same as making and combining them.
+- Snake: makes it harder: Snakes have no outer ear or eardrum and hear sounds in the air poorly. They would need another channel, such as touch or scent.
+- Octopus: makes it harder: Octopuses, squid and cuttlefish live fast, die young and mostly have simple social lives. There is little time or reason to learn from others.
+
+### Other ways
+- Voice: Learned sounds become words. It works in the dark and leaves the limbs free. Humans. Whales, parrots and songbirds have the sound learning but not the grammar
+- Signs: Movements become words. Sign languages are full languages, so a voice is not needed. Deaf human communities
+- Rhythm codes: Patterns of clicks carry the message. This is real and complex, but it has not been shown to be a language. Sperm whales
+
+### Why most animals never go this way
+Simple calls do most jobs cheaply. Learned, open-ended signals seem to need a costly brain, a long childhood and partners who gain by being honest.
+
+---
+
+## What would it take to build technology and cities?
+
+Page: https://personal-biologist.pages.dev/read/goals/civ/
+
+Large numbers of animals that are not close family live together, grow their food, and store and improve knowledge from one generation to the next.
+
+### The steps
+
+#### 1. Work with others who are not family (well supported)
+Many people meet, share and help, even though they are not close relatives. Each person then has more partners to learn from and more help in bad times.
+Seen in: Humans (In 32 living foraging societies, most people in a camp are not close family).
+- Source: Hill 2011, Science https://pubmed.ncbi.nlm.nih.gov/21393537/
+
+#### 2. Pile up know-how (well supported)
+Useful ideas are copied, kept and improved. Larger and better-connected groups may lose fewer skills by bad luck.
+Seen in: Humans (Complex tools and art come and go in the record, and group size and contact may explain why); Chimpanzee (Shows a few early cases of skills building up, in places where groups were linked).
+- Source: Powell 2009, Science https://pubmed.ncbi.nlm.nih.gov/19498164/
+- Source: Gunasekaram 2024, Science https://pubmed.ncbi.nlm.nih.gov/39571020/
+- Source: Hublin 2017, Nature https://pubmed.ncbi.nlm.nih.gov/28593953/
+
+#### 3. Use fire, then make it (established)
+Fire gives warmth, light, cooked food and safety at night. Later it also bakes clay and melts metal. It needs air with plenty of oxygen, so it cannot work under water.
+Seen in: Early humans (fossil record) (Burning inside Wonderwerk Cave, South Africa, about 1 million years ago); Early humans (fossil record) (Signs of fire-making at Barnham, England, about 400,000 years ago).
+- Source: Berna 2012, PNAS https://pubmed.ncbi.nlm.nih.gov/22474385/
+- Source: Davis 2026, Nature https://pubmed.ncbi.nlm.nih.gov/41372405/
+- Source: Belcher 2008, Science https://pubmed.ncbi.nlm.nih.gov/18755974/
+
+#### 4. Grow food (established)
+Tending crops or herds gives more food from the same land. More animals can then live in one place all year.
+Seen in: Fungus-farming ants (Have farmed fungus for about 66 million years); Humans (Tamed plants in several world regions, slowly, over centuries to thousands of years).
+- Source: Schultz 2024, Science https://pubmed.ncbi.nlm.nih.gov/39361762/
+- Source: Fuller 2014, PNAS https://pubmed.ncbi.nlm.nih.gov/24753577/
+- Source: Riehl 2013, Science https://pubmed.ncbi.nlm.nih.gov/23828939/
+
+#### 5. Live in towns (established)
+Spare food lets some people do other work, such as making tools, trading or building. Ideas spread faster when many people live close together.
+Seen in: Humans (Tell Brak in Syria reached its largest size between about 3900 and 3600 BC).
+- Source: Soltysiak 2015, HOMO Journal of Comparative Human Biology https://pubmed.ncbi.nlm.nih.gov/25511782/
+- Source: Ur 2007, Science https://pubmed.ncbi.nlm.nih.gov/17761874/
+
+#### 6. Keep records outside the head (established)
+Marks on clay, bone or paper remember more than any person can. In ancient Iraq, counting goods came first and other kinds of writing came later.
+Seen in: Humans (Writing in ancient Iraq began about 3200 BC as a way to keep accounts).
+- Source: University of Texas at Austin, the evolution of writing https://sites.utexas.edu/dsb/tokens/the-evolution-of-writing/
+
+#### 7. A second species does it (against the evidence)
+Some animals farm, some build, some use tools and some have culture. No species except ours is known to have put all of these together.
+Seen in: Humans (The only example we have, so nobody can tell which parts were needed and which were luck).
+- Source: Schultz 2008, PNAS https://pubmed.ncbi.nlm.nih.gov/18362345/
+- Source: Dean 2014, Biological Reviews https://pubmed.ncbi.nlm.nih.gov/24033987/
+
+### Where the science ends
+Steps 1 to 6 are well recorded, but only humans have taken all of them. Known science runs out at step 7. Nobody knows how likely civilisation is, which steps are truly needed, or whether a species without hands, language or fire could find another way.
+
+### How often and how long
+Once by one species: ours. Within our species, farming and writing each began more than once in different parts of the world. Growing food as a simpler habit also evolved in ants, termites and bark beetles.
+The oldest fossils placed in our own species are about 300,000 years old. Farmed wheat appears at one site in Iran about 9,800 years ago, large towns in Syria before 3600 BC, and writing in Iraq about 3200 BC. So people lived without farms or cities for most of our history.
+
+### What helps and what stands in the way
+- Dolphin (cetacean), Ray-finned fish, Shark: stops it: Fire cannot burn under water, and tests show that it needs air with at least about 15 percent oxygen. Without fire there is no known way to bake clay or melt metal.
+- Octopus: stops it: It has the same fire problem, and many octopuses live only about a year. Knowledge cannot pile up when parents die before their young can learn.
+- Ant (social insect): makes it harder: Ants have farmed for about 66 million years without moving on to machines or records. Farming alone does not lead to cities and science.
+- Elephant: helps: Elephants have a gripping trunk, a long childhood, complex calls and close social lives. They have never been known to make fire or grow food.
+- Crow (corvid), Parrot: makes it harder: They solve problems well and some make tools. Claims that their skills build up over generations are still disputed.
+- Monkey (primate): helps: Hands, tools and local customs are already there. In chimpanzees, rare contact between groups seems to keep skills from building up.
+
+### Other ways
+- Fire and farms: Shared language, fire and grown food lead to towns, metal and records. This is the only route known to reach the goal. Humans
+- Colony farms: Huge families build large nests and grow a living crop. It is real farming, but it has never led to new technology. Fungus-farming ants and termites
+
+### Why most animals never go this way
+Most animals do very well without it. Our own species lived for most of its history with no farms or cities, so cleverness alone is not enough.
+
+---
+
+## What would it take to live as a true colony with workers?
+
+Page: https://personal-biologist.pages.dev/read/goals/colony/
+
+One or a few mothers have the young, while most of the group never breeds and raises their brothers and sisters instead.
+
+### The steps
+
+#### 1. Guard the young in one place (established)
+Parents stay with their eggs or young, feed them and defend them. More young survive, and the family is now in one spot.
+Seen in: Burying beetle (Both parents feed and care for their grubs).
+- Source: Capodeanu-Nagler 2018, Frontiers in Zoology https://pubmed.ncbi.nlm.nih.gov/30279721/
+
+#### 2. Grown young stay and help (established)
+Some young stay at home and help to raise the next brood. Waiting at home can be safer than leaving, and the babies they help are their own close kin.
+Seen in: Meerkat (Helpers bring food to pups and teach them to handle live prey); Birds with helpers at the nest (In some families, grown young stay and feed the next brood); Gall-living aphids (In one species, young act as guards and use up their own body fluid to seal holes in the shared home).
+- Source: Thornton 2006, Science https://pubmed.ncbi.nlm.nih.gov/16840701/
+- Source: Downing 2020, Nature Ecology and Evolution https://pubmed.ncbi.nlm.nih.gov/32094543/
+- Source: Kutsukake 2026, Scientific Reports https://pubmed.ncbi.nlm.nih.gov/42141073/
+
+#### 3. Keep the family close (well supported)
+If a mother has only one mate, her young are full brothers and sisters. On average, a full brother or sister carries as many of the helper's genes as a child of its own would.
+Seen in: Ancestors of social ants, bees and wasps (In all eight lines tested, the first colonies had mothers with a single mate); Mammals with helpers (Helping evolved only in lines that lived in pairs).
+- Source: Hughes 2008, Science https://pubmed.ncbi.nlm.nih.gov/18511689/
+- Source: Lukas 2012, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/22279167/
+- Source: Cornwallis 2010, Nature https://pubmed.ncbi.nlm.nih.gov/20725039/
+- Source: Chapman 2000, PNAS https://pubmed.ncbi.nlm.nih.gov/10660681/
+
+#### 4. One mother breeds, the rest hold back (established)
+Most adults stop breeding while they live in the group, but they still could. A helper can take over if the mother dies, so nothing is lost for good.
+Seen in: Naked mole-rat (A colony nearly always has one breeding queen. Other females can breed if they are moved away from her); Paper wasp (Gene activity in the brains of workers looks more like that of caring mothers than that of queens); Sweat bees (Three lines became social about 20 to 22 million years ago, and their social life is still flexible).
+- Source: Dengler-Crish 2007, Journal of Experimental Biology https://pubmed.ncbi.nlm.nih.gov/18055624/
+- Source: Buffenstein 2022, Biological Reviews https://pmc.ncbi.nlm.nih.gov/articles/PMC9277573/
+- Source: Toth 2007, Science https://pubmed.ncbi.nlm.nih.gov/17901299/
+- Source: Brady 2006, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/16769636/
+
+#### 5. Grow different bodies for different jobs (established)
+Food and signals early in life switch the young onto different paths. Workers can now be built for digging, feeding or fighting, and the queen for laying eggs.
+Seen in: Early ants (fossil) (Queens and workers already had different bodies 99 million years ago); Naked mole-rat (A female that starts to breed grows a longer lower back).
+- Source: Barden 2016, Current Biology https://pubmed.ncbi.nlm.nih.gov/26877084/
+- Source: Dengler-Crish 2007, Journal of Experimental Biology https://pubmed.ncbi.nlm.nih.gov/18055624/
+
+#### 6. Pass the point of no return (well supported)
+Workers can no longer mate at all. The colony now lives or dies as one unit, a little like the cells of one body.
+Seen in: Most ants, honeybees and their kin, and some termites (They have workers that never mate for their whole lives).
+- Source: Boomsma 2018, Biological Reviews https://pubmed.ncbi.nlm.nih.gov/28508537/
+
+#### 7. A backboned animal with born workers (against the evidence)
+Some bodies would be built as workers from birth, with no way to become a breeder. No mammal, bird, reptile, amphibian or fish is known to do this.
+Seen in: Damaraland mole-rat (The nearest kind of case. Helpers differ in how hard they work, but a study found no fixed job types).
+- Source: Thorley 2018, Animal Behaviour https://pubmed.ncbi.nlm.nih.gov/30245525/
+- Source: Buffenstein 2022, Biological Reviews https://pmc.ncbi.nlm.nih.gov/articles/PMC9277573/
+
+### Where the science ends
+Steps 1 to 6 are all seen in living insects, and steps 1 to 4 in living mammals. Known science runs out at step 7, because no backboned animal is known to have workers that are born unable to breed. Nobody knows whether that is impossible for them or has simply not happened yet.
+
+### How often and how long
+Many times in insects: ants, termites, several lines of bees and wasps, some gall-living thrips and one known beetle. Outside insects it is found in some snapping shrimps and in African mole-rats, although scientists argue about how strict the meaning should be.
+Three lines of sweat bees each became social at some point between about 20 and 22 million years ago, and their social life still varies a lot today. Ants already had queens and workers by about 99 million years ago. Nobody has timed the change from the first helper to the first worker that cannot breed.
+
+### What helps and what stands in the way
+- Rodent: helps: At least two kinds of African mole-rat come closer to ant-like life than any other mammals. Safe burrows and close family groups are part of the picture.
+- Ant (social insect), Beetle: helps: Ants already live this way, and termites got there separately from cockroach ancestors. Among the huge number of beetles, only one species is known to have true lifelong workers.
+- Crab (crustacean), Mantis shrimp: helps: Snapping shrimps, which are also crustaceans, have formed such colonies inside sponges. They started from pairs, not from loose groups.
+- Spider: makes it harder: Group living has evolved 18 or 19 times in spiders, but most of these species are inbred and do not last long or spread into many new species.
+- Crow (corvid), Hawk (bird of prey), Parrot: makes it harder: Many birds have helpers at the nest, above all where mothers have one mate. No bird is known to have workers that are unable to breed.
+- Cat (felid), Antelope (bovid): makes it harder: In mammals, helping to raise others' young evolved only in lines that lived as pairs. Only about 5 percent of mammal species live that way.
+- Sea anemone (cnidarian): helps: They can take another path. Siphonophores are colonies of joined, cloned bodies, with some bodies for swimming, some for feeding and some for breeding.
+- Octopus: makes it harder: In many octopuses the mother stops eating, guards her eggs and dies. Parents and grown young never live side by side.
+
+### Other ways
+- Family nest: Grown young stay in a nest and raise brothers and sisters. This is the usual route. Ants, bees, wasps and mole-rats
+- Fortress with food: The home is also the food, so there is little reason to leave and a lot to defend. Termites in wood, thrips and aphids in galls, shrimps in sponges
+- Joined clones: Copies of one animal stay attached and take on different jobs. Siphonophores
+
+### Why most animals never go this way
+Giving up your own young only pays when you help very close relatives and when leaving home is risky. Most animals do better by going off to breed for themselves.
+
+---
+
+## What would it take to live in total darkness?
+
+Page: https://personal-biologist.pages.dev/read/goals/dark/
+
+The line spends its whole life with no useful light, and it finds food, mates and its way around with other senses.
+
+### The steps
+
+#### 1. Arrive with useful differences (well supported)
+A few animals in the surface group already cope better in the dark than the others. Underground, those few find more food and leave more young.
+Seen in: Mexican tetra (river form) (Many gene versions found in the cave fish were probably already present in river fish).
+- Source: Fumey 2018, BMC Evolutionary Biology https://pubmed.ncbi.nlm.nih.gov/29665771/
+- Source: Yoshizawa 2010, Current Biology https://pubmed.ncbi.nlm.nih.gov/20705469/
+- Source: Herman 2018, Molecular Ecology https://pubmed.ncbi.nlm.nih.gov/30252986/
+
+#### 2. Feel, taste and listen more (established)
+Other senses take over the work of the eyes. Each small gain means more food in the dark.
+Seen in: Mexican tetra (cave form) (Has more and larger motion sensors in its skin, and swims towards tiny water movements to find food).
+- Source: Yoshizawa 2010, Current Biology https://pubmed.ncbi.nlm.nih.gov/20705469/
+
+#### 3. Cut the running costs (established)
+With no day and night and little food, saving energy matters. A body that stops getting ready for daytime can live on less.
+Seen in: Mexican tetra (cave form) (Has lost the daily rise and fall in its energy use, which saves about 27 percent compared with river fish).
+- Source: Moran 2014, PLOS ONE https://pubmed.ncbi.nlm.nih.gov/25251018/
+
+#### 4. Lose eyes and colour (established)
+Eyes and the brain areas that serve them use a lot of energy. In the dark, damage to these parts does no harm, and losing them can save food.
+Seen in: Mexican tetra (cave form) (For a young 1 gram fish, seeing would cost about 15 percent of its resting energy); Burrowing mammals, such as golden moles (Many of their genes for vision are broken, mostly since their lines went underground).
+- Source: Moran 2015, Science Advances https://pubmed.ncbi.nlm.nih.gov/26601263/
+- Source: Protas 2006, Nature Genetics https://pubmed.ncbi.nlm.nih.gov/16341223/
+- Source: Emerling 2014, Molecular Phylogenetics and Evolution https://pubmed.ncbi.nlm.nih.gov/24859681/
+
+#### 5. Live slowly on scraps (established)
+Food comes in rare bursts, such as floods. Animals that store energy and breed slowly get through the gaps.
+Seen in: Olm (A small cave salamander thought to be able to live for more than 100 years. It lays eggs about once in 12 years); Mexican tetra (cave form) (Carries a gene change that affects blood sugar and goes with higher body weight).
+- Source: Voituron 2011, Biology Letters https://pubmed.ncbi.nlm.nih.gov/20659920/
+- Source: Riddle 2018, Nature https://pubmed.ncbi.nlm.nih.gov/29562229/
+
+#### 6. Live with no food from sunlight (established)
+Some bacteria make food from chemicals instead of light. Animals that eat these bacteria, or carry them inside, can cut the last link to the surface.
+Seen in: Animals of a sulphur cave in Romania (48 kinds of cave invertebrate depend on food made this way); Giant tube worm (Lives at hot springs on the deep sea floor with the help of bacteria inside its body).
+- Source: Sarbu 1996, Science https://pubmed.ncbi.nlm.nih.gov/8662497/
+- Source: Dubilier 2008, Nature Reviews Microbiology https://pubmed.ncbi.nlm.nih.gov/18794911/
+- Source: McClain 2015, PeerJ https://pmc.ncbi.nlm.nih.gov/articles/PMC4304853/
+
+#### 7. A large warm-blooded animal does the same (against the evidence)
+It would have to get a huge and steady supply of food without any link to sunlight. No mammal or bird is known to do this.
+Seen in: Oilbird (Rests and nests in dark caves, but flies out at night to eat fruit).
+- Source: Bennett 1979, Science https://pubmed.ncbi.nlm.nih.gov/493968/
+- Source: Brinklov 2013, Frontiers in Physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/
+
+### Where the science ends
+Steps 1 to 6 are well supported in living animals, although not all in the same line. Known science runs out at step 7, because no large, warm-blooded animal is known to live cut off from sunlit food. Scientists also still argue about how much of the eye loss in cave animals is a saving and how much is simple decay.
+
+### How often and how long
+Many times. Cave fish, cave salamanders, burrowing mammals and many cave invertebrates did it separately. In one Mexican fish species, separate cave groups lost their body colour through different changes in the same gene.
+It can be quick. One study of Mexican cave fish puts the split from river fish at less than about 20,000 to 30,000 years ago. Another puts it at about 161,000 to 191,000 fish generations ago, so the real figure is still argued over.
+
+### What helps and what stands in the way
+- Ray-finned fish, Salamander: helps: Both groups include species that live only in caves. They can go a long time between meals and do not have to heat their bodies.
+- Rodent: helps: Several rodent lines live almost entirely underground. Naked mole-rats have lost many of the genes used for seeing.
+- Crab (crustacean), Spider, Beetle: helps: Small animals without backbones make up most of the known life in some caves. One group of blind cave crustaceans can even inject venom.
+- Ragworm (annelid): helps: Worms at deep-sea hot springs carry bacteria that make food from chemicals, so they need no light at all.
+- Crow (corvid), Hawk (bird of prey), Parrot: makes it harder: Birds use far more energy than a fish of the same size. Oilbirds and cave swiftlets nest in the dark but go outside to feed.
+- Elephant, Antelope (bovid), Hippopotamus: stops it: Plants need light, so there is almost nothing for a big plant eater in the dark. The line would need a new diet and a much smaller body first.
+- Octopus: helps: Some already live in the deep sea. The vampire squid lives on scraps that sink from the water above, and many deep-sea animals make their own light.
+
+### Other ways
+- Caves: Still, dark water or rock with little food. Touch, smell and slow living win. Mexican cave fish and the olm
+- Burrows: The animal digs through soil and eats what it meets there. Touch, smell and hearing do the work of eyes. Mole-rats and golden moles
+- Deep sea: Below the reach of the sun, many animals make their own light, and others do without eyes. Glowing fish, squid and tube worms
+
+### Why most animals never go this way
+Dark places hold little food, because plants cannot grow there. Most animals that wander in would find too little to eat, and they do better outside.
+
+---
+
+## What would it take to find the way by sound?
+
+Page: https://personal-biologist.pages.dev/read/goals/sonar/
+
+The animal makes sounds and uses the returning echoes to work out where things are. Scientists call this echolocation.
+
+### The steps
+
+#### 1. Hear well when it is dark (plausible)
+An animal that is active at night, underground or in murky water gains from sharp hearing. It can already hear prey, danger and its own family.
+Seen in: Philippine tarsier (A small night primate that hears and makes sounds far too high for people to hear).
+- Source: Ramsier 2012, Biology Letters https://pubmed.ncbi.nlm.nih.gov/22319094/
+
+#### 2. Notice your own echoes (plausible)
+Ordinary calls bounce back differently from open ground, grass and walls. Even a rough echo can tell an animal about the space around it.
+Seen in: Shrews (They twitter more when the ground around them is cluttered, which suggests that they use the echoes).
+- Source: Siemers 2009, Biology Letters https://pubmed.ncbi.nlm.nih.gov/19535367/
+
+#### 3. Make clicks for the job (established)
+Short, sharp sounds give clearer echoes than normal calls. They let the animal avoid walls and find its nest in full darkness.
+Seen in: Oilbirds and cave swiftlets (Use clicks to move through dark caves); Some fruit bats (Make clicks with their wings and can sense objects in the dark, although only roughly); People who are blind (Some experts can tell the size, shape and place of objects from mouth clicks).
+- Source: Brinklov 2013, Frontiers in Physiology https://pmc.ncbi.nlm.nih.gov/articles/PMC3664765/
+- Source: Boonman 2014, Current Biology https://pubmed.ncbi.nlm.nih.gov/25484290/
+- Source: Thaler 2016, WIREs Cognitive Science https://pubmed.ncbi.nlm.nih.gov/27538733/
+
+#### 4. Go higher in pitch (well supported)
+Very high sounds show much smaller things. Voice, ears and brain have to change together, and each small step gives a finer picture.
+Seen in: Early toothed whales (fossil) (Their inner ears were already shaped for high sounds); Soft-furred tree mice (Avoid obstacles in the dark with very high calls. One of their hearing genes has changed in ways also seen in bats and whales); Onychonycteris (fossil bat) (It could fly, but its ears suggest that it did not use sonar. Others read its bones differently).
+- Source: Park 2016, Biology Letters https://pubmed.ncbi.nlm.nih.gov/27072406/
+- Source: He 2021, Science https://pubmed.ncbi.nlm.nih.gov/34140356/
+- Source: Liu 2014, Molecular Biology and Evolution https://pubmed.ncbi.nlm.nih.gov/24951728/
+- Source: Simmons 2008, Nature https://pubmed.ncbi.nlm.nih.gov/18270539/
+- Source: Veselka 2010, Nature https://pubmed.ncbi.nlm.nih.gov/20098413/
+
+#### 5. Aim a strong beam (well supported)
+Shaping the sound into a beam sends more of it forward. Echoes then come back from further away, so prey can be found sooner.
+Seen in: Toothed whales and dolphins (Make powerful clicks in the nose and send them out through fat in the forehead).
+- Source: Geisler 2014, Nature https://pubmed.ncbi.nlm.nih.gov/24670659/
+- Source: Madsen 2023, Science https://pubmed.ncbi.nlm.nih.gov/36862790/
+
+#### 6. Track moving prey (established)
+Calls speed up as the hunter closes in, so the picture is refreshed many times each second. Fast prey can now be caught in the dark.
+Seen in: Insect-eating bats (Reach more than 160 calls per second in the last moments of a chase, using very fast throat muscles).
+- Source: Elemans 2011, Science https://pubmed.ncbi.nlm.nih.gov/21960635/
+- Source: Jakobsen 2015, PNAS https://pubmed.ncbi.nlm.nih.gov/26080398/
+
+### Where the science ends
+Simple clicks and expert sonar can both be studied in living animals. Known science runs out between steps 3 and 4. No fossil shows a bat line halfway from rough clicks to sharp, high-pitched sonar, and nobody knows how the brain came to turn echoes into a detailed picture.
+
+### How often and how long
+In bats, in toothed whales, in soft-furred tree mice, and several times in birds (oilbirds and cave swiftlets). It is still argued whether bats evolved voice-made sonar once or twice. Some blind people also learn to use echoes from mouth clicks.
+Nobody has a full dated series. In toothed whales, sonar appeared at or soon after the start of the group, and fossils with clear signs of it are about 28 million years old. In bats, flight seems to have come first. One early bat from about 52 million years ago could fly, and its ears suggest that it had no sonar, although not all scientists agree.
+
+### What helps and what stands in the way
+- Bat, Dolphin (cetacean): helps: Most bats and all living toothed whales already do this. Baleen whales are not known to, and most Old World fruit bats have only a rough form or none.
+- Rodent: helps: Soft-furred tree mice already use it, so a rodent can get there.
+- Monkey (primate), Human (Homo sapiens): helps: Some tarsiers hear very high sounds, and blind people can learn a useful form with practice. In people it is a learned skill, not a body change.
+- Crow (corvid), Hawk (bird of prey), Parrot: makes it harder: Bird sonar stays at pitches that people can hear, so it gives a coarser picture than that of most bats and whales.
+- Snake: makes it harder: Snakes feel vibrations in the ground well but hear sound in the air poorly. They have no eardrum to work with.
+- Seal (pinniped): makes it harder: Seals need ears that work both in air and under water, and that seems to get in the way. Good eyes, whiskers and careful listening do the job for them.
+- Frog: makes it harder: Most frogs cannot hear very high sounds. One Chinese frog can, next to noisy streams, but it uses them to call to other frogs.
+- Octopus: makes it harder: Squid sense only low sounds, as movements of the water. That is far below the pitch needed for a sharp echo picture.
+
+### Other ways
+- Voice sonar: High calls come from the voice box and echoes are caught by large, mobile ears. Most bats
+- Nose clicks in water: Clicks are made in the nose and aimed through the forehead. Echoes reach the inner ear through fat in the lower jaw. Dolphins and other toothed whales
+- Simple clicks: Low clicks made with the tongue, wings or a bird's voice organ. They are good enough for caves and trees. Oilbirds, swiftlets and some fruit bats
+
+### Why most animals never go this way
+Echoes are faint and short-range, and loud sounds can warn prey and attract enemies. Where there is some light, eyes usually do the job for less effort.
+
+---
+
+## What would it take to evolve a venomous bite or sting?
+
+Page: https://personal-biologist.pages.dev/read/goals/venom/
+
+The animal makes a harmful mix in its own body and puts it into another animal through a wound. A poisonous animal is different, because it only harms those that touch or eat it.
+
+### The steps
+
+#### 1. Start with useful body chemicals (well supported)
+Saliva and skin slime already contain proteins that affect blood, germs or nerves. They help with eating or with defence long before they count as venom.
+Seen in: Mammals and reptiles in general (The same family of saliva proteins gave rise to toxins in both groups).
+- Source: Barua 2021, BMC Biology https://pubmed.ncbi.nlm.nih.gov/34949191/
+- Source: Fry 2009, Annual Review of Genomics and Human Genetics https://pubmed.ncbi.nlm.nih.gov/19640225/
+
+#### 2. Get the mix into a wound (well supported)
+A bite or spine that breaks the skin lets the chemicals in. Even a weak effect can help if prey slows down or an attacker lets go. In some lines the sharp tooth came first.
+Seen in: Fangblennies (These small reef fish had big fangs first. Only some of them later added venom); Two Brazilian frogs (Bony spines on the head push skin poison into an attacker).
+- Source: Casewell 2017, Current Biology https://pubmed.ncbi.nlm.nih.gov/28366739/
+- Source: Jared 2015, Current Biology https://pubmed.ncbi.nlm.nih.gov/26255851/
+
+#### 3. Make the mix stronger (well supported)
+Genes for harmless proteins are sometimes copied by accident. One copy can keep its old job while the other changes into a toxin.
+Seen in: Hispaniolan solenodon (Its venom is made up of several copies of one saliva protein, which lower the blood pressure of prey).
+- Source: Casewell 2019, PNAS https://pmc.ncbi.nlm.nih.gov/articles/PMC6926037/
+- Source: Barua 2021, BMC Biology https://pubmed.ncbi.nlm.nih.gov/34949191/
+
+#### 4. Build a groove or tube (well supported)
+A channel in the tooth carries venom deep into the bite. Less is wasted and it works faster.
+Seen in: Venomous snakes (Folds already present at the base of their teeth seem to have become venom grooves, more than once); Remipedes (Blind cave crustaceans that can inject venom in a controlled way).
+- Source: Palci 2021, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/34375553/
+- Source: Vonk 2008, Nature https://pubmed.ncbi.nlm.nih.gov/18668106/
+- Source: von Reumont 2014, Molecular Biology and Evolution https://pubmed.ncbi.nlm.nih.gov/24132120/
+
+#### 5. Tune it to the target (established)
+Venom changes to suit the prey or enemy it is used on. The targets change too, so neither side wins for good.
+Seen in: Spitting cobras (Three lines separately came to spit, with venom that causes extra pain); Mongoose and hedgehog (Changes in one nerve protein help to protect them from a snake toxin).
+- Source: Kazandjian 2021, Science https://pmc.ncbi.nlm.nih.gov/articles/PMC7610493/
+- Source: Barchan 1995, Biochemistry https://pubmed.ncbi.nlm.nih.gov/7619817/
+
+### Where the science ends
+Each step can be seen in some living animal, so the general path is solid. What is missing is the order and the timing. At steps 1 to 3 the soft glands almost never become fossils, so in most lines nobody knows whether the toxin or the sharp tooth came first, or how weak the first useful venom was.
+
+### How often and how long
+Very often. One review counted at least 101 separate times across the animal kingdom. Fish alone did it about 18 times.
+No venomous line has every step dated. Shrews and solenodons (rare Caribbean mammals) evolved venom separately after their lines split more than 70 million years ago. Change can be quicker when venom is already there: some African cobras turned it into a spitting defence about 7 to 11 million years ago.
+
+### What helps and what stands in the way
+- Snake, Lizard: helps: Both have toxin-making mouth glands in some lines. Scientists disagree about whether this began once in a shared ancestor or several times.
+- Ray-finned fish, Shark: helps: Venom evolved about 18 times in fish, including four times in sharks, rays and their kin. It is nearly always in spines and used for defence.
+- Crow (corvid), Hawk (bird of prey), Parrot, Ostrich (ratite): makes it harder: A few birds carry poison in their skin and feathers, but none is known to inject it. A beak with no teeth gives venom no easy way in.
+- Cat (felid), Dog (canid), Monkey (primate), Antelope (bovid): makes it harder: Venom is very rare in mammals. A 2013 review knew of only seven types, and slow lorises are the only primates among them.
+- Frog: helps: Many frogs have harmful skin. At least two species have bony head spines that push it into a wound.
+- Octopus: helps: Octopuses, cuttlefish and squid seem to share an early origin of toxin-like proteins in their saliva glands.
+- Crab (crustacean), Mantis shrimp: makes it harder: Venom is almost unknown in crustaceans. The first clear case, in blind cave remipedes, was only shown in 2014.
+- Spider, Ant (social insect), Sea anemone (cnidarian): helps: Venom is already here. Spiders use it through fangs, many ants through a sting, and jellyfish and their kin through stinging cells.
+
+### Other ways
+- Venomous bite: Saliva glands and teeth work together, mostly to catch prey. Snakes, shrews and solenodons
+- Venomous spine: A sharp spine with venom tissue around it, mostly used for defence. Stingrays, stonefish and catfish
+- Sting: A former egg-laying tube in the tail end delivers the venom. Bees, wasps and ants
+
+### Why most animals never go this way
+Strong jaws, claws, speed or armour often do the job already. Venom also has to be made, stored and kept from harming its owner, and prey can evolve resistance to it.
+
+---
+
+## What would it take to become warm-blooded?
+
+Page: https://personal-biologist.pages.dev/read/goals/warm/
+
+The animal keeps its whole body warm with heat that it makes itself, in cold weather as well as in the sun.
+
+### The steps
+
+#### 1. Hold on to free heat (established)
+A big body, or a habit of basking, keeps warmth from the sun or from moving about. Warm muscles work faster, which helps at once.
+Seen in: Leatherback turtle (Can stay up to 18 degrees C warmer than the sea, through its size, its insulation and the heat of swimming).
+- Source: Bostrom 2007, Comparative Biochemistry and Physiology A https://pubmed.ncbi.nlm.nih.gov/17188537/
+
+#### 2. Make heat for a while (established)
+Shivering or extra body activity warms the animal when it matters most, such as before flight or while breeding. Then the heat is turned off to save food.
+Seen in: Indian python (A brooding mother twitches her muscles to warm herself around her eggs); Black and white tegu lizard (In the breeding season it can stay up to 10 degrees C above the night air); Hawkmoth (Shivers to warm its flight muscles before take-off).
+- Source: Hutchison 1966, Science https://pubmed.ncbi.nlm.nih.gov/5908075/
+- Source: Tattersall 2016, Science Advances https://pubmed.ncbi.nlm.nih.gov/26844295/
+- Source: Manjunath 2026, Journal of Comparative Physiology A https://pubmed.ncbi.nlm.nih.gov/41171450/
+- Source: Farmer 2000, American Naturalist https://pubmed.ncbi.nlm.nih.gov/10718729/
+
+#### 3. Stop heat leaking away (established)
+Warm blood flowing out passes its heat to cold blood flowing in. Part of the body then stays warm at little extra cost.
+Seen in: Tunas and mackerel sharks (Keep their swimming muscles warm and can hunt in colder water); Opah (Has these heat-saving vessels in its gills and sends warm blood round its whole body).
+- Source: Dickson 2004, Physiological and Biochemical Zoology https://pubmed.ncbi.nlm.nih.gov/15674772/
+- Source: Wegner 2015, Science https://pubmed.ncbi.nlm.nih.gov/25977549/
+- Source: Block 1993, Science https://pubmed.ncbi.nlm.nih.gov/8469974/
+
+#### 4. Grow a coat (plausible)
+Hair, feathers or fat keep heat in, so the same food goes further. A thin coat may first have been useful for touch or for show.
+Seen in: Early pterosaurs and dinosaurs (fossil) (Feather-like coverings may go back well before birds. Some of these finds are disputed).
+- Source: Benton 2019, Trends in Ecology and Evolution https://pubmed.ncbi.nlm.nih.gov/31164250/
+
+#### 5. Turn up the idle engine (plausible)
+Cells burn fuel even at rest, partly because their outer skins leak and have to be pumped constantly. This gives steady warmth and more stamina, but it uses a lot of food.
+Seen in: Living mammals (Tissues of a rat used two to four times as much oxygen as those of a lizard of the same size and temperature); Early mammal relatives (fossil) (Inner ear shape, tooth growth and bone chemistry give different dates for this step).
+- Source: Else 1987, American Journal of Physiology https://pubmed.ncbi.nlm.nih.gov/3605374/
+- Source: Bal 2012, Nature Medicine https://pubmed.ncbi.nlm.nih.gov/22961106/
+- Source: Araujo 2022, Nature https://pubmed.ncbi.nlm.nih.gov/35859179/
+- Source: Newham 2020, Nature Communications https://pubmed.ncbi.nlm.nih.gov/33046697/
+- Source: Rey 2017, eLife https://pubmed.ncbi.nlm.nih.gov/28716184/
+
+#### 6. Feed the fire all year (well supported)
+Better lungs, heart, teeth and food finding keep up with the demand. The animal can now be active at night, in winter and for long periods.
+Seen in: Living birds and mammals (Burn about five to ten times as much energy as cold-blooded animals with backbones, both at rest and at full effort).
+- Source: Bennett 1979, Science https://pubmed.ncbi.nlm.nih.gov/493968/
+- Source: Nagy 2005, Journal of Experimental Biology https://pubmed.ncbi.nlm.nih.gov/15855393/
+- Source: Wiemann 2022, Nature https://pubmed.ncbi.nlm.nih.gov/35614213/
+
+### Where the science ends
+Steps 1 to 3 can be measured in living animals. Known science runs out at step 5. Bones, teeth and ears give different answers about when full warmth began, and nobody knows what drove it: stamina, warm eggs and young, cold nights or something else.
+
+### How often and how long
+Birds and mammals are the two full cases. One study says that they got there separately, and another argues for a shared start. Part-time or part-body warmth evolved many more times, in tunas, some sharks, billfishes, bees and moths. One fish, the opah, warms its whole body.
+For mammals the experts disagree by tens of millions of years. One study points to the Permian, more than 250 million years ago. A second points to a fairly sudden change in the Late Triassic, over 200 million years ago. A third finds that some early mammal relatives still lived at a reptile-like pace after that.
+
+### What helps and what stands in the way
+- Crocodilian: helps: Crocodiles have a four-chambered heart like ours. Some scientists think that their ancestors were warm-blooded and that the line later went back.
+- Lizard: helps: Tegu lizards already make their own heat for part of the year, at the time when they breed.
+- Snake: helps: Brooding pythons show that snake muscle can warm the body, but they are only known to do it while they guard their eggs.
+- Tortoise: helps: Leatherbacks stay warm in cold seas through size, insulation and swimming. They do not burn fuel at rest like a mammal.
+- Ray-finned fish, Shark: makes it harder: Gills bring blood very close to cold water, so heat is lost fast. Tunas, some sharks and the opah got round this with heat-saving blood vessels.
+- Beetle, Ant (social insect), Spider: makes it harder: Very small bodies cool very quickly. Some flying insects warm their flight muscles, but that is not the same as staying warm all day.
+- Cat (felid), Dog (canid), Rodent, Monkey (primate), Crow (corvid), Hawk (bird of prey): helps: This line is already warm-blooded, so there is nothing to gain here. Birds and mammals do it in a wide range of ways.
+
+### Other ways
+- Muscle warmth in the sea: Hard-working swimming muscles make the heat, and special blood vessels keep it in. Tunas, some sharks and the opah
+- Warm all over, all year: High fuel use at rest, a coat and a strong heart keep the whole body at one temperature. Birds and mammals
+- Warm by size: A very large, insulated body holds heat from movement, without a high resting burn. Leatherback turtles
+
+### Why most animals never go this way
+It costs a great deal of food. In the wild, mammals use about 12 times and birds about 20 times as much energy as a reptile of the same size, so cold-blooded animals can live where a mammal would starve.
+
+---
+
+## What would it take to become a giant?
+
+Page: https://personal-biologist.pages.dev/read/goals/giant/
+
+The line gets ten to a hundred times heavier than its ancestors, and its body has to be rebuilt so that it can stand, eat, stay cool and breed at that size.
+
+### The steps
+
+#### 1. Grow a little in each generation (established)
+Bigger animals can often win fights, scare off hunters or go longer without food. If that keeps paying off, size keeps creeping up.
+Seen in: Mammals after the big dinosaurs died out (The largest land species kept getting bigger until about 40 million years ago, and then levelled off); Dwarf elephant of Sicily (fossil) (Shows that size can go the other way too. It lost more than 80 percent of its weight on an island).
+- Source: Smith 2010, Science https://pubmed.ncbi.nlm.nih.gov/21109666/
+- Source: Evans 2012, PNAS https://pubmed.ncbi.nlm.nih.gov/22308461/
+- Source: Sander 2021, Science https://pubmed.ncbi.nlm.nih.gov/34941418/
+- Source: Baleka 2021, Current Biology https://pubmed.ncbi.nlm.nih.gov/34146486/
+
+#### 2. Stand on straighter legs (established)
+Weight grows faster than bone strength. Upright legs carry the load in line with the bone, so muscles and bones are strained less, but quick turns get harder.
+Seen in: Living mammals (Small ones run in a crouch and large ones run more upright).
+- Source: Biewener 1989, Science https://pubmed.ncbi.nlm.nih.gov/2740914/
+
+#### 3. Eat a lot, and quickly (well supported)
+A giant needs huge amounts of food each day. A way of eating that takes in more per hour pays at every size.
+Seen in: Baleen whales (Gulp or filter whole swarms of tiny prey. Whales that hunt one animal at a time stay smaller); Sauropods (fossil) (Used a long neck to reach more plants and swallowed without chewing).
+- Source: Goldbogen 2019, Science https://pubmed.ncbi.nlm.nih.gov/31831666/
+- Source: Slater 2017, Proceedings of the Royal Society B https://pubmed.ncbi.nlm.nih.gov/28539520/
+- Source: Sander 2011, Biological Reviews https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712/
+
+#### 4. Get rid of heat (well supported)
+A big body has little skin for its bulk, so heat builds up inside. Bare skin, large ears, water or activity at night all help.
+Seen in: Asian elephant (Stores heat when it walks in warm air. Moving at night may ease the problem).
+- Source: Rowe 2013, Journal of Experimental Biology https://pubmed.ncbi.nlm.nih.gov/23785105/
+
+#### 5. Hold off cancer (plausible)
+More cells and a longer life mean more chances for cancer. Scientists disagree about whether big species really get more of it, but lines that grew big quickly do seem to have better defences.
+Seen in: African elephant (Has at least 20 copies of a gene that stops damaged cells, where humans have one. This may be part of the answer).
+- Source: Abegglen 2015, JAMA https://pubmed.ncbi.nlm.nih.gov/26447779/
+- Source: Sulak 2016, eLife https://pubmed.ncbi.nlm.nih.gov/27642012/
+- Source: Butler 2025, PNAS https://pubmed.ncbi.nlm.nih.gov/39993196/
+
+#### 6. Survive with few young (well supported)
+Large mammals breed slowly and need a lot of space and food. The line only lasts if adults live long and bad years are rare.
+Seen in: Large living mammals (Above about 3 kg in body weight, the things that put a species at risk hit much harder); Gigantopithecus (fossil ape) (The largest known primate. It vanished between about 295,000 and 215,000 years ago as its forests changed).
+- Source: Cardillo 2005, Science https://pubmed.ncbi.nlm.nih.gov/16037416/
+- Source: Zhang 2024, Nature https://pubmed.ncbi.nlm.nih.gov/38200315/
+
+#### 7. Go past the biggest ever (against the evidence)
+No land animal is known to have been much heavier than the largest sauropods, and the blue whale is the heaviest animal we can be sure of. Whether anything could go further is a guess.
+Seen in: Largest sauropods (fossil) (More than 50 tonnes, by careful estimates); Blue whale (The largest animal known. A fossil whale called Perucetus was once thought to rival it, but later work made it smaller).
+- Source: Sander 2011, Biological Reviews https://pmc.ncbi.nlm.nih.gov/articles/PMC3045712/
+- Source: McClain 2015, PeerJ https://pmc.ncbi.nlm.nih.gov/articles/PMC4304853/
+- Source: Bianucci 2023, Nature https://pubmed.ncbi.nlm.nih.gov/37532931/
+- Source: Motani 2024, PeerJ https://pubmed.ncbi.nlm.nih.gov/38436015/
+
+### Where the science ends
+Steps 1 to 4 are well supported by living animals and fossils. Step 5 is still being worked out, because only a few giants have been studied closely. Known science runs out at step 7: nobody knows the true upper limit for an animal on land, or whether heat, food, bones or slow breeding would stop it first.
+
+### How often and how long
+Many times. Sauropod dinosaurs, several lines of land mammals, whales and ichthyosaurs all did it separately. Several lines of sauropods passed 50 tonnes, and very large size evolved more than once among baleen whales.
+For mammals on land, the fastest known rate gives at least 1.6 million generations to get 100 times heavier, and about 5 million to get 1,000 times heavier. Whales needed only about half to two thirds as many. These are the quickest cases, so most lines would take far longer.
+
+### What helps and what stands in the way
+- Beetle, Ant (social insect): makes it harder: Insects breathe through tiny air tubes. In bigger beetles the tubes fill more of the body, above all where the legs join, and that may set a limit. Oxygen itself does not seem to run short at the sizes tested.
+- Bat, Crow (corvid), Hawk (bird of prey), Parrot: makes it harder: Flight sets a ceiling. The heaviest flying birds today reach about 22 kg, and one extinct bird of about 70 kg probably had to soar. To go far beyond that, a bird would have to give up flying.
+- Dolphin (cetacean), Ray-finned fish, Shark: helps: Water holds the body up. Whales reached giant size in far fewer generations than land mammals, and the whale shark is the largest living fish.
+- Snake, Lizard: makes it harder: Cold-blooded animals need steady warmth to grow huge. A fossil snake of about 1,100 kg probably needed a yearly average of 30 to 34 degrees C.
+- Antelope (bovid), Elephant: helps: Land mammals became giants separately on several continents. Upright legs and big guts suit this path.
+- Rodent, Opossum (marsupial): helps: It has happened in both. The largest known marsupial weighed about 2,800 kg. The largest known fossil rodent was first put at nearly 1,000 kg, and later at about 480 kg.
+- Crab (crustacean): makes it harder: On land, the coconut crab is the largest crustacean known, at about 4 kg. No crustacean is known to have become a giant on land.
+- Monkey (primate), Human (Homo sapiens): makes it harder: The largest known primate, Gigantopithecus, died out when its forests changed, while orangutans lived on.
+
+### Other ways
+- Pillar legs on land: Straight legs, a big gut and long days of feeding carry the weight. Elephants and extinct giant mammals
+- Long neck, light bones: Air-filled bones, a long neck, no chewing and many eggs allow far greater size than any land mammal. Sauropod dinosaurs
+- Giants of the sea: Water takes the weight, and swarms of small prey supply the food. Baleen whales and whale sharks
+
+### Why most animals never go this way
+Giants need a great deal of food and space, and they breed slowly. When conditions change quickly they are often the first to go, so most lines do better by staying small.
+
+---
+
+## What would it take? Twelve big changes, step by step
+
+Page: https://personal-biologist.pages.dev/read/goals/
+
+Evolution has no goals. These pages ask what each step would need, and which real animals have already taken it.
+- Fly under its own power: The animal stays up by flapping its own wings, using muscle power, instead of only slowing or steering a fall.
+- Go back to the sea for good: A line of air-breathing land animals ends up feeding, resting and giving birth in the sea, and never needs to come ashore.
+- Move from water onto land: A line that breathes and breeds in water ends up able to breathe, move, feed and breed on dry land.
+- Make tools as a way of life: Most members of the species regularly shape objects and use them to get things done, and the young pick up the skill.
+- Use open-ended language: Learned signals can be joined by rules to say new things about anything, including things that are not here or have not happened.
+- Build technology and cities: Large numbers of animals that are not close family live together, grow their food, and store and improve knowledge from one generation to the next.
+- Live as a true colony with workers: One or a few mothers have the young, while most of the group never breeds and raises their brothers and sisters instead.
+- Live in total darkness: The line spends its whole life with no useful light, and it finds food, mates and its way around with other senses.
+- Find the way by sound: The animal makes sounds and uses the returning echoes to work out where things are. Scientists call this echolocation.
+- Evolve a venomous bite or sting: The animal makes a harmful mix in its own body and puts it into another animal through a wound. A poisonous animal is different, because it only harms those that touch or eat it.
+- Become warm-blooded: The animal keeps its whole body warm with heat that it makes itself, in cold weather as well as in the sun.
+- Become a giant: The line gets ten to a hundred times heavier than its ancestors, and its body has to be rebuilt so that it can stand, eat, stay cool and breed at that size.
 
 ---
 

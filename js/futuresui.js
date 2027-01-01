@@ -34,7 +34,7 @@ const body=(z,ax)=>{const f=who(),S=clone(f.S),sp=f.sp,sh=Object.assign({},S.sh)
 /* ---------- running it ---------- */
 const pool=()=>{if(WK)return WK;WK=[];try{const n=clamp((navigator.hardwareConcurrency||4)-1,2,5);for(let i=0;i<n;i++){const w=new Worker("js/futures.js");w.onmessage=e=>{const c=cbs[e.data.job];if(c)c(e.data)};w.onerror=()=>{WK=[];const L=Object.values(cbs);cbs={};L.forEach(c=>c(null))};WK.push(w)}}catch(e){WK=[]}return WK};
 /* run many histories, in the background where the browser allows it */
-const runJob=(F,o,seed,n,tick)=>new Promise(ok=>{const id="j"+(++job),R=new Array(n);let got=0;const slow=()=>{let i=0;const f=()=>{const t=performance.now();while(i<n&&performance.now()-t<24){if(!R[i]){R[i]=PB.futSlice(F,o,seed,i,i+1)[0];got++}i++}tick&&tick(got,n);if(i<n)setTimeout(f,0);else ok(R)};f()};
+const runJob=PB.futJob=(F,o,seed,n,tick)=>new Promise(ok=>{const id="j"+(++job),R=new Array(n);let got=0;const slow=()=>{let i=0;const f=()=>{const t=performance.now();while(i<n&&performance.now()-t<24){if(!R[i]){R[i]=PB.futSlice(F,o,seed,i,i+1)[0];got++}i++}tick&&tick(got,n);if(i<n)setTimeout(f,0);else ok(R)};f()};
  const W=pool();if(!W.length)return slow();cbs[id]=d=>{if(!d){delete cbs[id];return slow()}d.R.forEach((r,i)=>{if(!R[d.a+i])got++;R[d.a+i]=r});tick&&tick(got,n);if(got>=n){delete cbs[id];ok(R)}};const m=W.length,q=Math.ceil(n/m);for(let i=0;i<m;i++)if(i*q<n)W[i].postMessage({id,job:id,F,o,seed,a:i*q,b:Math.min(n,(i+1)*q)})});
 const opt=()=>{const z=st.fu;return{E:clone(z.E),N:z.N,gens:z.gens,over:z.over,cyc:z.cyc,h:z.h}};
 const setScn=id=>{const z=st.fu,c=PB.FSCN.find(x=>x.id===id);if(!c)return;const f=who(),ok=PB.futPress(f.F);z.sc=id;z.E=Object.fromEntries(Object.entries(c.E).filter(([p])=>ok.includes(p)));z.N=c.N||5000;z.cyc=c.cyc||0;z.tone=c.tone||null;z.ax=null;if(c.overY){z.over=Math.max(1,Math.round(c.overY/f.F.gen));z.gens=Math.max(6,Math.round(c.Y/f.F.gen))}else{z.over=c.over||1;z.gens=c.gens||2000}};
@@ -246,5 +246,8 @@ async function answer(box,g){const Q=qz,q=st.fu.qz;$("#fuQo",box).innerHTML='<p 
 function lines(c,Y,now){const[g,W,H]=fit(c,c.parentNode.clientHeight||300),L=12,B=30,N0=Y.o.N,mx=N0*1.25,x=t=>L+t/T*(W-2*L),y=v=>12+(1-Math.min(1,v/mx))*(H-B-12);g.fillStyle="#050e0a";g.fillRect(0,0,W,H);g.strokeStyle="#1d3d2e";g.beginPath();g.moveTo(L,y(0));g.lineTo(W-L,y(0));g.stroke();
  const n=Math.floor(now);let live=0;Y.R.forEach(r=>{const dead=r.N[n]<1;if(!dead)live++;g.strokeStyle=dead?"rgba(255,122,77,.5)":"rgba(111,240,176,.34)";g.lineWidth=1.2;g.beginPath();for(let t=0;t<=n;t++){const v=r.N[t];t?g.lineTo(x(t),y(v)):g.moveTo(x(t),y(v));if(v<1)break}g.stroke()});
  g.font="600 26px Chakra Petch,sans-serif";{const w=g.measureText(live+" left").width;g.fillStyle="rgba(5,14,10,.82)";g.fillRect(W-L-w-14,12,w+16,38)}g.fillStyle="#e2efe6";g.textAlign="right";g.fillText(live+" left",W-L-4,38);g.font="12px IBM Plex Mono,monospace";g.fillStyle="#9dbbaa";g.textAlign="left";g.fillText("now",L,H-9);g.textAlign="right";g.fillText(yrs(Y.times[n]*Y.F.gen)+" later",W-L,H-9)}
+/* shared with the research bench and the studio */
+PB.home=()=>location.protocol.startsWith("http")&&!/claude/.test(location.host)?location.origin+location.pathname:"https://personal-biologist.pages.dev/";
+PB.futH={val,an,plural,yrs,show1,down,found,amount};
 PB.futUI={quiz,setup,draw,stop(){open=false;runId++;stop();clearTimeout(deb)},go(k,sc){Z();st.fu.k=k;st.fu.tab="run";if(sc)setScn(sc);else if(st.fu.sc)setScn(st.fu.sc)},get X(){return X},get rd(){return rd}};
 })();

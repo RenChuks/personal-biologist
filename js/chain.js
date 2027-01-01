@@ -7,8 +7,8 @@ const W=x=>sig(x)+" W",KM=x=>sig(x)+" km/h",KG=x=>PB.fmtMass(x),D=x=>sig(x)+"/km
 const N=[
  {id:"mass",n:"Weight",g:s=>s.mass,f:KG,root:1},
  {id:"len",n:"Body length",g:s=>s.dim.m,f:x=>PB.fmtLen(x),from:"mass",r:"Length grows as the cube root of weight, if the shape stays the same.",c:"law"},
- {id:"bmr",n:"Resting energy",g:s=>s.num.BMR,f:W,from:"mass",r:s=>s.a.endo?"Resting energy ≈ 3.4 × weight^0.75 (Kleiber's law). Each kilogram of a big animal is cheaper to run than each kilogram of a small one.":"Cold-blooded: about a seventh of a warm-blooded animal of the same weight and temperature, and lower still when cool.",c:"rule"},
- {id:"food",n:"Food a day",g:s=>s.num.food,f:KG,from:"bmr",r:s=>`Out in the world it burns about ${s.a.endo?"3":"1.6"} times resting, and that is converted into the food it actually eats.`,c:"rule"},
+ {id:"bmr",n:"Resting energy",g:s=>s.num.BMR,f:W,from:"mass",r:s=>s.a.endo?"Resting energy ≈ 3.4 × weight^0.75 (Kleiber's law). Each kilogram of a big animal is cheaper to run than each kilogram of a small one.":s.a.metab==="reptile"?"0.34 × weight^0.83 at 30 °C, measured in crocodiles and used here for all reptiles. It drops as the body cools.":"Cold-blooded: about a seventh of a warm-blooded animal of the same weight and temperature, and lower still when cool.",c:"rule"},
+ {id:"food",n:"Food a day",g:s=>s.num.food,f:KG,from:"bmr",r:s=>`Out in the world it burns about ${s.a.endo?"3":s.a.metab==="reptile"?"2.5":"1.6"} times resting, and that is converted into the food it actually eats.`,c:"rule"},
  {id:"range",n:"Home range",g:s=>s.num.range,f:x=>sig(x)+" km²",from:"food",r:"More food means more ground to find it on, and meat-eaters need the most for each kilogram.",c:"rule"},
  {id:"dens",n:"How many fit in an area",g:s=>s.num.dens,f:D,from:"food",r:"A patch of land only grows so much food, so heavier animals are thinner on the ground (Damuth's rule).",c:"rule"},
  {id:"heart",n:"Resting heart rate",g:s=>s.num.heart,f:x=>sig(x)+" bpm",from:"mass",r:"Heart rate ≈ 241 × weight^−0.25 in mammals. Big hearts beat slowly.",c:"rule"},
