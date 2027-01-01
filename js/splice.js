@@ -26,7 +26,59 @@ PB.stockOf=k=>PB.SPECIES.find(s=>s.k===k);
 /* What each species really eats, where it lives, and a typical adult size: head and body for most mammals, total length for reptiles and fish, shell length for turtles. Rounded. */
 PB.REAL={};const HAS={};
 /* features of the wider family that this species does not have */
-const NOT=PB.NOTS={};"lion slitpupil;tiger slitpupil;leopard slitpupil;jaguar slitpupil;snowleopard slitpupil;puma slitpupil;cheetah slitpupil;lynx slitpupil;serval slitpupil;rhino sunscreen,closenose;pig sunscreen,closenose,infrasound,thickhide;boar sunscreen,closenose,infrasound;narwhal needleteeth;beluga needleteeth;orangutan browridge;duck beakhand,deception,bunodont;goose beakhand,deception;swan beakhand,deception;canary beakhand,deception,bunodont;goldfinch beakhand,deception,bunodont;crow bunodont;hoodedcrow bunodont;crocodile forwardeyes;siamcroc forwardeyes;alligator forwardeyes;cornsnake slitpupil,forwardeyes;kingsnake slitpupil,forwardeyes;python forwardeyes;cobra slitpupil,forwardeyes;marineiguana autotomy;landiguana autotomy;gecko parietal,keensmell;komodo autotomy;beardeddragon autotomy;chameleon autotomy;skink autotomy;axolotl forwardeyes;tigersal neoteny,forwardeyes;frog keensmell;goldfish bunodont;carp bunodont;octopus forwardeyes;spider forwardeyes;bee farming;ant bunodont;hammerhead forwardeyes".split(";").forEach(x=>{const[k,v]=x.split(" ");NOT[k]=v.split(",")});"chimp bigbrain;bonobo bigbrain;gorilla bigbrain,ferment,hands,colorvision;orangutan bigbrain;baboon bunodont,hands,colorvision;gelada hypsodont,hands,colorvision;macaque bunodont,hands,colorvision;snowleopard thickcoat;lynx thickcoat;wolf thickcoat;polar thickcoat,keensmell;brownbear fatstore,torpor;blackbear torpor;camel ferment,waterconserve,fatstore;bactrian ferment,waterconserve,fatstore,thickcoat;donkey waterconserve,bigears;llama ferment,thickcoat;bison thickcoat;yak thickcoat;goat ferment;reddeer ferment;sika ferment;giraffe ferment;pig bunodont;boar bunodont;afele ferment;asele ferment;mammoth thickcoat,hypsodont,ferment;bluewhale filterfeed,blubber;finwhale filterfeed,blubber;rabbit ferment;hare ferment;kangaroo ferment;paddlefish filterfeed,electro;greenturtle flippers,ferment,saltgland;gecko nocturnal;owl nighteyes;cobra venom;spider venom;bee venom,longtongue;platypus venom,electro;octopus venom,chromato,camo;dolphin echolocation,blubber,needleteeth;fkw echolocation,blubber,needleteeth;orca echolocation,blubber;narwhal echolocation,blubber;beluga echolocation,blubber;blacktip electro;ausblacktip electro;hammerhead electro;sturgeon electro;axolotl electro;fox slitpupil;loggerhead flippers,saltgland;marineiguana ferment,saltgland;landiguana ferment;komodo keensmell;chameleon prehtail,longtongue,chromato,colorvision;anole chromato,colorvision;skink livebirth;slowworm livebirth;tuatara nocturnal".split(";").forEach(x=>{const[k,v]=x.split(" ");HAS[k]=v.split(",")});`human|omnivore|savanna|tall 1.7
+const NOT=PB.NOTS={};"lion slitpupil;tiger slitpupil;leopard slitpupil;jaguar slitpupil;snowleopard slitpupil;puma slitpupil;cheetah slitpupil;lynx slitpupil;serval slitpupil;rhino sunscreen,closenose;pig sunscreen,closenose,infrasound,thickhide;boar sunscreen,closenose,infrasound;narwhal needleteeth;beluga needleteeth;orangutan browridge;duck beakhand,deception,bunodont;goose beakhand,deception;swan beakhand,deception;canary beakhand,deception,bunodont;goldfinch beakhand,deception,bunodont;crow bunodont;hoodedcrow bunodont;crocodile forwardeyes;siamcroc forwardeyes;alligator forwardeyes;cornsnake slitpupil,forwardeyes;kingsnake slitpupil,forwardeyes;python forwardeyes;cobra slitpupil,forwardeyes;marineiguana autotomy;landiguana autotomy;gecko parietal,keensmell;komodo autotomy;beardeddragon autotomy;chameleon autotomy;skink autotomy;axolotl forwardeyes;tigersal neoteny,forwardeyes;frog keensmell;goldfish bunodont;carp bunodont;octopus forwardeyes;spider forwardeyes;bee farming;ant bunodont;hammerhead forwardeyes".split(";").forEach(x=>{const[k,v]=x.split(" ");NOT[k]=v.split(",")});"chimp bigbrain;bonobo bigbrain;gorilla bigbrain,ferment,hands,colorvision;orangutan bigbrain;baboon bunodont,hands,colorvision;gelada hypsodont,hands,colorvision;macaque bunodont,hands,colorvision;snowleopard thickcoat;lynx thickcoat;wolf thickcoat;polar thickcoat,keensmell;brownbear fatstore,torpor;blackbear torpor;camel ferment,waterconserve,fatstore;bactrian ferment,waterconserve,fatstore,thickcoat;donkey waterconserve,bigears;llama ferment,thickcoat;bison thickcoat;yak thickcoat;goat ferment;reddeer ferment;sika ferment;giraffe ferment;pig bunodont;boar bunodont;afele ferment;asele ferment;mammoth thickcoat,hypsodont,ferment;bluewhale filterfeed,blubber;finwhale filterfeed,blubber;rabbit ferment;hare ferment;kangaroo ferment;paddlefish filterfeed,electro;greenturtle flippers,ferment,saltgland;gecko nocturnal;owl nighteyes;cobra venom;spider venom;bee venom,longtongue;platypus venom,electro;octopus venom,chromato,camo;dolphin echolocation,blubber,needleteeth;fkw echolocation,blubber,needleteeth;orca echolocation,blubber;narwhal echolocation,blubber;beluga echolocation,blubber;blacktip electro;ausblacktip electro;hammerhead electro;sturgeon electro;axolotl electro;fox slitpupil;loggerhead flippers,saltgland;marineiguana ferment,saltgland;landiguana ferment;komodo keensmell;chameleon prehtail,longtongue,chromato,colorvision;anole chromato,colorvision;skink livebirth;slowworm livebirth;tuatara nocturnal".split(";").forEach(x=>{const[k,v]=x.split(" ");HAS[k]=v.split(",")});
+/* textbook features a species has beyond what its family line already gives it: feature | species */
+`widefield|rabbit hare reddeer sika giraffe goat duck
+eyeshine|horse donkey zebra cow bison yak sheep goat reddeer sika giraffe brownbear blackbear polar crocodile siamcroc alligator
+keensmell|wolf dog coyote jackal fox pampasfox brownbear blackbear pig boar afele asele mouse rat blacktip ausblacktip hammerhead salmon cornsnake kingsnake python cobra
+whiskers|lion tiger leopard jaguar snowleopard puma cheetah lynx bobcat serval cat wildcat leopardcat mouse rat
+colorvision|human neanderthal bee chicken pheasant turkey guineafowl duck goose swan peregrine gyrfalcon eagle crow hoodedcrow canary goldfinch goldfish marineiguana landiguana
+uvvision|bee goldfinch canary bluemacaw scarletmacaw goldfish
+polarized|bee
+magneto|greenturtle loggerhead salmon
+heatpits|python
+infrasound|bluewhale finwhale alligator
+nocturnal|mouse rat owl hare
+burrows|rabbit platypus rat tuatara
+nests|chimp bonobo gorilla orangutan bee ant
+tooluse|chimp orangutan dolphin
+culture|chimp orangutan dolphin orca
+packhunt|wolf lion orca
+alarm|chicken baboon
+migration|greenturtle loggerhead salmon bluewhale narwhal beluga goose
+longchild|chimp bonobo gorilla orangutan afele asele orca
+regen|axolotl tigersal octopus
+highhemo|llama yak
+hypoxiatol|goldfish
+castes|bee ant
+webbing|duck goose swan platypus frog
+grooming|chimp bonobo gorilla baboon gelada macaque`.split("\n").forEach(l=>{const[id,ks]=l.split("|");ks.split(" ").forEach(k=>{const h=HAS[k]=HAS[k]||[];if(!h.includes(id))h.push(id)})});
+/* parts that are simply how this body is built. The engine draws them as its shape, so they are not listed as extras, but nothing may call them still to come */
+PB.BUILT={};`hooves|horse donkey zebra rhino cow bison yak sheep goat reddeer sika giraffe pig boar
+longlegs|horse donkey zebra camel bactrian llama giraffe reddeer sika cheetah serval hare
+longneck|giraffe camel bactrian llama goose swan
+bigears|afele rabbit hare serval
+horns|rhino cow bison yak sheep goat reddeer sika giraffe
+tusks|afele asele mammoth boar narwhal
+wings|duck goose swan peregrine gyrfalcon eagle owl crow hoodedcrow canary goldfinch bluemacaw scarletmacaw chicken pheasant turkey guineafowl bee
+keel|duck goose swan peregrine gyrfalcon eagle owl crow hoodedcrow canary goldfinch bluemacaw scarletmacaw chicken pheasant turkey guineafowl
+hollowbones|duck goose swan peregrine gyrfalcon eagle owl crow hoodedcrow canary goldfinch bluemacaw scarletmacaw chicken pheasant turkey guineafowl trex
+soaring|eagle
+flippers|dolphin fkw orca narwhal beluga bluewhale finwhale
+streamline|dolphin fkw orca narwhal beluga bluewhale finwhale salmon trout blacktip ausblacktip hammerhead
+countershade|dolphin orca salmon trout blacktip ausblacktip hammerhead
+shell|greenturtle loggerhead
+armor|crocodile siamcroc alligator sturgeon
+mane|lion bison gelada
+camo|tiger leopard jaguar snowleopard leopardcat serval cheetah lynx bobcat python frog owl hare
+warning|bee
+snowshoes|lynx snowleopard
+bigjaws|gorilla
+giant|afele asele mammoth rhino giraffe bluewhale finwhale
+manyyoung|mouse rat rabbit frog salmon trout goldfish carp sturgeon paddlefish octopus
+coopbreed|wolf jackal human bee ant
+caching|fox wolf crow hoodedcrow brownbear`.split("\n").forEach(l=>{const[id,ks]=l.split("|");ks.split(" ").forEach(k=>(PB.BUILT[k]=PB.BUILT[k]||[]).push(id))});
+`human|omnivore|savanna|tall 1.7
 neanderthal|carnivore|steppe|tall 1.65
 chimp|frugivore|rainforest|
 bonobo|frugivore|rainforest|

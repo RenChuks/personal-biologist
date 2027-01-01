@@ -1,7 +1,7 @@
 /* How one body shape becomes another: what living and fossil animals show about each change, and the shapes in between. */
 window.PB=window.PB||{};
 (function(){
-const lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const lc=PB.lc;
 const SOFT=/^(cephalopod|annelid|cnidarian)$/,ARTH=/^(beetle|ant|spider|crab|stomatopod)$/;
 const R=(lv,e,my,t,d)=>({lv,e,my,t,d});
 /* lv: how the reviewer takes it. e: taken off the evolution score. my: million years it typically needs. */

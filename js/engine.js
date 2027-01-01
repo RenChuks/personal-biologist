@@ -1,7 +1,7 @@
 /* The Personal Biologist: the evolution engine. Pure functions, no network. */
 window.PB = window.PB || {};
 (function(){
-const T=PB.TRAITS,mix=PB.mix,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),cap1=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s,lc=s=>s?s.charAt(0).toLowerCase()+s.slice(1):s;
+const T=PB.TRAITS,mix=PB.mix,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),cap1=s=>s?s.charAt(0).toUpperCase()+s.slice(1):s,lc=PB.lc;
 PB.DEFAULT={anc:"felid",biome:"savanna",star:"G",g:1,o2:21,atm:1,dt:0,locked:false,diet:"auto",loco:"auto",plan:"auto",mind:"animal",social:"auto",size:"auto",time:20,press:[],traits:[],block:[],wild:0};
 const hash=s=>{let h=2166136261;for(const c of String(s))h=Math.imul(h^c.charCodeAt(0),16777619);return(h>>>0)};
 PB.hash=hash;
@@ -170,7 +170,7 @@ PB.evolve=function(S0){
   // a real species keeps what it really has, not what the lab would predict for it
  if(LIVE){[...tr].forEach(([id,t])=>{if(t.src!=="inherited"&&t.src!=="founder")tr.delete(id)});PB.REAL[SL].has.forEach(id=>inh(id,"This species has it"))}
  if(SL&&PB.NOTS&&PB.NOTS[SL])PB.NOTS[SL].forEach(id=>{const t=tr.get(id);if(t&&/inherited|founder/.test(t.src))tr.delete(id)});
- if(SL&&!LIVE)PB.REAL[SL].has.forEach(id=>{if(/^(venom|electro|echolocation|saltgland|chromato)$/.test(id))inh(id,"This species has it")});
+ if(SL&&!LIVE)PB.REAL[SL].has.forEach(id=>{if(/^(venom|electro|echolocation|saltgland|chromato|keensmell|magneto|heatpits|infrasound)$/.test(id))inh(id,"This species has it")});
  // chosen
  S.traits.forEach(id=>add(id,"Added by you","chosen"));
  // removed by you
@@ -260,6 +260,9 @@ PB.evolve=function(S0){
  if(SL&&PB.spLook)PB.spLook(f,SL);
  /* What you chose wins — but fur can only be made of the pigments a mammal can actually make, so it goes through the same filter as any other coat. */
  Object.assign(f,chose);
+ if(tr.has("camo")&&tr.get("camo").src!=="inherited"&&!has("warning")&&!(SL&&c.temp<-5)){const L=PB.lumOf(f.base);f.acc=mix(f.base,L>.45?"#4a3f2c":"#a79a78",L>.45?.42:.34)}
+ /* on snow the colours that hide you are white, all over: arctic foxes, hares and ptarmigan */
+ if(SL&&tr.has("camo")&&tr.get("camo").src!=="inherited"&&!has("warning")&&c.endo&&a.vert&&c.temp<-5){f.base=mix(f.base,"#f4f1ea",.9);f.acc=mix(f.acc,"#dcd8ce",.85);f.pat="none"}
  if(a.grp==="Mammals"){if(chose.acc!=null)f.acc=(has("warning")||has("mimicry"))?"#ece6da":tr.has("brightcolor")?af.acc:PB.melanin(chose.acc);if(chose.base!=null)f.base=PB.melanin(chose.base)}
  /* Taking a trait away has to take its body part with it, even when the animal was born with that part. */
  const GONE={bipedal:m=>{if(m.plan==="upright")m.plan="quadruped"},hands:m=>{if(m.hands==="hands")m.hands="claws"},
@@ -288,7 +291,7 @@ PB.evolve=function(S0){
  const lifeK={placental:11.8,marsupial:9,monotreme:20,bird:17.6,reptile:15,amphibian:8,fish:10,insect:.6,arachnid:2,crustacean:4,mollusc:1.5,alien:12}[a.metab]||10;
  let life=lifeK*Math.pow(M,a.vert?.2:.1);if(S.anc==="turtle")life*=3;if(S.anc==="bat")life*=3.5;if(c.mind==="sapient")life*=2.5;else if(c.mind==="clever")life*=1.4;if(has("slowmetab"))life*=1.3;if(has("torpor"))life*=1.2;if(S.press.includes("nopred"))life*=1.25;if(c.social==="eusocial"&&!a.vert)life*=10;
  const CAL=SL&&!PB._raw&&PB.calOf?PB.calOf(SL):{life:1,top:1,swim:1},fade=Math.exp(-S.time/10),AG=LIVE&&!PB._raw&&PB.AGE?PB.AGE[SL]||[0,0,0,0]:null,TP=LIVE&&PB.TOPS?PB.TOPS[SL]:null;life*=Math.pow(CAL.life,fade);
- const matur=AG&&AG[1]?AG[1]/365:life*(endo?.15:.2);
+ const MD=LIVE&&!PB._raw&&PB.MATD&&PB.MATD[SL],matur=MD?MD/365:AG&&AG[1]?AG[1]/365:life*(endo?.15:.2);
  let gest=null,gestL="";if(a.metab==="placental"){gest=60*Math.pow(M,.25)*(c.mind==="sapient"?1.5:1);gestL="Pregnancy"}else if(a.metab==="marsupial"){gest=12*Math.pow(M,.15);gestL="Pregnancy, then months in the pouch"}else if(bird){gest=16*Math.pow(M,.22);gestL="Egg incubation"}else if(a.metab==="reptile"){gest=60+10*Math.log10(M+1);gestL="Egg incubation"}
  let young=a.vert?8*Math.pow(M,-.33):null;if(young!=null){if(c.mind==="sapient")young*=.12;if(has("longchild"))young*=.5;if(a.metab==="fish")young*=500;if(a.metab==="amphibian")young*=60;if(a.metab==="reptile")young*=2.5;if(bird)young=clamp(young,1,12);young=Math.max(.15,young)}
  if(AG&&AG[2])gest=AG[2];if(AG&&AG[3])young=AG[3];
@@ -311,7 +314,7 @@ PB.evolve=function(S0){
   {k:"Food per day",v:`${sig(kcal,2)} kcal, about ${PB.fmtMass(food)} of ${Dg.food}`,n:"Field metabolism is roughly "+(endo?"3":"1.6")+" × resting."},
   {k:a.vert?"Brain":"Neurons",v:a.vert?`${PB.fmtMass(brain/1000)} (EQ ${sig(eq,2)})${NR?", about "+PB.bigN(NR[0])+" nerve cells":""}`:`about ${r2n(neurons)}`,n:a.vert?(NR?(NR[1]?`Nerve cells were counted in ${NR[1]}, a relative. `:"Nerve cells were counted in this species. "):"")+(BR?BR.n+" ":"")+"Jerison's encephalization quotient: brain ≈ EQ × 0.12 × mass(g)^(2/3). Humans are about 7.":"Invertebrate brains are counted in neurons; an octopus has about 500 million, a human about 86 billion."},
   {k:"Lifespan",v:(AG&&AG[0]?"up to ":"")+PB.fmtTime(life),n:AG&&AG[0]?PB.AGEN[SL]||"The longest on record for this species, from the AnAge database. Most live much less.":"An estimate from its size and group, adjusted for brain size, safety and metabolism."},
-  ...(!AG||AG[1]?[{k:"Age at maturity",v:PB.fmtTime(matur),n:AG?"Recorded for females of this species (AnAge).":"Roughly a sixth of lifespan in warm-blooded animals."}]:[]),
+  ...(!AG||AG[1]||PB.MATN&&PB.MATN[SL]?[{k:"Age at maturity",v:PB.fmtTime(matur),c:PB.MATN&&LIVE&&PB.MATN[SL]?(/relative/.test(PB.MATN[SL])?"near":MD?"meas":"rule"):undefined,n:PB.MATN&&LIVE&&PB.MATN[SL]||(AG&&AG[1]?"Recorded for females of this species (AnAge).":"Roughly a sixth of lifespan in warm-blooded animals.")}]:[]),
   ...(gest?[{k:gestL,v:PB.fmtTime(gest/365),n:AG&&AG[2]?"Recorded for this species (AnAge)."+(a.grp==="Mammals"&&S.anc==="ursid"?" Bears pause the embryo first, and that wait is not counted.":""):"An estimate from its size."}]:[]),
   ...(young!=null&&(!AG||AG[3])?[{k:"Young per year",v:sig(young,2),n:AG?"Litter size times litters a year (AnAge).":"Smaller animals breed faster; big-brained ones much slower."}]:[]),
   ...(heart?[{k:"Resting heart rate",v:sig(heart,2)+" beats/min",n:"About 241 × mass^−0.25 for mammals."}]:[]),
@@ -374,7 +377,9 @@ PB.evolve=function(S0){
  if(plan==="upright"&&M>500&&c.g>=1.5)A_("warn","A heavy biped in strong gravity","Two legs carrying this much weight in strong gravity risk crippling falls.");
  if(S.star==="M")A_("ok","Red dwarf life",`Tidal locking and flares are real challenges, but the twilight zone of such planets is considered a plausible home for life.`);
  const derived=[...tr.values()].filter(t=>t.src!=="inherited");
- const need=derived.reduce((s,t)=>s+T[t.id].my,0)*.55+(RT?RT.my*.6:0);
+ /* changes that came out of a Futures run were already paced, generation by generation, over there */
+ const ran=Array.isArray(S.ft)?S.ft:[],need=derived.reduce((s,t)=>s+(ran.includes(t.id)?0:T[t.id].my),0)*.55+(RT?RT.my*.6:0);
+ if(ran.length&&derived.some(t=>ran.includes(t.id)))A_("ok","Paced by a Futures run",`${+S.fg>0?Math.round(+S.fg).toLocaleString("en-GB")+" generations of":"Generations of"} selection got it this far, a little at a time. It is the same kind of animal with more or less of what it had.`);
  if(S.made){A_("ok","Made, not evolved","This body was put together in one generation in the chamber, so the clock that governs evolution does not apply to it. What still applies is everything below: the weight, the blood, the bones and the heat.");if(derived.length>3)A_("warn","Nothing like the whole set has been done",`Each change here is judged on its own. ${derived.length} of them in one animal is far past anything any laboratory has built.`)}
  else if(LIVE&&!derived.length)A_("ok","A real species",`This animal ${/^(neanderthal|mammoth|trex)$/.test(SL)?"lived":"exists"}, so there is nothing to evolve. Its numbers are worked out from its weight and body plan.`);
  else if(need>S.time*2.5)A_("fail","Too much, too fast",`These changes would need about ${sig(need,2)} million years, more than double the ${S.time} available.`);
@@ -723,3 +728,9 @@ PB.randomS=function(r){r=r||Math.random;const pick=a=>a[Math.floor(r()*a.length)
  const n=1+Math.floor(r()*3);for(let i=0;i<n;i++){const p=pick(PB.PRESS).id;if(!S.press.includes(p))S.press.push(p)}
  return S};
 })();
+
+PB.lumOf=h=>{const n=parseInt(String(h).slice(1),16);return((n>>16&255)*.299+(n>>8&255)*.587+(n&255)*.114)/255};
+/* built-in notes may carry a source link. Everything else stays escaped */
+PB.linky=t=>PB.esc(t).replace(/&lt;a href=&quot;(https:\/\/[^&\s]+(?:&amp;[^&\s]+)*)&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;(.*?)&lt;\/a&gt;/g,'<a href="$1" target="_blank" rel="noopener">$2</a>');PB.unlink=t=>String(t).replace(/<[^>]*>/g,"");
+/* years from one generation to the next: breeding age plus part of the breeding life. Mammals after Pacifici and colleagues 2013; for the rest, where most adults die young, a smaller part (our own estimate). Small mammals die young too */
+PB.genOf=sp=>{const m=sp.num.matur,l=Math.max(sp.num.life,m),B=sp.a.metab,mam=/placental|marsupial|monotreme/.test(B);if(sp.S.anc==="human"&&sp.mass>30)return 27;if(sp.traits.some(t=>t.id==="semelparity")||sp.S.sl==="salmon")return m*1.15;return Math.max(.05,m+(mam?Math.min(.29,Math.max(.15,.15+.108*Math.log10(sp.mass))):B==="bird"?.12:l>45?.25:.1)*(l-m))};

@@ -1,7 +1,7 @@
 /* The Personal Biologist: deep reports. Rule-based essays on deep time, minds, technology, society and descendants. */
 window.PB = window.PB || {};
 (function(){
-const T=PB.TRAITS,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const T=PB.TRAITS,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,lc=PB.lc;
 const sig=(x,n=2)=>{if(!isFinite(x))return"–";if(x===0)return"0";const d=Math.max(0,n-1-Math.floor(Math.log10(Math.abs(x))));return(+x.toFixed(Math.min(6,d))).toLocaleString("en-GB")};
 const years=v=>{const m=String(v||"").match(/([\d.,]+)\s*(days|months|years)/);if(!m)return null;const n=+m[1].replace(/,/g,"");return m[2]==="days"?n/365:m[2]==="months"?n/12:n};
 const list=a=>a.length<2?a.join(""):a.slice(0,-1).join(", ")+" and "+a[a.length-1];

@@ -16,7 +16,7 @@ PB.HTR=TR;
 PB.herdTraits=sp=>{const c=sp.c,wet=c.aquatic||c.loco==="swimmer",leg=!wet&&sp.a.limbs>0&&/quadruped|upright|theropod|hexapod|octopod|centauroid/.test(sp.plan);return["size",...(leg?["legs","thick"]:[]),sp.a.endo?"coat":"heat"]};
 PB.HERD0={dT:0,g:1,hunt:1,lean:1,N:400,h2:.4,mut:1,grad:0,split:0,dT2:0,meet:0,gens:1500};
 /* founder's numbers that the physics needs */
-PB.herdOf=sp=>{const c=sp.c,M=sp.mass,/* adults above about 150 kg have few hunters, above a tonne almost none (Sinclair 2003 and later work) */pr=clamp(1-.85*log(M/150)/log(1000/150),.15,1),wet=c.aquatic||c.loco==="swimmer",AFR=sp.num.matur,lf=sp.num.life;return{M0:M,pr,sz:clamp(-.2*Math.log10(M/2),-.45,.4),T0:c.temp,g0:wet?0:c.g,endo:!!sp.a.endo,tb:sp.a.metab==="bird"?41:37,wet,tr:PB.herdTraits(sp),gen:sp.S.anc==="human"&&sp.mass>30?27:Math.max(.05,AFR+.29*Math.max(0,lf-AFR)),speed:sp.num.top||sp.num.swim||sp.num.fly||null}};
+PB.herdOf=sp=>{const c=sp.c,M=sp.mass,/* adults above about 150 kg have few hunters, above a tonne almost none (Sinclair 2003 and later work) */pr=clamp(1-.85*log(M/150)/log(1000/150),.15,1),wet=c.aquatic||c.loco==="swimmer",AFR=sp.num.matur,lf=sp.num.life;return{M0:M,pr,sz:clamp(-.2*Math.log10(M/2),-.45,.4),T0:c.temp,g0:wet?0:c.g,endo:!!sp.a.endo,tb:sp.a.metab==="bird"?41:37,wet,tr:PB.herdTraits(sp),gen:PB.genOf(sp),speed:sp.num.top||sp.num.swim||sp.num.fly||null}};
 
 /* what one body can do in one place. x = {size,legs,thick,coat,heat}; E = {T,g,hunt,lean} */
 /* one shared result, read at once and never kept: millions of bodies are tested in a run */

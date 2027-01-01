@@ -1,7 +1,8 @@
 /* Writes the plain-text side of the site from the same data the lab uses, so the two can never disagree.
    Run from the folder that holds index.html:  node tools/make-pages.js
    Makes: read/ (web pages that need no JavaScript), robots.txt, sitemap.xml, llms.txt, llms-full.txt */
-const fs=require("fs"),path=require("path"),vm=require("vm");
+const fs=require("fs"),path=require("path"),vm=require("vm"),{execFile}=require("child_process");
+(async()=>{
 const SITE="https://personal-biologist.pages.dev/",NAME="The Personal Biologist",DAY=process.argv[2]||new Date().toISOString().slice(0,10);
 const files=[...fs.readFileSync("index.html","utf8").matchAll(/<script src="(js\/[^"]+)"/g)].map(m=>m[1]).filter(f=>!/\/(app|gl|stage|pov|acts|odd)\.js$/.test(f));
 const W={console,Math,JSON,Date,setTimeout,clearTimeout,performance:{now:()=>0}};W.window=W;W.self=W;W.localStorage={getItem:()=>null,setItem(){}};W.addEventListener=()=>{};W.document={createElement:()=>({getContext:()=>null,style:{}}),addEventListener(){},getElementById:()=>null,querySelector:()=>null};
@@ -61,6 +62,42 @@ PB.SAGA.worlds.forEach(w=>add(`read/worlds/${slug(w.id)}/`,`${w.n}: ${w.dial}`,s
 add("read/what-if/","What if animals had ridiculous powers?",`${PB.POWERS.length} ridiculous powers, from exploding to being propelled by farts, worked out with real physics for real animals.`,[T("Each answer uses the animal's own weight, length and energy use. The verdict is one of five: "+PB.VERD.join(", ").toLowerCase()+"."),{l:PB.POWERS.map(p=>({t:cap(p.n),a:`read/what-if/${slug(p.id)}/`,d:PB.caseOf("human",p.id).head}))}])}
 add("read/worlds/",PB.SAGA.title+": seven worlds, one story",short(PB.SAGA.intro[1]),[...PB.SAGA.intro.map(T),{l:PB.SAGA.worlds.map(w=>({t:w.n,a:`read/worlds/${slug(w.id)}/`,d:w.dial}))},...PB.SAGA.end.map(T)]);
 
+/* futures: the same runs the lab does, worked out once here */
+{const X=s=>String(s).replace(/<[^>]*>/g,""),LK=s=>[...String(s).matchAll(/<a href="([^"]+)"[^>]*>(.*?)<\/a>/g)].map(m=>({t:cap(m[2]),a:m[1]})),AN="human reddeer lion rabbit mouse crow komodo frog salmon".split(" "),WD=PB.FSCN.filter(s=>!/none|trophy|swing|snow|century|city/.test(s.id)),RUN=40;
+ const cells=(k,a,b)=>{const sp=PB.evolve(PB.stockS(k)),F=PB.futOf(sp),ok=PB.futPress(F);return[...WD.slice(a,b).map(s=>{const E=Object.fromEntries(Object.entries(s.E).filter(([p])=>ok.includes(p)));if(!Object.keys(E).length||s.land&&F.wet)return"does not apply";const r=PB.futRead(PB.futRun(F,{E,N:s.N||5000,over:s.over||1,gens:Math.min(s.gens,2000)},"page",RUN));return Math.round(20*r.alive/RUN)*5+"%"})]};
+ /* the runs take a while, so this file calls itself for small pieces, eight at a time, and remembers them until the code of the model changes */
+ if(process.argv[3]==="row"){process.stdout.write(JSON.stringify(cells(process.argv[4],+process.argv[5],+process.argv[6])));process.exit(0)}
+ const key=require("crypto").createHash("sha1").update(files.filter(f=>!/lessons|forces|find|ui\.js/.test(f)).map(f=>fs.readFileSync(f,"utf8")).join("")+RUN).digest("hex").slice(0,16),mem=path.join(require("os").tmpdir(),"pb-futures-"+key+".json");let rows;
+ try{rows=JSON.parse(fs.readFileSync(mem,"utf8"))}catch(e){const Q=[];AN.forEach((k,i)=>{for(let a=0;a<WD.length;a+=3)Q.push([i,a,k])});Q.sort((x,y)=>(y[2]==="salmon")-(x[2]==="salmon"));rows=AN.map(k=>[cap(PB.SPECIES.find(s=>s.k===k).n)]);
+  const work=async()=>{for(let j;j=Q.shift();){const[i,a,k]=j,r=await new Promise((ok,no)=>execFile(process.execPath,[__filename,DAY,"row",k,a,a+3],{maxBuffer:1e7},(e,out)=>e?no(e):ok(JSON.parse(out))));r.forEach((v,n)=>rows[i][1+a+n]=v)}};await Promise.all([...Array(8)].map(work));fs.writeFileSync(mem,JSON.stringify(rows))}
+ add("read/futures/","How would animals evolve if their world changed?","An ice age, a cave, a new disease, a heavier planet: how often nine animals live on, how they change, and how the model does against real measured cases.",[
+  T("The Futures page of the lab takes a real animal, changes its world and runs its history 200 times. Each run gets its own luck and its own guess at the numbers nobody has measured. What usually happens, what sometimes happens and what never happens are all shown."),
+  H(2,"How often they live on"),T("Share of runs in which the population survives, to the nearest 5%. These are model results, not forecasts. Each population starts with 3,000 to 5,000 animals and has up to 2,000 generations."),
+  TB(["Animal",...WD.map(s=>s.n)],rows),
+  H(2,"The worlds"),{l:PB.FSCN.map(s=>({t:s.n,d:s.d}))},
+  H(2,"Checked against real life"),T("Fifteen changes that scientists measured. The lab runs each one with the same code and shows where it is right and where it is wrong."),
+  ...PB.FCHECK.flatMap(c=>[H(3,c.n+" ("+c.who+")"),T(X(c.real)),{l:LK(c.real).map(l=>({t:"Source: "+l.t.toLowerCase(),a:l.a}))}]),
+  H(2,"How it works"),{l:["Each generation, a trait moves by the inherited part of its variation times how hard selection pulls on it. This is the breeder's equation.","Small populations drift more and lose variation faster.","Numbers rise and fall with births, deaths and how much food the place holds. A population that drops below two animals has died out.","Traits stop at the edge of what living animals of that kind show. New body parts are left to the lab, on a scale of millions of years.","It is weakest where one gene does most of the work, where traits are tied together, and where the real cause of trouble is lost habitat."]},
+  H(2,"What different worlds ask for"),{l:Object.entries(PB.FWHY).map(([k,o])=>({t:({"temp-":"Colder","temp+":"Warmer",water:"Less water",air:"Less oxygen",light:"Darkness","hunt+":"More hunters","hunt-":"No hunters",food:"Less food",lean:"Hungry seasons",tough:"Hard food",coarse:"Poor food",plague:"Disease",poison:"Poison",wade:"Life in water",ground:"New ground colour","g+":"More gravity","g-":"Less gravity",trophy:"Hunted for size",town:"People close by"})[k]||k,d:Object.entries(o).map(([q,t])=>(q.endsWith("+")?PB.FA[q.slice(0,-1)].up:PB.FA[q.slice(0,-1)].dn)+" ("+X(t)+")").join("; ")+"."}))},
+  K("Run your own futures","#futures")])}
+
+/* forces and lessons: the same words as on the site */
+{const X=s=>String(s).replace(/<[^>]*>/g,""),LK=s=>[...String(s).matchAll(/<a href="(https[^"]+)"[^>]*>(.*?)<\/a>/g)].map(m=>({t:"Source: "+X(m[2]),a:m[1]}));
+ add("read/forces/","What makes animals change? The eight forces of evolution","Mutation, natural selection, genetic drift, gene flow, sexual selection, arms races, plasticity and history, each in plain words with a measured example.",[
+  T("Eight forces shape every living thing. In the lab each one has its own small experiment with sliders."),
+  ...PB.FORCES.flatMap(f=>[H(2,f.n),T(f.one),T("What people get wrong: "+f.wrong),T("Measured: "+X(f.real)),{l:LK(f.real)},T("What the small model shows at its starting settings: "+X(PB.forceRun(f.id).say))].filter(b=>!b.l||b.l.length)),
+  H(2,"Which force was it?"),{l:PB.FQUIZ.map(([q,k,w])=>({t:q,d:PB.FORCES.find(f=>f.id===k).n+". "+w}))},
+  K("Move the sliders yourself","#learn/forces")]);
+ const P0=s=>String(s).replace(/\[\[([^|\]]+)\|([^\]]+)\]\]/g,"$2"),LS=s=>[...String(s).matchAll(/\[\[(https[^|\]]+)\|([^\]]+)\]\]/g)].map(m=>({t:"Source: "+m[2],a:m[1]}));
+ PB.LESSONS.forEach(l=>{const R=Object.keys(l.runs||{}).map(k=>({t:"Open run "+k,a:"#"+PB.lessonLink(l.runs[k])}));add(`read/lessons/${l.id}/`,l.q+" A free evolution lesson",short(l.idea+" "+l.truth),[
+  T(l.age+". About "+l.min+" minutes."),H(2,"The idea"),T(l.idea),T("What students often think: "+P0(l.wrong)),T(P0(l.truth)),
+  H(2,"Steps"),{l:l.steps.map(P0)},...(R.length?[{l:R}]:[]),...(l.head?[H(2,"Table to fill in"),TB(l.head,l.rows.map(r=>r.map(c=>c||"")))]:[]),
+  H(2,"Questions to write about"),{l:l.write.map(P0)},H(2,"For teachers: what you will see"),T(P0(l.see)),...(l.talk?[H(2,"For teachers: to talk about"),{l:l.talk.map(P0)}]:[]),
+  ...(l.real?[H(2,"In real life"),T(P0(l.real)),{l:LS(l.real)}]:[]).filter(b=>!b.l||b.l.length),K("Open this lesson in the lab, with a sheet to print","#learn/lessons/"+l.id)],{up:["read/lessons/","Lessons"],k:l.q,art:1})});
+ add("read/lessons/","Free evolution lessons for the classroom",PB.LESSONS.length+" ready-made lessons on natural selection, drift and adaptation. Each has steps, a live experiment, a sheet to print and notes for the teacher.",[
+  T("Each lesson is one question that a class can answer by running an experiment in the lab. Nothing to install, no account, no cost. Every student who opens a run sees exactly the same numbers."),
+  {l:PB.LESSONS.map(l=>({t:l.q,a:`read/lessons/${l.id}/`,d:l.idea+" "+l.age+", about "+l.min+" minutes."}))},K("Open the lessons in the lab","#learn/lessons")])}
+
 const TOP=P.filter(p=>!p.up);
 add("read/","Everything in the lab, as plain pages","The whole library of The Personal Biologist as plain pages: legends, limits, animals, gene edits, worlds and the rules behind them.",[T("The lab itself is interactive. These pages hold the same facts and stories as plain text, for reading, searching and quoting."),{l:TOP.map(p=>({t:p.t,a:p.p,d:p.d}))},K("Open the lab","")]);
 
@@ -98,8 +135,10 @@ Allow: /
 Sitemap: ${SITE}sitemap.xml
 `);
 fs.writeFileSync("sitemap.xml",`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["",...P.map(p=>p.p)].map(p=>`<url><loc>${SITE+p}</loc><lastmod>${DAY}</lastmod></url>`).join("\n")}\n</urlset>\n`);
-const intro=`# ${NAME}\n\n> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of ${PB.SPECIES.length} real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.\n\nAnswers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.\n`;
+const intro=`# ${NAME}\n\n> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of ${PB.SPECIES.length} real animals or bend a world, and it works out what biology allows, what that costs and where it breaks. Its Futures page runs one animal's history 200 times in a changed world and is checked against 15 real measured cases.\n\nAnswers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.\n`;
 fs.writeFileSync("llms.txt",intro+`\n## Pages\n\n- [The lab](${SITE}): the interactive site; it needs JavaScript\n${TOP.map(p=>`- [${p.t}](${SITE+p.p}): ${p.d}`).join("\n")}\n\n## Legends\n\n${P.filter(p=>/^read\/legends\/./.test(p.p)).map(p=>`- [${p.k}](${SITE+p.p}): ${p.d}`).join("\n")}\n\n## Everything in one file\n\n- [Full text](${SITE}llms-full.txt)\n`);
 fs.writeFileSync("llms-full.txt",intro+P.filter(p=>p.p!=="read/"&&p.p!=="read/legends/").map(p=>`\n\n---\n\n## ${p.t}\n\nPage: ${SITE+p.p}\n\n${text(p.b)}`).join("")+"\n");
 const all=P.map(p=>p.t+p.d+html(p.b,p.p)).join(" "),bad=all.match(/.{30}(undefined|NaN|\[object|&lt;[a-z]).{30}/g);
 console.log(P.length,"pages;",fs.statSync("llms-full.txt").size,"bytes of text; suspicious:",bad?bad.slice(0,8):"none");
+
+})().catch(e=>{console.error(e);process.exit(1)});

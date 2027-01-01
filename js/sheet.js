@@ -1,6 +1,6 @@
 /* Turns a specimen into things you can hand to someone else: a concept sheet, an image prompt, an artist's brief */
 {
-const T=PB.TRAITS,esc=PB.esc,sig=PB.sig2,lc=s=>s?s[0].toLowerCase()+s.slice(1):s,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,has=(sp,id)=>sp.traits.some(t=>t.id===id),R=v=>Math.round(v*10)/10;
+const T=PB.TRAITS,esc=PB.esc,sig=PB.sig2,lc=PB.lc,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,has=(sp,id)=>sp.traits.some(t=>t.id===id),R=v=>Math.round(v*10)/10;
 const hsl=h=>{const n=parseInt(h.slice(1),16),r=(n>>16)/255,g=(n>>8&255)/255,b=(n&255)/255,M=Math.max(r,g,b),m=Math.min(r,g,b),d=M-m,l=(M+m)/2;let q=0;if(d)q=M===r?((g-b)/d+6)%6:M===g?(b-r)/d+2:(r-g)/d+4;return[q*60,d?d/(1-Math.abs(2*l-1)):0,l]};
 PB.colName=h=>{if(!/^#[0-9a-f]{6}$/i.test(h))return"neutral";const[a,s,l]=hsl(h);if(l<.1)return"near black";if(l>.92)return"off-white";if(s<.12)return l<.25?"charcoal":l<.45?"slate grey":l<.7?"mid grey":"pale grey";const hue=a<14||a>345?"red":a<42?(l<.5||s<.45?"brown":"orange"):a<62?(s<.45?"sand":"golden yellow"):a<85?"olive green":a<165?"green":a<195?"teal":a<250?"blue":a<290?"violet":a<330?"magenta":"rose";const w=hue==="brown"?(l<.28?"dark brown":l<.45?"warm brown":l<.65?"tan":"pale cream-brown"):hue;return hue==="brown"?w:(l<.28?"dark ":l>.72?"pale ":s<.35?"muted ":"")+w};
 const insect=sp=>sp.a.metab==="insect",arth=sp=>sp.a.grp==="Arthropods";

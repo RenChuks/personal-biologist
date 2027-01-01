@@ -1,6 +1,6 @@
 # The Personal Biologist
 
-> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 117 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
+> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 117 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks. Its Futures page runs one animal's history 200 times in a changed world and is checked against 15 real measured cases.
 
 Answers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.
 
@@ -23,6 +23,9 @@ Answers come from fixed rules and data, not from an AI. Real animals use publish
 - [Which animals can have young together?](https://personal-biologist.pages.dev/read/hybrids/): 55 crosses between species or breeds that have been recorded or tried, and what happened.
 - [What if animals had ridiculous powers?](https://personal-biologist.pages.dev/read/what-if/): 52 ridiculous powers, from exploding to being propelled by farts, worked out with real physics for real animals.
 - [The Long Planting: seven worlds, one story](https://personal-biologist.pages.dev/read/worlds/): It carried Earth in its holds: cats, crows, spiders, whales, and nine thousand sleeping people. The crew died in the second century of the voyage. The…
+- [How would animals evolve if their world changed?](https://personal-biologist.pages.dev/read/futures/): An ice age, a cave, a new disease, a heavier planet: how often nine animals live on, how they change, and how the model does against real measured cases.
+- [What makes animals change? The eight forces of evolution](https://personal-biologist.pages.dev/read/forces/): Mutation, natural selection, genetic drift, gene flow, sexual selection, arms races, plasticity and history, each in plain words with a measured example.
+- [Free evolution lessons for the classroom](https://personal-biologist.pages.dev/read/lessons/): 8 ready-made lessons on natural selection, drift and adaptation. Each has steps, a live experiment, a sheet to print and notes for the teacher.
 
 ## Legends
 

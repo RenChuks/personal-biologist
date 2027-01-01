@@ -1,6 +1,6 @@
 # The Personal Biologist
 
-> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 117 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks.
+> A free speculative evolution lab that runs in the browser. Describe a creature, start from one of 117 real animals or bend a world, and it works out what biology allows, what that costs and where it breaks. Its Futures page runs one animal's history 200 times in a changed world and is checked against 15 real measured cases.
 
 Answers come from fixed rules and data, not from an AI. Real animals use published measurements where they exist. Invented animals are estimates, usually good to within a factor of two. Dates in deep time are approximate. It is not peer reviewed.
 
@@ -7274,3 +7274,573 @@ Nobody went back to look. Now you are going, world by world, as the survey's bio
 The survey found the ship in orbit around Hearth, still transmitting on the old channel.
 PLANTING COMPLETE. 212 OF 213. ONE BAY REMAINING. AWAITING INSTRUCTIONS.
 Nobody has answered it. You could.
+
+---
+
+## How would animals evolve if their world changed?
+
+Page: https://personal-biologist.pages.dev/read/futures/
+
+The Futures page of the lab takes a real animal, changes its world and runs its history 200 times. Each run gets its own luck and its own guess at the numbers nobody has measured. What usually happens, what sometimes happens and what never happens are all shown.
+
+### How often they live on
+Share of runs in which the population survives, to the nearest 5%. These are model results, not forecasts. Each population starts with 3,000 to 5,000 animals and has up to 2,000 generations.
+| Animal | An ice age | A heavier planet | A small cold planet | Life in the dark | A small island | A drought that never ends | Up the mountain | Poisoned ground | A new disease | New hunters arrive | The land floods | Only hard food left |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Human | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% | 100% |
+| Red deer | 100% | 100% | 100% | 20% | 100% | 100% | 95% | 60% | 55% | 100% | 100% | 100% |
+| Lion | 100% | 100% | 100% | 80% | 100% | 100% | 70% | 45% | 50% | 100% | 100% | 100% |
+| Rabbit | 100% | 100% | 100% | 10% | 100% | 95% | 90% | 55% | 50% | 80% | 100% | 100% |
+| Mouse | 100% | 100% | 100% | 90% | 100% | 90% | 70% | 45% | 45% | 85% | 100% | 100% |
+| Carrion crow | 100% | 90% | 100% | 15% | 100% | 100% | 100% | 50% | 75% | 100% | does not apply | 100% |
+| Komodo dragon | 70% | 100% | 5% | 100% | 100% | 100% | 0% | 85% | 100% | 100% | 100% | 100% |
+| Common frog | 40% | 100% | 0% | 85% | 100% | 40% | 0% | 35% | 100% | 90% | 100% | 100% |
+| Atlantic salmon | 90% | 100% | 85% | 100% | does not apply | does not apply | 60% | 75% | 85% | 100% | does not apply | 100% |
+
+### The worlds
+- An ice age: 12 °C colder, with longer hungry winters.
+- A century of warming: 4 °C hotter and drier within 100 years.
+- A heavier planet: Everything weighs 1.8 times as much.
+- A small cold planet: Light gravity, thin air, bitter cold.
+- Life in the dark: Sealed in a cave with half the food and no hunters.
+- A small island: No hunters, and food for a third as many.
+- A drought that never ends: A third of the water, and tougher plants.
+- Up the mountain: Air at 4,500 m, and 15 °C colder.
+- Poisoned ground: Poison at ten times the harmless dose.
+- A new disease: Five times as deadly as anything they know.
+- New hunters arrive: Three times as many, all at once.
+- Hunted for the biggest: People shoot 30% of each generation, largest first.
+- The land floods: Most of the day is spent swimming.
+- Only hard food left: What is left is two and a half times harder to break.
+- The city moves in: People everywhere, and strange food.
+- The ground turns white: Their colours now stand out.
+- A climate that keeps swinging: 12 °C colder, then back, every 40 generations.
+- Nothing changes: The control. Only luck is at work.
+
+### Checked against real life
+Fifteen changes that scientists measured. The lab runs each one with the same code and shows where it is right and where it is wrong.
+
+#### Finches after a drought (Medium ground finch, Galápagos, 1977)
+Beaks averaged 9.2 mm deep. The birds that lived through the drought averaged 9.9. The next generation measured 9.7 mm.
+- Source: 9.7 mm https://www.open.edu/openlearn/science-maths-technology/migration/content-section-3.4
+
+#### Elephants without tusks (Gorongosa, Mozambique, 1977 to 1992)
+Tuskless females went from 18.5% to 50.9% while poachers killed nine elephants in ten.
+- Source: 50.9% https://collaborate.princeton.edu/en/publications/ivory-poaching-and-the-rapid-evolution-of-tusklessness-in-african/
+
+#### Dwarf deer of Jersey (Red deer cut off by rising seas)
+They shrank to a sixth of their weight in under 6,000 years.
+- Source: a sixth of their weight https://www.nature.com/articles/342539a0.pdf
+
+#### Giants and dwarfs (About 2,400 island populations)
+On islands, small mammals, birds and reptiles tend to grow and large ones to shrink. The pull is stronger on small, remote islands.
+- Source: stronger on small, remote islands https://www.nature.com/articles/s41559-021-01426-y
+
+#### Broiler chickens (Meat breeds of 1957, 1978 and 2005)
+At eight weeks old the 1957 breed weighed 905 g and the 2005 breed 4,202 g, on the same food.
+- Source: 4,202 g https://academic.oup.com/ps/article/93/12/2970/2730506
+
+#### Mice bred to run (Laboratory mice, picked for wheel running)
+They ran 2.5 to 3 times as far after 15 to 20 generations, then stopped improving though breeders kept choosing the best runners.
+- Source: then stopped improving https://pmc.ncbi.nlm.nih.gov/articles/PMC4685799
+
+#### Flycatchers that would not grow (Collared flycatchers, Gotland, 18 years)
+Birds with longer legs left more young, and leg length is inherited. Over 23,000 birds later, legs had not grown at all.
+- Source: legs had not grown at all https://researchportalplus.anu.edu.au/en/publications/phenotypic-selection-on-a-heritable-size-trait-revisited/
+
+#### Sheep with smaller horns (Bighorn rams, Canada, about 30 years)
+Trophy hunters shot the rams with the biggest horns, and horns and bodies both got smaller.
+- Source: horns and bodies both got smaller https://pubmed.ncbi.nlm.nih.gov/14668862/
+
+#### Fish that lost their armour (Sea sticklebacks in an Alaskan lake, 1990 to 2001)
+Fully armoured fish went from 96% to 11% in twelve years.
+- Source: from 96% to 11% https://facetsjournal.com/doi/10.1139/facets-2023-0045
+
+#### Guppies that got away (Trinidad guppies moved in with dangerous fish)
+Their escapes improved within 26 to 36 generations, and their lab-born young kept the skill.
+- Source: within 26 to 36 generations https://researchworks.creighton.edu/esploro/outputs/journalArticle/RAPID-EVOLUTION-OF-ESCAPE-ABILITY-IN/991006029363602656
+
+#### Cavefish (Mexican tetras sealed in caves)
+They lost their eyes, gained motion sensors in the skin, and most cave animals burn less energy.
+- Source: motion sensors in the skin https://pmc.ncbi.nlm.nih.gov/articles/PMC2946428
+- Source: most cave animals https://legacy.caves.org/pub/journal/PDF/V47/v47n2-Huppop.htm
+
+#### The first horses (Fossil horses, 56 million years ago)
+As the world warmed they shrank by about 30% in 130,000 years.
+- Source: in 130,000 years https://repository.si.edu/items/f19712d9-fd2c-4628-9586-c7eb26e7d810
+
+#### Lizards after a freezing winter (Green anoles, Texas, 2013 to 2014)
+The lizards that lived through it in the far south stood 1.5 °C more cold than those caught before it.
+- Source: 1.5 °c more cold https://environment.harvard.edu/news/extreme-weather-evolution
+
+#### Poisoned harbours (Atlantic killifish)
+Some harbour fish survive up to 8,000 times the poison their neighbours can. They began with huge numbers and plenty of variety.
+- Source: up to 8,000 times https://www.nsf.gov/news/against-tide-fish-quickly-adapt-lethal-levels
+
+#### How hard nature pulls (Dozens of wild species, many studies)
+The middle strength of selection on a trait was 0.16, on a scale where 0 is no pull at all.
+- Source: 0.16 https://datadryad.org/stash/dataset/doi:10.5061/dryad.166
+
+### How it works
+- Each generation, a trait moves by the inherited part of its variation times how hard selection pulls on it. This is the breeder's equation.
+- Small populations drift more and lose variation faster.
+- Numbers rise and fall with births, deaths and how much food the place holds. A population that drops below two animals has died out.
+- Traits stop at the edge of what living animals of that kind show. New body parts are left to the lab, on a scale of millions of years.
+- It is weakest where one gene does most of the work, where traits are tied together, and where the real cause of trouble is lost habitat.
+
+### What different worlds ask for
+- Colder: warmer coats (a thicker coat keeps heat in); bigger fat stores (fat keeps heat in and feeds them when nothing else does); bigger bodies (big bodies lose heat more slowly for their weight); shorter legs (short legs lose less heat); less cooling (keeping blood away from the skin saves heat); faster-burning bodies (burning more fuel makes more heat); bodies tuned to more cold (their chemistry now works best in the cold).
+- Warmer: better cooling (sweat, panting and bare skin carry heat away); thinner coats (less insulation lets heat out); smaller bodies (small bodies shed heat faster); longer legs (long legs shed heat); bodies tuned to more warmth (their chemistry now works best in the heat).
+- Less water: better water saving (kidneys and skin hold on to more water); bigger bodies (big bodies dry out more slowly); slower, thriftier bodies (slower breathing loses less water); less cooling (less sweating saves water).
+- Less oxygen: a stronger grip on oxygen (blood and muscle pull more oxygen from thin air); slower, thriftier bodies (slower bodies need less oxygen); slower escapes (less sprinting needs less oxygen).
+- Darkness: sharper smell, hearing and touch (smell, hearing and touch still work in the dark); bigger eyes (bigger eyes gather more of the light that is left); smaller eyes (eyes cost energy and do nothing in the dark).
+- More hunters: faster escapes (they get away more often); longer legs (longer legs run faster); tougher armour (they are harder to bite through); colours that match the ground (they are harder to spot); sharper smell, hearing and touch (they notice hunters sooner); younger parents (they breed before they are caught); warier animals (they run sooner); bigger bodies (they are too big to bring down); smaller bodies (they are small enough to hide).
+- No hunters: thinner armour (armour costs food and has nothing left to stop); slower escapes (escape muscles cost food and are no longer used); shorter legs (running legs no longer pay); calmer animals (running from nothing wastes time); bigger bodies (small animals no longer need to hide); smaller bodies (being big no longer keeps them safe); duller smell, hearing and touch (watching for hunters no longer pays).
+- Less food: smaller bodies (small bodies need less food); slower, thriftier bodies (they burn less at rest); thinner armour (thin armour costs less to grow); slower escapes (smaller muscles cost less to feed); less disease resistance (a cheaper defence saves food); older parents (breeding later costs less each year); simpler guts (a simple gut costs less to run); leaner bodies (a lean body costs less to carry).
+- Hungry seasons: bigger fat stores (stored fat carries them through); slower, thriftier bodies (they burn their stores more slowly); bigger bodies (big bodies starve more slowly).
+- Hard food: stronger bites (stronger bites break the food); bigger bodies (bigger animals bite harder).
+- Poor food: stronger guts (a stronger gut gets more from poor food); bigger bodies (bigger guts hold food for longer); slower, thriftier bodies (they can live on less).
+- Disease: disease resistance (more of them survive the infection).
+- Poison: poison tolerance (they break the poison down, or stop it reaching its target).
+- Life in water: better swimming (webbing, paddles and better strokes save energy); a stronger grip on oxygen (they can stay under for longer); bigger fat stores (fat floats and keeps them warm); shorter legs (short legs drag less).
+- New ground colour: colours that match the ground (hunters stop seeing them).
+- More gravity: thicker leg bones (thicker bones carry the extra weight); smaller bodies (small bodies put less load on each bone); shorter legs (short legs bend less, so they break less); faster escapes (stronger flight muscle keeps them in the air).
+- Less gravity: finer leg bones (bones no longer need to be so heavy); bigger bodies (the ground can carry bigger bodies); longer legs (long legs are safe when falls are soft); slower escapes (flying takes less muscle).
+- Hunted for size: smaller bodies (small ones are not worth shooting); smaller weapons (people leave the ones without trophies); younger parents (they breed before they are big enough to shoot).
+- People close by: calmer animals (calm animals eat while nervous ones hide); stronger guts (a tough gut copes with strange food).
+
+---
+
+## What makes animals change? The eight forces of evolution
+
+Page: https://personal-biologist.pages.dev/read/forces/
+
+Eight forces shape every living thing. In the lab each one has its own small experiment with sliders.
+
+### Mutation
+Copying mistakes make new versions of genes. It is where everything new comes from.
+What people get wrong: Animals do not get the mutation they need. Mistakes happen all the time, and most do nothing or do harm.
+Measured: Every child carries about 70 new mutations that neither parent was born with. Most make no difference at all.
+- Source: 70 new mutations https://www.nature.com/articles/nature24018
+What the small model shows at its starting settings: In this population a helpful change is born about once every 100 generations. Most are lost again by bad luck while only a few animals carry them: only about 9.5 in 100 ever spread. In 5,000 generations that leaves about 4.8.
+
+### Natural selection
+Versions that help their owners survive and breed become more common.
+What people get wrong: “Survival of the strongest” misses the point. What counts is how many young you leave. A dull, small, well-hidden animal can beat a strong one.
+Measured: After a drought in the Galápagos in 1977, the ground finches that lived on had deeper beaks, and their young inherited them. The lab tests itself on this case in Futures.
+- Source: their young inherited them https://www.open.edu/openlearn/science-maths-technology/migration/content-section-3.4
+What the small model shows at its starting settings: After 300 generations the helpful version has taken over in 12 of 12 populations and vanished from 0. The curve is slow, then fast, then slow: rare at first, and hard to finish off at the end.
+
+### Genetic drift
+In every generation, luck decides part of who breeds. In small groups luck can beat everything else.
+What people get wrong: Not every feature is there for a reason. Some differences between animals are leftovers of luck.
+Measured: In 1956 Peter Buri published what happened when he kept over a hundred groups of just 16 flies for 19 generations. Every group began with the same half-and-half mix of two eye-colour versions. By the end, about half the groups had lost one of them completely.
+- Source: over a hundred groups of just 16 flies https://www.staff.uni-mainz.de/birkner/SMPB13/folien_Buri-Experiment1956_25.4.2013.pdf
+What the small model shows at its starting settings: This gene does nothing, good or bad. Yet it took over in 13 of 20 populations of 16 and vanished from 7. None has both versions left. In the long run the chance that it takes over equals its share at the start: 50%.
+
+### Gene flow
+Animals move, and carry their genes with them. That mixes places that selection is pulling apart.
+What people get wrong: Mixing is not always good or bad. It can rescue a small, inbred group, and it can also stop a place from adapting.
+Measured: Water snakes around Lake Erie are banded on the mainland. On the bare limestone islands plain snakes are harder to see, and many are plain. Banded ones keep turning up there, and snakes swimming over from the mainland are the usual explanation.
+- Source: plain snakes are harder to see https://www.canada.ca/en/environment-climate-change/services/species-risk-public-registry/cosewic-assessments-status-reports/lake-erie-watersnake/chapter-9.html
+What the small model shows at its starting settings: On the islands the local version settles around 81%. Selection is stronger than the stream of newcomers, so the islands stay different, but never quite pure. Cut the newcomers to zero and you have taken the first step towards two species.
+
+### Sexual selection
+It is not enough to live. You also have to be chosen, and the choosers can like things that make life harder.
+What people get wrong: A peacock's tail does not help the peacock survive, and it does not help the species. It helps him have children.
+Measured: In Kenya, male widowbirds were given longer or shorter tails with scissors and glue. Males with lengthened tails then had more nests on their land than males with normal or shortened ones.
+- Source: longer or shorter tails with scissors and glue https://link.springer.com/article/10.1038/299818a0
+What the small model shows at its starting settings: Without choosy females, tails stay near the length that flies best (×1). With them, tails settle at about ×1.5, where the extra matings are exactly paid for by the extra danger.
+
+### Arms races
+When your enemy evolves too, standing still means falling behind.
+What people get wrong: Evolution does not run towards a finished, perfect animal. Both sides can work flat out just to stay where they are.
+Measured: Pacific newts carry a nerve poison that kills nearly anything that eats them. Some garter snakes have changed nerves that resist it. Where the newts are more poisonous, the snakes are usually tougher, and in some places the snakes have got clean away.
+- Source: resist it https://pmc.ncbi.nlm.nih.gov/articles/PMC2265764
+What the small model shows at its starting settings: After 400 generations the newts carry about 240 times the poison of a harmless newt, and the snakes shrug off about 160 times the dose. Neither is any safer than at the start. The costs are what stop the race in the end.
+
+### Plasticity
+The same genes can build different bodies. It looks like evolution, but nothing has evolved.
+What people get wrong: A weightlifter's children are not born with big muscles. Mothers can give their young a head start, and water fleas that smelled danger do, but it fades unless the danger stays. The genes are the same.
+Measured: Water fleas that smell a predator grow a pointed helmet. Their genetically identical sisters in clean water do not.
+- Source: grow a pointed helmet https://learninglink.oup.com/access/content/barresi13e-student-resources/barresi13e-further-development-25-3-predator-induced-plasticity-in-invertebrates
+What the small model shows at its starting settings: Every water flea in a family has exactly the same genes. At 70% smell, family 1 grows a helmet of 67% and family 4 one of 37%. Keep the family in clean water for a few generations and the helmets shrink away again, because the genes never changed. What can evolve is the slope of the line: how strongly a family reacts.
+
+### History and limits
+Evolution can only change what is already there, in small steps that each have to work.
+What people get wrong: Nature is not an engineer with a clean sheet of paper. It is a tinkerer who has to keep the machine running while changing it.
+Measured: The nerve to a giraffe's voice box runs from the brain down the neck, round a big artery by the heart, and back up again. The whole route is close to five metres in the largest animals. In a fish-like ancestor with no neck it was the short way.
+- Source: close to five metres https://complete.bioone.org/journals/acta-palaeontologica-polonica/volume-57/issue-2/app.2011.0019/A-Monument-of-Inefficiency--The-Presumed-Course-of-the/10.4202/app.2011.0019.full
+What the small model shows at its starting settings: 0 of 40 populations reach the best design. The rest are stuck on a lower hill. To get to the better one they would first have to become worse, and selection does not allow that. Luck can carry a tiny population across the valley, and so can a very big jump, but a big jump in a working body nearly always breaks it.
+
+### Which force was it?
+- A storm kills nine in ten crabs on a beach, big and small alike. Nearly all the survivors happen to be orange. A hundred years later the whole beach is orange.: Genetic drift. The storm did not care about colour. Luck chose the parents.
+- Fishing nets let small fish escape. After forty years the fish in that sea breed at a smaller size, even when they are raised in tanks with plenty to eat.: Natural selection. Small fish leave more young because the net takes the large ones. People are the pressure.
+- Red deer moved to rich farmland grow much bigger than their parents in one generation.: Plasticity. One generation is too quick, and it happens to all of them at once. Better food built bigger bodies from the same genes.
+- A few wolves walk in from another country. Within ten years the inbred local pack has more healthy pups.: Gene flow. New genes arrived on foot.
+- A cave fish still grows the beginnings of an eye as an embryo, then loses it.: History and limits. The instructions come from ancestors that could see. They were switched off, not wiped clean.
+- Male deer carry antlers that weigh as much as a small child, and grow them again every year.: Sexual selection. They are for winning mates. Nearly all female deer do without them.
+- Bats call to find moths. Some moths hear the calls and drop out of the air. Some bats call more softly.: Arms races. Each side's new trick makes the other side's old one worthless.
+- A mouse pup has a coat colour that nobody in its family ever had. Later, half of its own young have it too.: Mutation. A new version, made by a copying mistake. Whether it lasts is another question.
+
+---
+
+## Do animals change because they need to? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/need/
+
+Ages 11 to 16. About 40 minutes.
+
+### The idea
+Natural selection works on differences that are already there.
+What students often think: “The rabbits needed better camouflage, so they grew it.”
+Needing something does not make it appear. Some rabbits happen to be born harder to spot. They live longer and have more young, who inherit it. If nobody in the population has it, nobody gets it.
+
+### Steps
+- A new disease reaches the mice. It is five times as deadly as anything they know. Every one of them needs to resist it. Write down how many futures out of 200 you think they will live on in.
+- Open run A. In these 200 futures, resistance runs strongly in families. Write down how many futures they live on in.
+- Open run B. It is the same disease and the same need, but the differences between mice are hardly passed on. Write down the number.
+- Watch the dots on the map in both runs. In which run do they move further?
+- Open run A
+- Open run B
+
+### Table to fill in
+| Run | Do they need resistance? | Is it passed on? | Live on in (out of 200) | How far did resistance move? |
+|---|---|---|---|---|
+| A | Yes | Strongly |  |  |
+| B | Yes | Hardly |  |  |
+
+### Questions to write about
+- Both groups needed the same thing. Why did they not get the same result?
+- Rewrite this so that it is right: “The mice became resistant because they had to.”
+
+### For teachers: what you will see
+Run A: 128 of 200 live on. Run B: 77 of 200. The need is identical, so need cannot be the cause. What differs is how much parents pass on. In run A the survivors end up with about 5.6 times the starting resistance, in run B about twice.
+
+### For teachers: to talk about
+- In run A, 72 futures still end in extinction. What does that say about “nature finds a way”?
+- Where do new differences come from in the first place? (Mutation, and the shuffling of genes in sexual reproduction.)
+
+### In real life
+DDT came into wide use in the 1940s. Houseflies it could not kill were reported in Italy in 1948. The spray did not teach any fly to resist. It removed the ones that could not.
+- Source: reported in Italy in 1948 https://stacks.cdc.gov/view/cdc/56252
+
+---
+
+## Why do mice adapt faster than elephants? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/mice/
+
+Ages 12 to 18. About 45 minutes.
+
+### The idea
+Evolution counts in generations, not years.
+What students often think: “Evolution always takes millions of years.”
+Selection acts once per generation. A mouse in the wild is replaced by its young in under a year. An elephant takes about 27 years. In the same 300 years, mice get more than four hundred rounds of selection and elephants get eleven.
+
+### Steps
+- Poison builds up in the ground over 100 years until it is ten times the harmless dose. We follow four animals for 300 years. Put them in order: who will become the most tolerant?
+- Open each run and write down the number of generations, then how far “Poison tolerance” moved: mouse, rabbit, red deer, African elephant.
+- Look at the graph of how many are left. Compare the mice with the elephants.
+- Plot tolerance against number of generations for the four animals.
+- Open run A
+- Open run B
+- Open run C
+- Open run D
+
+### Table to fill in
+| Animal | Generations in 300 years | Poison tolerance at the end | Numbers at the end |
+|---|---|---|---|
+| Mouse |  |  |  |
+| Rabbit |  |  |  |
+| Red deer |  |  |  |
+| African elephant |  |  |  |
+
+### Questions to write about
+- Describe the shape of your graph in one sentence.
+- Most elephant populations still exist after 300 years. Are they safe? Use the numbers left to answer.
+- Which animals in your own country would you worry about most if their world changed within a century?
+
+### For teachers: what you will see
+Generations: about 430, 108, 28 and 11. Tolerance of the middle survivor: about ×8 for mice, ×2.6 for rabbits, ×1.4 for deer and ×1.2 for elephants. Elephants live on in 195 of 200 futures, but mostly because 300 years is only eleven elephant lifetimes. The middle population has fallen from 5,000 to about 320 and is still poisoned.
+
+### For teachers: to talk about
+- Why are the animals we worry about most, such as elephants, rhinos and whales, almost all slow breeders?
+- Why do bacteria and insects beat our drugs and sprays so quickly?
+
+### In real life
+Blood-thinning rat poisons such as warfarin came into use in the early 1950s. By 1958 a farm in Scotland had rats that they did not kill, and resistant rats soon turned up in other countries too. That is a few dozen rat generations.
+
+---
+
+## Would it happen the same way twice? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/twice/
+
+Ages 14 to 18. About 45 minutes.
+
+### The idea
+Chance and selection work together.
+What students often think: “Evolution is random.” Or the opposite: “There is one best answer, and evolution finds it.”
+Which differences turn up, and who meets the hunter first, is luck. Which differences last is not luck. So histories differ in detail and agree in direction.
+
+### Steps
+- Three times as many hunters arrive, and the pheasants must cope. Before running anything, write down what you think will change in their bodies.
+- Open this run. In the settings on the left, open “More settings” and pick new luck, so that everyone in the class has a different number. Write your luck number down.
+- Record how many of your 200 futures end in each way.
+- Add your numbers to the class table on the board.
+- Open run A
+
+### Table to fill in
+| Ending | My 200 futures | Whole class | Share of all class futures |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| Died out |  |  |  |
+
+### Questions to write about
+- Which endings did nearly everyone find? Which only turned up for some people?
+- Did any future end with pheasants that were easier to catch? Why not?
+- Your answers differ from your neighbour's. Does that mean the lab is broken?
+
+### For teachers: what you will see
+With the luck number in the link, 189 of 200 live on. About 96 endings combine a tougher hide with colours that match the ground, 44 are warier and tougher, 26 warier and better hidden, and 23 mostly tougher. Other luck numbers shift these by ten or so either way. The direction never flips: nobody gets worse at all of them.
+
+### For teachers: to talk about
+- If you could rewind life on Earth and play it again, would there be eyes? Would there be people?
+- How many runs do you need before the share of an ending stops jumping about?
+
+### In real life
+Twelve identical populations of the gut bacterium E. coli have been evolving side by side since 1988. All of them quickly got better at growing in their flasks. Only one evolved the knack of feeding on citrate in air.
+- Source: evolving side by side since 1988 https://en.wikipedia.org/wiki/E._coli_long-term_evolution_experiment
+
+---
+
+## Why are small populations in danger? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/few/
+
+Ages 14 to 18. About 40 minutes.
+
+### The idea
+Numbers carry variety, and variety is what saves you.
+What students often think: “If the strongest two survive, the species is fine.”
+A big population holds more rare variants, so the one that helps is more likely to be there already. A small one also loses variants by pure luck, and a bad year can finish it.
+
+### Steps
+- Poison builds up in a river until it is twenty times the safe dose. Only one thing differs between three rivers: how many salmon there are. Predict how many futures out of 200 each river's fish live on in.
+- Open the three runs: 200 fish, 2,000 fish and 50,000 fish. Record the results.
+- Scroll down to “What would save them?” in each run. Which single change helps most?
+- Open run A
+- Open run B
+- Open run C
+
+### Table to fill in
+| Fish at the start | My prediction | Live on in (out of 200) | As a percentage | What would help most |
+|---|---|---|---|---|
+| 200 |  |  |  |  |
+| 2,000 |  |  |  |  |
+| 50,000 |  |  |  |  |
+
+### Questions to write about
+- From 200 fish to 50,000 is 250 times as many. Did survival go up 250 times? Describe what it did.
+- A zoo has room for 50 animals of one kind. What could it do to keep as much variety as possible?
+
+### For teachers: what you will see
+27, 65 and 95 of 200, which is 14%, 33% and 48%. Each step helps, and no number of fish makes them safe from a change this strong and this quick.
+
+### For teachers: to talk about
+- Conservationists sometimes bring animals from far away into a small population. What is the good of that, and what could go wrong?
+- Cheetahs are all unusually alike genetically. What does that mean for them?
+
+### In real life
+Killifish in a few filthy American harbours survive up to 8,000 times the poison that other killifish can. They began with huge numbers and a great deal of variety. That is a large part of why it could work.
+- Source: up to 8,000 times the poison https://www.nsf.gov/news/against-tide-fish-quickly-adapt-lethal-levels
+
+---
+
+## What happens if you only shoot the biggest? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/trophy/
+
+Ages 11 to 18. About 35 minutes.
+
+### The idea
+People are a selection pressure too.
+What students often think: “Hunting only changes how many animals there are.”
+Whoever is left becomes the parent of everyone who comes next. Take the largest every year, and the small ones do the breeding.
+
+### Steps
+- Two valleys hold the same wild sheep. In one, hunters take the animals with the biggest bodies and horns every generation. Predict what the sheep look like after 30 generations.
+- Open the valley with no hunting. This is your control. What changed?
+- Open the valley with trophy hunting. Record what happened to body weight and horns.
+- Look under “What changed, and how sure the direction is”. Would every future give the same answer?
+- Open run A
+- Open run B
+
+### Table to fill in
+| Valley | Body weight | Horns | Live on in (out of 200) |
+|---|---|---|---|
+| No hunting |  |  |  |
+| Trophy hunting |  |  |  |
+
+### Questions to write about
+- Why do you need the valley with no hunting?
+- In 30 generations every future survives. Has the hunting done any harm? Explain.
+- Write one rule for hunters that would avoid this.
+
+### For teachers: what you will see
+Without hunting, nothing moves beyond luck. With it, the middle population is about 14% lighter with horns about 13% shorter, and it survives in all 200 futures.
+
+### For teachers: to talk about
+- Fishing nets let small fish through. What would you expect to happen to cod?
+- If hunting stops, do the big horns come straight back? (Selection for them is usually weaker than the hunting was, so it takes longer.)
+
+### In real life
+In one Canadian herd, trophy hunters shot the bighorn rams with the largest horns for about thirty years. Horns and bodies both got smaller.
+- Source: Horns and bodies both got smaller https://pubmed.ncbi.nlm.nih.gov/14668862/
+
+---
+
+## Why is there no ant the size of an elephant? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/ants/
+
+Ages 13 to 18. About 50 minutes.
+
+### The idea
+Volume grows faster than area.
+What students often think: “An ant can lift 20 times its weight, so a giant ant could lift a house.”
+Make an animal twice as long and it weighs eight times as much, while its legs are only four times as thick in cross-section. Strength follows the cross-section. Weight follows the volume.
+
+### Steps
+- Fill in the table for a cube. Side 1 is done for you.
+- An animal is scaled up to ten times its length with nothing else changed. How many times heavier is it? How many times more can its legs carry? How much harder is each leg working?
+- Open the largest land animal and push the weight up until something gives way. Write down the weight, and what broke.
+- Lower the gravity to half and try again.
+- Open the largest insect. Insects have a second problem. What is it?
+
+### Table to fill in
+| Side | Surface (side × side × 6) | Volume (side × side × side) | Surface ÷ volume |
+|---|---|---|---|
+| 1 | 6 | 1 | 6 |
+| 2 |  |  |  |
+| 3 |  |  |  |
+| 4 |  |  |  |
+| 10 |  |  |  |
+
+### Questions to write about
+- As the cube grows, what happens to surface ÷ volume?
+- A mouse loses heat quickly for its size and an elephant hardly at all. Use your table to say why.
+- Real elephants have much thicker legs for their length than a mouse. Explain why in terms of weight and area.
+
+### For teachers: what you will see
+Surfaces: 6, 24, 54, 96, 600. Volumes: 1, 8, 27, 64, 1,000. Ratios: 6, 3, 2, 1.5, 0.6. Ten times the length means 1,000 times the weight on legs that carry 100 times as much, so every leg works ten times harder. Insects also breathe through tiny tubes, which get worse at moving oxygen the longer they are.
+
+### For teachers: to talk about
+- Why can a mouse fall from a roof and walk away?
+- In the age of giant dragonflies, the air is thought to have held more oxygen than today. Why might that matter?
+
+### In real life
+The heaviest land animals ever were sauropod dinosaurs. They stood on four pillar-like legs with air-filled bones in the neck and back, which is what the sums would tell you to do.
+
+---
+
+## Design an animal for a world that does not exist A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/design/
+
+Ages 11 to 18. About 60 minutes.
+
+### The idea
+Every advantage has a price.
+What students often think: “The best animal would have everything: armour, speed, wings and a big brain.”
+Armour is heavy, speed burns food, wings need light bones, and a brain is one of the hungriest organs there is. An animal is a budget.
+
+### Steps
+- Roll for a world, or choose one: gravity (half, normal, double), temperature (freezing, mild, hot), food (plants, meat, whatever turns up), and who hunts you.
+- On paper, sketch your animal and label three features. For each, write what it is for and what it costs.
+- Open the lab, start from a real animal and build it. You may only add what you can explain.
+- Read the verdict and the warnings. Fix the worst one. Write down what you had to give up.
+- Swap with a partner. Find the one thing most likely to kill your partner's animal.
+
+### Table to fill in
+| Feature | What it is for | What it costs | A real animal that has it |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+### Questions to write about
+- What did the lab object to, and how did you answer it?
+- Which real animal is yours most like? Is that a coincidence?
+
+### For teachers: what you will see
+There is no single right answer. Mark the reasoning: 0 to 3 points each. (1) Each feature answers a pressure in that world. (2) Each feature has an honest cost. (3) The starting animal could plausibly get there, with no parts from nowhere. (4) The student changed the design in answer to evidence.
+
+### For teachers: to talk about
+- Why do sharks, dolphins and the extinct ichthyosaurs look so alike?
+- Why has nothing ever evolved wheels?
+
+### In real life
+Dolphins and ichthyosaurs came to nearly the same shape from completely different ancestors. Water asks the same question of everyone.
+
+---
+
+## Can a model be useful and still be wrong? A free evolution lesson
+
+Page: https://personal-biologist.pages.dev/read/lessons/model/
+
+Ages 16 and up, and university. About 60 minutes.
+
+### The idea
+How scientists test a simulation.
+What students often think: “The computer says so.”
+A model is a set of stated guesses followed by arithmetic. It earns trust by being compared with things that really happened, including the times it fails.
+
+### Steps
+- Open Does it match real life? and wait while the lab runs 15 real cases. Sort them: right direction and right amount, right direction only, and wrong.
+- Pick one it gets wrong. Read what really happened. Suggest what the model leaves out.
+- Open The numbers inside. Find one number you would like to see measured better, and say how you would measure it.
+- Open this run and save the data for all 200 runs as a CSV file. In a spreadsheet, work out the share that survived and its margin of error: 1.96 × √(p × (1 − p) ÷ 200).
+- Open run A
+
+### Table to fill in
+| Case | Direction right? | Amount right? | What might be missing |
+|---|---|---|---|
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+
+### Questions to write about
+- The run says 153 of 200. What can you honestly claim about rabbits, and what can you not claim?
+- Would 2,000 runs make the answer more true, or only more precise?
+
+### For teachers: what you will see
+153 of 200 is 76.5%, give or take about 6 points. That margin covers luck inside the model only. It says nothing about whether the model's guesses are right, and that is the point of the lesson. More runs shrink the margin and leave the guesses untouched.
+
+### For teachers: to talk about
+- Weather forecasts are checked every day. Why is a model of evolution so much harder to check?
+- Is a model that fails in a way you understand better than one that succeeds by accident?
+
+### In real life
+The page of tests shows every case the lab fails, with the reason we think it fails. Ask students whether the reasons convince them.
+
+---
+
+## Free evolution lessons for the classroom
+
+Page: https://personal-biologist.pages.dev/read/lessons/
+
+Each lesson is one question that a class can answer by running an experiment in the lab. Nothing to install, no account, no cost. Every student who opens a run sees exactly the same numbers.
+- Do animals change because they need to?: Natural selection works on differences that are already there. Ages 11 to 16, about 40 minutes.
+- Why do mice adapt faster than elephants?: Evolution counts in generations, not years. Ages 12 to 18, about 45 minutes.
+- Would it happen the same way twice?: Chance and selection work together. Ages 14 to 18, about 45 minutes.
+- Why are small populations in danger?: Numbers carry variety, and variety is what saves you. Ages 14 to 18, about 40 minutes.
+- What happens if you only shoot the biggest?: People are a selection pressure too. Ages 11 to 18, about 35 minutes.
+- Why is there no ant the size of an elephant?: Volume grows faster than area. Ages 13 to 18, about 50 minutes.
+- Design an animal for a world that does not exist: Every advantage has a price. Ages 11 to 18, about 60 minutes.
+- Can a model be useful and still be wrong?: How scientists test a simulation. Ages 16 and up, and university, about 60 minutes.

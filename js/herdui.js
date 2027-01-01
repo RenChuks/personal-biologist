@@ -1,7 +1,7 @@
 /* The page for the evolving herd: pick what happens, watch every animal, then see whether it was selection or luck */
 window.PB=window.PB||{};
 (()=>{"use strict";
-let U,$,esc,st,run=null,W=null,job=0;const lc=s=>s?s[0].toLowerCase()+s.slice(1):s,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),TR=PB.HTR,AT=PB.HERDAT;
+let U,$,esc,st,run=null,W=null,job=0;const lc=PB.lc,cap=s=>s?s[0].toUpperCase()+s.slice(1):s,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),TR=PB.HTR,AT=PB.HERDAT;
 const COL=["#6ff0b0","#f2c14e"],RAIL=["","A","B"];
 const PICK=["human","neanderthal","reddeer","wolf","lion","mouse","rabbit","horse","afele","brownbear","crocodile","komodo","chicken","trex"];
 const S0=()=>{const h=st.herd;return h.k&&PB.stockS(h.k)?PB.stockS(h.k):JSON.parse(JSON.stringify(st.S))};

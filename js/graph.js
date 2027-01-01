@@ -1,7 +1,7 @@
 /* The possibility engine: what a body has to do, what can do it, what it costs, and what physics allows */
 {
 const T=PB.TRAITS,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),clone=o=>JSON.parse(JSON.stringify(o)),sig=(x,n=2)=>{if(!isFinite(x))return"–";if(!x)return"0";const d=Math.max(0,n-1-Math.floor(Math.log10(Math.abs(x))));return(+x.toFixed(Math.min(6,d))).toLocaleString("en-GB")};
-const N=id=>T[id]?T[id].n:id,lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const N=id=>T[id]?T[id].n:id,lc=PB.lc;
 PB.sig2=sig;
 
 /* ---------- relations between traits ---------- */

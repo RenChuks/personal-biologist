@@ -1,7 +1,7 @@
 /* The What if? page, the daily question, the races and the evolution film. */
 window.PB=window.PB||{};
 (()=>{"use strict";
-const CALM=matchMedia("(prefers-reduced-motion:reduce)").matches;let U,$,esc,st,save,act=null,cur=null,dayAct=null;const cap=s=>s?s[0].toUpperCase()+s.slice(1):s,lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const CALM=matchMedia("(prefers-reduced-motion:reduce)").matches;let U,$,esc,st,save,act=null,cur=null,dayAct=null;const cap=s=>s?s[0].toUpperCase()+s.slice(1):s,lc=PB.lc;
 const slug=k=>k.replace(/ /g,"-"),unslug=s=>{s=decodeURIComponent(s||"");return PB.host(s)?s:s.replace(/-/g," ")};
 const VC=["real","ok","bad","dead","no"];
 const badge=v=>`<span class="vb ${VC[v]}">${esc(PB.VERD[v])}</span>`;

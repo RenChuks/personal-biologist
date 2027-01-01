@@ -1,6 +1,6 @@
 /* Detailed anatomy: every view labelled, every label explained, every part clickable */
 {
-const{chain,smooth,taper,mix,esc,R,scanBg,scene}=PB.rk,T=PB.TRAITS,sig=PB.sig2,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),lerp=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const{chain,smooth,taper,mix,esc,R,scanBg,scene}=PB.rk,T=PB.TRAITS,sig=PB.sig2,clamp=(x,a,b)=>Math.max(a,Math.min(b,x)),lerp=(a,b,t)=>[a[0]+(b[0]-a[0])*t,a[1]+(b[1]-a[1])*t],lc=PB.lc;
 let U=0;
 /* which limb is which */
 const limbs=(sp,B)=>{const pl=sp.plan,G=B.G,cx=B.A.body?B.A.body[0]:B.cx;return B.bones.filter(b=>!b.tail&&!b.spine).map(b=>{const e=b.p[b.p.length-1],s=b.p[0],leg=e[1]>G-34;let k="leg";
@@ -141,7 +141,7 @@ const wrapT=(t,n)=>{const W=String(t).split(" "),L=[""];W.forEach(w=>{if((L[L.le
 PB.scan=(sp,o={})=>{const v=o.view||"specimen",mode=o.names||"names",common={biome:sp.S.biome,star:sp.S.star,seed:sp.id,labels:[],organs:sp.organs,skel:sp.a.skel,ambient:sp.c.temp,real:{m:sp.dim.m,t:""},id:sp.id,nolab:1};let body,lab,note="",hd="";
  if(v==="scale")return PB.sizeView(sp,o.refs);
  if(["specimen","xray","organs","thermal"].includes(v)){body=strip(PB.draw(sp.form,Object.assign({view:v},common)));const B=PB.last;lab={specimen:exterior,xray:skeleton,organs,thermal}[v](sp,B);note={specimen:"Click any part to change it.",xray:`${sp.a.skel==="exoskeleton"?"Outer skeleton":sp.a.skel==="none"?"Soft body":"Skeleton"} seen from the right. Click a label to learn what it does.`,organs:"Brain sized by intelligence, gut by diet.",thermal:"How it would look to a heat camera."}[v]}
- else{const r={muscles,blood,nerves,load,pov}[v](sp);body=r.s;lab=r.lab;note=r.note;hd=PB.rk.hud({id:sp.id,mode:PB.VIEWS.find(x=>x[0]===v)[1]})}
+ else{const r={muscles,blood,nerves,load,pov}[v](sp);body=r.s;lab=r.lab;note=r.note;hd=PB.rk.hud({id:sp.id,mode:v=="pov"?"What "+(sp.common&&sp.common.length<17?"the "+sp.common.toLowerCase():"it")+" sees":PB.VIEWS.find(x=>x[0]===v)[1]})}
  lab=lab.filter(l=>l.at&&isFinite(l.at[0])&&isFinite(l.at[1])).slice(0,18);lab.forEach((l,i)=>{l.i=i;l.at=[clamp(l.at[0],10,470),clamp(l.at[1],10,350)]});
  let s,pins="";const sel=o.sel;
  /* keep pins from sitting on top of each other */

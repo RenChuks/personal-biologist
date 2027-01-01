@@ -1,6 +1,8 @@
 /* The Personal Biologist: lineages, worlds, pressures and the trait library.
    All facts are written for accuracy; numbers marked "about" are approximate. */
 window.PB = window.PB || {};
+/* first letter small, except where it is a name: "Komodo dragon" and "Hox genes" keep their capital in the middle of a sentence */
+PB.lc=s=>!s||/^([A-Z][A-Z]|[A-Z]\.|African|Alcock|Allen|American|Andean|Anolis|Antarctic|Arctic|Asian|Atlantic|Australian|Bactrian|Bajau|Bdelloid rotifers? \(|Bergmann|Canada|Chernobyl|Clark's|Darwin|Deinococcus|Dimetrodon|Draco|Earth|Europa|Florida|Galápagos|Gila|Harris's|Homo|Hox|Jupiter|Komodo|London|Mariana|Mars|Mexican|Neanderthal|Ophiocordyceps|Pacific|Paranthropus|Parasaurolophus|Pleistocene|Puerto|Russian|Saharan?|Siamese|Siberian|Spinosaurus|Stegosaurus|Tibetans?|Tiktaalik|Toxoplasma|Triceratops|Turing|Tyrannosaurus|Viking|Weddell|Wolbachia)(?![a-z])/.test(s)?s||"":s.charAt(0).toLowerCase()+s.slice(1);
 
 /* ---------- ancestral lineages ---------- */
 // plan = default body plan; lost = structures the lineage has lost (Dollo's law checks)

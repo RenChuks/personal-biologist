@@ -35,7 +35,7 @@ lunar:W("All of them breed on the same few nights, set by the moon.",["So many y
 clonal:W("It can have young without a mate.",["One animal can found a whole population"],["All are alike, so one disease can take every one"],"Usually a small, simple or cold-blooded body.",["Aphids, some whiptail lizards and mourning geckos."],["manyyoung"]),
 polyphenism:W("The same genes build a different animal, depending on season or crowding.",["Fits two very different worlds with one set of genes"],["The switch can be thrown at the wrong time"],"A signal that tells it which form will be needed.",["Desert locusts change from shy and green to swarming and yellow when crowded.","Snowshoe hares turn white in winter."],[]),
 livebirth:W("It carries its young inside until they are ready to move.",["No nest to raid, and the young stay warm"],["A pregnant mother is heavy, slow and can carry few"],"Eggs held longer and longer inside the mother.",["It has evolved more than 100 separate times in lizards and snakes."],["longchild"])};
-const lc=s=>s?s[0].toLowerCase()+s.slice(1):s;
+const lc=PB.lc;
 /* chance of coming through each disaster, without the dice: the same sums the disaster table uses */
 PB.oddsOf=sp=>PB.DISF(sp);PB._odds=D=>odds(D,v=>Math.round(v*100)+"%",PB.esc);
 /* everything one added or removed trait does, in the order a reader wants it */
